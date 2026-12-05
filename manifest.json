@@ -1,24 +1,25 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.120",
-  "build": 120,
-  "shellVersion": "20261205v120",
-  "minNativeBuild": 120,
+  "version": "2.0.121",
+  "build": 121,
+  "shellVersion": "20261205v121",
+  "minNativeBuild": 121,
+  "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "热更新引擎真机深度修复 · 彻底解决 iOS 更新卡死与无响应",
+  "title": "通知防打扰精调 & 名片「已是最新」防误点升级",
   "notes": [
-    "紧急修复 iOS 真机热更新路径解析、WebView 重载阻塞与全屏弹层触摸命中异常，同时完整内置 v119 护眼微休升级（取消点屏 15 下 + 穿透锁屏通知）。",
-    "修复 iOS 原生热更路径软链偏差与重载卡死问题",
-    "修复 iOS 弹窗叠在 WebGL 上触发触摸冻结与模糊卡死",
-    "已内置 v119 整点 3 分钟护眼微休（取消 15 次深蹲点屏 + 锁屏响铃）"
+    "全面精调锁屏通知触发规则（不重复不打扰、关键节点更准时），移除名片 5 秒测试卡，并升级名片更新卡：已是最新版本直接显示「已是最新 · 暂无更新」，再也不会误点！",
+    "早安 09:00 / 午后 12:00 智能防打扰 & 免费卡包仅留 2/2 满格提醒",
+    "专注暂停 10 分钟「伴灵敲屏」与有氧计时达标接入锁屏通知",
+    "移除名片 5 秒通知测试卡，版本卡升级「已是最新 · 暂无更新」提示"
   ],
-  "sizeBytes": 2010952,
-  "sha256": "969871331fd95456b207f0bb75b31a3de57494e1e1c69c5b41ccd0f76cdef151",
+  "sizeBytes": 2012127,
+  "sha256": "af05975bd069e878e98220307621616103267f5aa3a48dbd1c48cf6a58a58081",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.120/packages/mo-hot-2.0.120.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.120/packages/mo-hot-2.0.120.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.120.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.120/mo-hot-2.0.120.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.121/packages/mo-hot-2.0.121.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.121/packages/mo-hot-2.0.121.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.121.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.121/mo-hot-2.0.121.zip"
   ],
   "deleteFiles": [],
   "mandatory": false
