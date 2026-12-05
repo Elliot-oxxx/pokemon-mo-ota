@@ -1,24 +1,23 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.118",
-  "build": 118,
-  "shellVersion": "20261205v118",
+  "version": "2.0.119",
+  "build": 119,
+  "shellVersion": "20261205v119",
   "minNativeBuild": 118,
   "date": "2026-12-05",
-  "title": "内置大厂级「游戏内自动热更新」引擎上线",
+  "title": "专注整点 3 分钟微休升级 · 穿透锁屏通知 & 彻底取消点屏 15 下",
   "notes": [
-    "从本版本起，以后改 UI、玩法、卡包、主题、音乐盒或修 BUG，再也不用重新安装 IPA 或点两条链接！打开《宝可梦MO》就会自动弹出更新提示，点一下几秒完成热更，100% 保留存档与 12GB 离线原画。",
-    "上线「打开游戏自动弹热更包」原生热更系统",
-    "SHA-256 完整性校验 + 独立暂存区 + 异常自动回滚看门狗",
-    "训练家名片新增「版本与一键热更新」卡片"
+    "首波游戏内热更包来啦！彻底去掉整点微休逼你狂点 15 下屏幕与强制锁屏等 3 分钟的折腾设定，并把整点护眼微休升级为 iOS 时效性锁屏响铃通知。",
+    "取消整点微休「点 15 下深蹲 + 勾 3 项 + 强等 3 分钟」设定",
+    "整点微休升级 .timeSensitive 手机外部通知 + 修复连环弹窗"
   ],
-  "sizeBytes": 2009485,
-  "sha256": "66703ddd4ed7640a6b0e3437ace07d600171a635eddf73470d09d3e4ead8d4cc",
+  "sizeBytes": 2009999,
+  "sha256": "686045d632daafa27086816acb2da275a97b00841d77c7046a406b8cdfc15a1c",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.118/packages/mo-hot-2.0.118.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.118/packages/mo-hot-2.0.118.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.118.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.118/mo-hot-2.0.118.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.119/packages/mo-hot-2.0.119.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.119/packages/mo-hot-2.0.119.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.119.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.119/mo-hot-2.0.119.zip"
   ],
   "deleteFiles": [],
   "mandatory": false
