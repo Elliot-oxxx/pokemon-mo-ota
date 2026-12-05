@@ -1,29 +1,39 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.125",
-  "build": 125,
-  "shellVersion": "20261205v125",
+  "version": "2.0.126",
+  "build": 126,
+  "shellVersion": "20261205v126",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "彻底干掉锁屏音乐条 · 每日规划不封顶衰减 & 方案A违约惩罚 · 一周孵蛋约2次",
+  "title": "热更新四节点并发秒检 & 专注/休息计时中照常自动弹窗",
   "notes": [
-    "iOS 端音乐全量切换纯 WebAudio 通道，切回桌面/锁屏彻底告别媒体播放条与误播外放（锁屏通知 100% 保留）；每日规划取消 6 条硬封顶改用衰减法+3分钟防刷+方案A违约惩罚，孵蛋节奏精调至约每周 2 次！",
-    "彻底消除锁屏/控制中心音乐播放条，锁屏通知一条不丢",
-    "取消 6 条封顶改用衰减法 · 3 分钟防秒刷 · 阶梯全清宝箱",
-    "方案 A · 轻重联动：跨 0 点未完成 & 中途点 × 放弃统一算账"
+    "打开或切回 App 改为四个云端节点同时并发竞速（最快 0.3 秒命中新版，彻底告别单节点旧缓存或卡顿），并且挂着专注/休息倒计时也能自动弹强制热更、更新重载后倒计时一秒不丢！",
+    "挂着专注/休息倒计时也能自动弹强制更新（重载无损续接计时）",
+    "热更新清单升级为四节点并发竞速（告别 GitHub Pages 10 分钟旧缓存）"
   ],
-  "sizeBytes": 17483000,
-  "sha256": "e34859498d8862b173e6872a581eb6ba7fc52e50109a03512f294a84760ad624",
+  "sizeBytes": 17483956,
+  "sha256": "8c8b80ffa22f663ee320c8881af8c1fe1ff9cb801126e592a197a739e0b118fa",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.125/packages/mo-hot-2.0.125.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.125/packages/mo-hot-2.0.125.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.125.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.125/mo-hot-2.0.125.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.126/packages/mo-hot-2.0.126.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.126/packages/mo-hot-2.0.126.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.126.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.126/mo-hot-2.0.126.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.126",
+      "build": 126,
+      "date": "2026.12.05",
+      "title": "热更新四节点并发秒检 & 专注/休息计时中照常自动弹窗",
+      "notes": [
+        "打开或切回 App 改为四个云端节点同时并发竞速（最快 0.3 秒命中新版，彻底告别单节点旧缓存或卡顿），并且挂着专注/休息倒计时也能自动弹强制热更、更新重载后倒计时一秒不丢！",
+        "挂着专注/休息倒计时也能自动弹强制更新（重载无损续接计时）",
+        "热更新清单升级为四节点并发竞速（告别 GitHub Pages 10 分钟旧缓存）"
+      ]
+    },
     {
       "version": "2.0.125",
       "build": 125,
@@ -151,17 +161,6 @@
       "notes": [
         "封堵得卡挑战点击体力秒满与 EVA 默认免费漏洞，保持全服公平收集体验。",
         "修复得卡挑战点击体力自动补满与 EVA 免费漏洞"
-      ]
-    },
-    {
-      "version": "2.0.114",
-      "build": 114,
-      "date": "2026.12.05",
-      "title": "演出预览保护与展示架丝滑优化",
-      "notes": [
-        "封堵未拥有卡牌通过登场演出白嫖 3D 伴灵与入库的漏洞，优化展示架 3D 自愈。",
-        "预览演出严禁越权收录或召唤未拥有 3D 伴灵",
-        "展示架 3D 伴灵切回前台自动自愈防掉帧"
       ]
     }
   ],
