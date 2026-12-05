@@ -1,29 +1,41 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.122",
-  "build": 122,
-  "shellVersion": "20261205v122",
-  "minNativeBuild": 122,
+  "version": "2.0.123",
+  "build": 123,
+  "shellVersion": "20261205v123",
+  "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "热更新引擎升级 · 跳过任意版本也能一键全量补齐不漏资源",
+  "title": "强制游戏内进度条热更 & 每日规划伴灵羁绊实时计入金币",
   "notes": [
-    "升级热更新为「全量核心代码 + 增量素材账本」双轨架构：哪怕跳过 5 个、10 个版本没更，之后一次点更新也会自动补齐全部最新代码、中间新增的图片/音频素材与废弃文件清理，支持断点续补！",
-    "新增「增量素材包账本」与断点续补机制",
-    "跨多版本更新自动汇总全部跳过版本的改动与清理旧文件",
-    "已完整内置 v121 智能锁屏通知精调与名片「已是最新」防误点升级"
+    "打开游戏有新版直接弹窗强制原地更新（带流光进度条、不跳转出去）；每日规划任务彻底告别「+6币」旧显示，实时显示当前出战伴灵羁绊加成并精准算进每张任务卡的金币！",
+    "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
+    "每日规划任务修复「+6币」假数值 · 伴灵羁绊实时计入任务金币",
+    "补齐 2D UR 与全阶伴灵羁绊成长 · 伴灵选择页直显金币加成"
   ],
-  "sizeBytes": 2013643,
-  "sha256": "bfdd75c607bd2cd43dcbf495c341622047fbc515696beaa4ed9b852ac8745cb6",
+  "sizeBytes": 2016394,
+  "sha256": "d92e318c4cf2194ca14c6fa04702b6e7113a9aac6c3ee9348faa0d73e1afb586",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.122/packages/mo-hot-2.0.122.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.122/packages/mo-hot-2.0.122.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.122.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.122/mo-hot-2.0.122.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.123/packages/mo-hot-2.0.123.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.123/packages/mo-hot-2.0.123.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.123.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.123/mo-hot-2.0.123.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.123",
+      "build": 123,
+      "date": "2026.12.05",
+      "title": "强制游戏内进度条热更 & 每日规划伴灵羁绊实时计入金币",
+      "notes": [
+        "打开游戏有新版直接弹窗强制原地更新（带流光进度条、不跳转出去）；每日规划任务彻底告别「+6币」旧显示，实时显示当前出战伴灵羁绊加成并精准算进每张任务卡的金币！",
+        "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
+        "每日规划任务修复「+6币」假数值 · 伴灵羁绊实时计入任务金币",
+        "补齐 2D UR 与全阶伴灵羁绊成长 · 伴灵选择页直显金币加成"
+      ]
+    },
     {
       "version": "2.0.122",
       "build": 122,
@@ -129,5 +141,5 @@
       ]
     }
   ],
-  "mandatory": false
+  "mandatory": true
 }
