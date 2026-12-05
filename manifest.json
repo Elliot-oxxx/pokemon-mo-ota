@@ -1,28 +1,39 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.126",
-  "build": 126,
-  "shellVersion": "20261205v126",
+  "version": "2.0.127",
+  "build": 127,
+  "shellVersion": "20261205v127",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "热更新四节点并发秒检 & 专注/休息计时中照常自动弹窗",
+  "title": "彻底修复右上角菜单点进名片/其他入口后卡住关不掉",
   "notes": [
-    "打开或切回 App 改为四个云端节点同时并发竞速（最快 0.3 秒命中新版，彻底告别单节点旧缓存或卡顿），并且挂着专注/休息倒计时也能自动弹强制热更、更新重载后倒计时一秒不丢！",
-    "挂着专注/休息倒计时也能自动弹强制更新（重载无损续接计时）",
-    "热更新清单升级为四节点并发竞速（告别 GitHub Pages 10 分钟旧缓存）"
+    "修复 iOS 端打开右上角侧滑菜单后点击训练家名片、成长勋章、版本公告、签到/派遣/拍卖行等入口时，菜单层停留在顶层合成冻结导致关不掉的 BUG！",
+    "彻底修复右上角侧滑菜单切二级界面后卡死关不掉",
+    "放大右上角 ✕ 关闭按钮触控热区 & 强化左侧遮罩轻点即关"
   ],
-  "sizeBytes": 17483956,
-  "sha256": "8c8b80ffa22f663ee320c8881af8c1fe1ff9cb801126e592a197a739e0b118fa",
+  "sizeBytes": 17485372,
+  "sha256": "a882e84eb7ef3478ec22e5f2196fb2f0d98f883a1b3319e2f2d660c18ff896cc",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.126/packages/mo-hot-2.0.126.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.126/packages/mo-hot-2.0.126.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.126.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.126/mo-hot-2.0.126.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.127/packages/mo-hot-2.0.127.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.127/packages/mo-hot-2.0.127.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.127.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.127/mo-hot-2.0.127.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.127",
+      "build": 127,
+      "date": "2026.12.05",
+      "title": "彻底修复右上角菜单点进名片/其他入口后卡住关不掉",
+      "notes": [
+        "修复 iOS 端打开右上角侧滑菜单后点击训练家名片、成长勋章、版本公告、签到/派遣/拍卖行等入口时，菜单层停留在顶层合成冻结导致关不掉的 BUG！",
+        "彻底修复右上角侧滑菜单切二级界面后卡死关不掉",
+        "放大右上角 ✕ 关闭按钮触控热区 & 强化左侧遮罩轻点即关"
+      ]
+    },
     {
       "version": "2.0.126",
       "build": 126,
@@ -151,16 +162,6 @@
         "专注每天不限次数，彻底解决二次专注卡死",
         "切后台 1 分钟自动刷新重连（前台绝不误刷）",
         "干掉锁屏音乐播放条 · 补全全套游戏手机通知"
-      ]
-    },
-    {
-      "version": "2.0.115",
-      "build": 115,
-      "date": "2026.12.05",
-      "title": "漏洞封堵与音乐盒商店归位",
-      "notes": [
-        "封堵得卡挑战点击体力秒满与 EVA 默认免费漏洞，保持全服公平收集体验。",
-        "修复得卡挑战点击体力自动补满与 EVA 免费漏洞"
       ]
     }
   ],
