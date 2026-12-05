@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "version": "2.0.118",
+  "build": 118,
+  "shellVersion": "20261205v118",
+  "minNativeBuild": 118,
+  "date": "2026-12-05",
+  "title": "内置游戏内热更新引擎上线",
+  "notes": [
+    "内置大厂级安全热更新引擎，后续改 UI/玩法/卡包打开游戏即可自动检测一键更新。"
+  ],
+  "sizeBytes": 0,
+  "sha256": "",
+  "urls": [],
+  "deleteFiles": [],
+  "mandatory": false
+}
