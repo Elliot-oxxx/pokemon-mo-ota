@@ -1,29 +1,41 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.124",
-  "build": 124,
-  "shellVersion": "20261205v124",
+  "version": "2.0.125",
+  "build": 125,
+  "shellVersion": "20261205v125",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "彻底修复热更 80% 解压校验失败 & 强制热更/伴灵羁绊实算全量就绪",
+  "title": "彻底干掉锁屏音乐条 · 每日规划不封顶衰减 & 方案A违约惩罚 · 一周孵蛋约2次",
   "notes": [
-    "修复旧壳热更解压超过 256KB 大文件时卡 80% 报错的根因（存量设备无需重装即可秒更），同时完整合入游戏内强制流光进度条热更与每日规划伴灵羁绊实时加成！",
-    "彻底修复热更新卡 80% 解压校验失败（兼容 v2.0.122 免重装直升）",
-    "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
-    "每日规划修复「+6币」假数值 · 伴灵羁绊实时计入任务金币"
+    "iOS 端音乐全量切换纯 WebAudio 通道，切回桌面/锁屏彻底告别媒体播放条与误播外放（锁屏通知 100% 保留）；每日规划取消 6 条硬封顶改用衰减法+3分钟防刷+方案A违约惩罚，孵蛋节奏精调至约每周 2 次！",
+    "彻底消除锁屏/控制中心音乐播放条，锁屏通知一条不丢",
+    "取消 6 条封顶改用衰减法 · 3 分钟防秒刷 · 阶梯全清宝箱",
+    "方案 A · 轻重联动：跨 0 点未完成 & 中途点 × 放弃统一算账"
   ],
-  "sizeBytes": 17470399,
-  "sha256": "1b17c51afdac5145da3b8fa545469df6ac7b819f76208f6ca8244c32449e436a",
+  "sizeBytes": 17483000,
+  "sha256": "e34859498d8862b173e6872a581eb6ba7fc52e50109a03512f294a84760ad624",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.124/packages/mo-hot-2.0.124.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.124/packages/mo-hot-2.0.124.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.124.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.124/mo-hot-2.0.124.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.125/packages/mo-hot-2.0.125.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.125/packages/mo-hot-2.0.125.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.125.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.125/mo-hot-2.0.125.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.125",
+      "build": 125,
+      "date": "2026.12.05",
+      "title": "彻底干掉锁屏音乐条 · 每日规划不封顶衰减 & 方案A违约惩罚 · 一周孵蛋约2次",
+      "notes": [
+        "iOS 端音乐全量切换纯 WebAudio 通道，切回桌面/锁屏彻底告别媒体播放条与误播外放（锁屏通知 100% 保留）；每日规划取消 6 条硬封顶改用衰减法+3分钟防刷+方案A违约惩罚，孵蛋节奏精调至约每周 2 次！",
+        "彻底消除锁屏/控制中心音乐播放条，锁屏通知一条不丢",
+        "取消 6 条封顶改用衰减法 · 3 分钟防秒刷 · 阶梯全清宝箱",
+        "方案 A · 轻重联动：跨 0 点未完成 & 中途点 × 放弃统一算账"
+      ]
+    },
     {
       "version": "2.0.124",
       "build": 124,
