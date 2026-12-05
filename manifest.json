@@ -1,29 +1,39 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.128",
-  "build": 128,
-  "shellVersion": "20261205v128",
+  "version": "2.0.129",
+  "build": 129,
+  "shellVersion": "20261205v129",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "彻底修复 iOS 全站音乐/音效播不了 & 右上角菜单点开卡死关不掉",
+  "title": "100% 还原原版点击音效与全站交互音效",
   "notes": [
-    "精准根治 v125~v127 在 iOS 端因本地媒体协议 status=0 导致的音乐全哑 + 报错连环风暴，并彻底移除根容器 contain 与抽屉嵌套滚动合成冻结陷阱！",
-    "彻底修复 iOS 端大厅音乐、音乐盒、商店与点击音效全部无法播放",
-    "彻底修复右上角菜单点开卡住、点进名片或其他入口后关不掉",
-    "优化热更节点防旧缓存策略"
+    "还原大家一直习惯的清透水滴点击音效、音乐盒拨轮音及完成任务/翻卡/升级原声，同时完整保留 v128 的音乐正常播放、零锁屏音乐条与右上角秒开不卡死修复！",
+    "全站点击音效 100% 恢复原版清脆水滴音",
+    "任务结算、翻卡与升级音效恢复原版配音"
   ],
-  "sizeBytes": 17487684,
-  "sha256": "719993e5db0d3fb01ab3233ea2982370eaa399d9321ed6b4872ab75188e6126e",
+  "sizeBytes": 17487102,
+  "sha256": "572d55629cdbe61a34c4ae585c32d9f5d1020f2e53510c4f59aab071a53fd1fa",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.128/packages/mo-hot-2.0.128.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.128/packages/mo-hot-2.0.128.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.128.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.128/mo-hot-2.0.128.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.129/packages/mo-hot-2.0.129.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.129/packages/mo-hot-2.0.129.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.129.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.129/mo-hot-2.0.129.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.129",
+      "build": 129,
+      "date": "2026.12.05",
+      "title": "100% 还原原版点击音效与全站交互音效",
+      "notes": [
+        "还原大家一直习惯的清透水滴点击音效、音乐盒拨轮音及完成任务/翻卡/升级原声，同时完整保留 v128 的音乐正常播放、零锁屏音乐条与右上角秒开不卡死修复！",
+        "全站点击音效 100% 恢复原版清脆水滴音",
+        "任务结算、翻卡与升级音效恢复原版配音"
+      ]
+    },
     {
       "version": "2.0.128",
       "build": 128,
@@ -151,18 +161,6 @@
         "上线「打开游戏自动弹热更包」原生热更系统",
         "SHA-256 完整性校验 + 独立暂存区 + 异常自动回滚看门狗",
         "训练家名片新增「版本与一键热更新」卡片"
-      ]
-    },
-    {
-      "version": "2.0.117",
-      "build": 117,
-      "date": "2026.12.05",
-      "title": "外部推送根治 · 远征盲盒 · 拍卖暴击",
-      "notes": [
-        "彻底修复锁屏/桌面收不到通知的底层元凶，重做伴灵远征为已拥有卡牌品质盲盒（含绝区零电影画报破框大奖），同步升级卡包温和阶梯估值与拍卖行抢拍暴击/私信还价；精灵球屋保持原样未动，存档与 12GB 原画 100% 保留。",
-        "彻底根治「只有点进 App 才弹通知」的底层元凶",
-        "伴灵远征改为已拥有卡牌品质编队 + 随机盲盒 & 破框遗物大奖",
-        "卡包估值升级「温和阶梯版」+ 拍卖行抢拍暴击 & 第 3 天私信还价"
       ]
     }
   ],
