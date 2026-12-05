@@ -1,29 +1,41 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.123",
-  "build": 123,
-  "shellVersion": "20261205v123",
+  "version": "2.0.124",
+  "build": 124,
+  "shellVersion": "20261205v124",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "强制游戏内进度条热更 & 每日规划伴灵羁绊实时计入金币",
+  "title": "彻底修复热更 80% 解压校验失败 & 强制热更/伴灵羁绊实算全量就绪",
   "notes": [
-    "打开游戏有新版直接弹窗强制原地更新（带流光进度条、不跳转出去）；每日规划任务彻底告别「+6币」旧显示，实时显示当前出战伴灵羁绊加成并精准算进每张任务卡的金币！",
+    "修复旧壳热更解压超过 256KB 大文件时卡 80% 报错的根因（存量设备无需重装即可秒更），同时完整合入游戏内强制流光进度条热更与每日规划伴灵羁绊实时加成！",
+    "彻底修复热更新卡 80% 解压校验失败（兼容 v2.0.122 免重装直升）",
     "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
-    "每日规划任务修复「+6币」假数值 · 伴灵羁绊实时计入任务金币",
-    "补齐 2D UR 与全阶伴灵羁绊成长 · 伴灵选择页直显金币加成"
+    "每日规划修复「+6币」假数值 · 伴灵羁绊实时计入任务金币"
   ],
-  "sizeBytes": 2016394,
-  "sha256": "d92e318c4cf2194ca14c6fa04702b6e7113a9aac6c3ee9348faa0d73e1afb586",
+  "sizeBytes": 17470399,
+  "sha256": "1b17c51afdac5145da3b8fa545469df6ac7b819f76208f6ca8244c32449e436a",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.123/packages/mo-hot-2.0.123.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.123/packages/mo-hot-2.0.123.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.123.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.123/mo-hot-2.0.123.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.124/packages/mo-hot-2.0.124.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.124/packages/mo-hot-2.0.124.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.124.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.124/mo-hot-2.0.124.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.124",
+      "build": 124,
+      "date": "2026.12.05",
+      "title": "彻底修复热更 80% 解压校验失败 & 强制热更/伴灵羁绊实算全量就绪",
+      "notes": [
+        "修复旧壳热更解压超过 256KB 大文件时卡 80% 报错的根因（存量设备无需重装即可秒更），同时完整合入游戏内强制流光进度条热更与每日规划伴灵羁绊实时加成！",
+        "彻底修复热更新卡 80% 解压校验失败（兼容 v2.0.122 免重装直升）",
+        "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
+        "每日规划修复「+6币」假数值 · 伴灵羁绊实时计入任务金币"
+      ]
+    },
     {
       "version": "2.0.123",
       "build": 123,
