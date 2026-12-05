@@ -5,13 +5,21 @@
   "shellVersion": "20261205v118",
   "minNativeBuild": 118,
   "date": "2026-12-05",
-  "title": "内置游戏内热更新引擎上线",
+  "title": "内置大厂级「游戏内自动热更新」引擎上线",
   "notes": [
-    "内置大厂级安全热更新引擎，后续改 UI/玩法/卡包打开游戏即可自动检测一键更新。"
+    "从本版本起，以后改 UI、玩法、卡包、主题、音乐盒或修 BUG，再也不用重新安装 IPA 或点两条链接！打开《宝可梦MO》就会自动弹出更新提示，点一下几秒完成热更，100% 保留存档与 12GB 离线原画。",
+    "上线「打开游戏自动弹热更包」原生热更系统",
+    "SHA-256 完整性校验 + 独立暂存区 + 异常自动回滚看门狗",
+    "训练家名片新增「版本与一键热更新」卡片"
   ],
-  "sizeBytes": 0,
-  "sha256": "",
-  "urls": [],
+  "sizeBytes": 2009485,
+  "sha256": "66703ddd4ed7640a6b0e3437ace07d600171a635eddf73470d09d3e4ead8d4cc",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.118/packages/mo-hot-2.0.118.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.118/packages/mo-hot-2.0.118.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.118.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.118/mo-hot-2.0.118.zip"
+  ],
   "deleteFiles": [],
   "mandatory": false
 }
