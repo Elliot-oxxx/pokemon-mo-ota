@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T15:38:19.625Z",
-  "lastVersion": "2.0.129",
-  "lastBuild": 129,
+  "updatedAt": "2026-12-05T17:03:33.862Z",
+  "lastVersion": "2.0.130",
+  "lastBuild": 130,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -39,6 +39,7 @@
     "css/lobby-styles-lab.css",
     "css/mall-styles-lab.css",
     "css/patch-notes.css",
+    "css/perfect10-systems.css",
     "css/s3-tactical-ui.css",
     "css/shop-8styles-demo.css",
     "css/shop-noir-v2.css",
@@ -95,6 +96,7 @@
     "src/pack-vfx-choreography.js",
     "src/patch-notes.js",
     "src/perf-scheduler.js",
+    "src/perfect10-systems.js",
     "src/real-sfx-engine.js",
     "src/reforge-vfx-engine.js",
     "src/rest-stage.js",
