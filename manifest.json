@@ -1,23 +1,24 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.119",
-  "build": 119,
-  "shellVersion": "20261205v119",
-  "minNativeBuild": 118,
+  "version": "2.0.120",
+  "build": 120,
+  "shellVersion": "20261205v120",
+  "minNativeBuild": 120,
   "date": "2026-12-05",
-  "title": "专注整点 3 分钟微休升级 · 穿透锁屏通知 & 彻底取消点屏 15 下",
+  "title": "热更新引擎真机深度修复 · 彻底解决 iOS 更新卡死与无响应",
   "notes": [
-    "首波游戏内热更包来啦！彻底去掉整点微休逼你狂点 15 下屏幕与强制锁屏等 3 分钟的折腾设定，并把整点护眼微休升级为 iOS 时效性锁屏响铃通知。",
-    "取消整点微休「点 15 下深蹲 + 勾 3 项 + 强等 3 分钟」设定",
-    "整点微休升级 .timeSensitive 手机外部通知 + 修复连环弹窗"
+    "紧急修复 iOS 真机热更新路径解析、WebView 重载阻塞与全屏弹层触摸命中异常，同时完整内置 v119 护眼微休升级（取消点屏 15 下 + 穿透锁屏通知）。",
+    "修复 iOS 原生热更路径软链偏差与重载卡死问题",
+    "修复 iOS 弹窗叠在 WebGL 上触发触摸冻结与模糊卡死",
+    "已内置 v119 整点 3 分钟护眼微休（取消 15 次深蹲点屏 + 锁屏响铃）"
   ],
-  "sizeBytes": 2009999,
-  "sha256": "686045d632daafa27086816acb2da275a97b00841d77c7046a406b8cdfc15a1c",
+  "sizeBytes": 2010952,
+  "sha256": "969871331fd95456b207f0bb75b31a3de57494e1e1c69c5b41ccd0f76cdef151",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.119/packages/mo-hot-2.0.119.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.119/packages/mo-hot-2.0.119.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.119.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.119/mo-hot-2.0.119.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.120/packages/mo-hot-2.0.120.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.120/packages/mo-hot-2.0.120.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.120.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.120/mo-hot-2.0.120.zip"
   ],
   "deleteFiles": [],
   "mandatory": false
