@@ -1,28 +1,41 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.127",
-  "build": 127,
-  "shellVersion": "20261205v127",
+  "version": "2.0.128",
+  "build": 128,
+  "shellVersion": "20261205v128",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-05",
-  "title": "彻底修复右上角菜单点进名片/其他入口后卡住关不掉",
+  "title": "彻底修复 iOS 全站音乐/音效播不了 & 右上角菜单点开卡死关不掉",
   "notes": [
-    "修复 iOS 端打开右上角侧滑菜单后点击训练家名片、成长勋章、版本公告、签到/派遣/拍卖行等入口时，菜单层停留在顶层合成冻结导致关不掉的 BUG！",
-    "彻底修复右上角侧滑菜单切二级界面后卡死关不掉",
-    "放大右上角 ✕ 关闭按钮触控热区 & 强化左侧遮罩轻点即关"
+    "精准根治 v125~v127 在 iOS 端因本地媒体协议 status=0 导致的音乐全哑 + 报错连环风暴，并彻底移除根容器 contain 与抽屉嵌套滚动合成冻结陷阱！",
+    "彻底修复 iOS 端大厅音乐、音乐盒、商店与点击音效全部无法播放",
+    "彻底修复右上角菜单点开卡住、点进名片或其他入口后关不掉",
+    "优化热更节点防旧缓存策略"
   ],
-  "sizeBytes": 17485372,
-  "sha256": "a882e84eb7ef3478ec22e5f2196fb2f0d98f883a1b3319e2f2d660c18ff896cc",
+  "sizeBytes": 17487684,
+  "sha256": "719993e5db0d3fb01ab3233ea2982370eaa399d9321ed6b4872ab75188e6126e",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.127/packages/mo-hot-2.0.127.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.127/packages/mo-hot-2.0.127.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.127.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.127/mo-hot-2.0.127.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.128/packages/mo-hot-2.0.128.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.128/packages/mo-hot-2.0.128.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.128.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.128/mo-hot-2.0.128.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.128",
+      "build": 128,
+      "date": "2026.12.05",
+      "title": "彻底修复 iOS 全站音乐/音效播不了 & 右上角菜单点开卡死关不掉",
+      "notes": [
+        "精准根治 v125~v127 在 iOS 端因本地媒体协议 status=0 导致的音乐全哑 + 报错连环风暴，并彻底移除根容器 contain 与抽屉嵌套滚动合成冻结陷阱！",
+        "彻底修复 iOS 端大厅音乐、音乐盒、商店与点击音效全部无法播放",
+        "彻底修复右上角菜单点开卡住、点进名片或其他入口后关不掉",
+        "优化热更节点防旧缓存策略"
+      ]
+    },
     {
       "version": "2.0.127",
       "build": 127,
@@ -150,18 +163,6 @@
         "彻底根治「只有点进 App 才弹通知」的底层元凶",
         "伴灵远征改为已拥有卡牌品质编队 + 随机盲盒 & 破框遗物大奖",
         "卡包估值升级「温和阶梯版」+ 拍卖行抢拍暴击 & 第 3 天私信还价"
-      ]
-    },
-    {
-      "version": "2.0.116",
-      "build": 116,
-      "date": "2026.12.05",
-      "title": "专注畅跑 · 推送全开 · 得卡改版",
-      "notes": [
-        "本次更新彻底修复了二次专注卡死与锁屏音乐条干扰，升级 1 分钟切后台自动重连、全玩法手机推送通知与得卡挑战每日两场，你的存档与 12GB 离线原画 100% 完好保留。",
-        "专注每天不限次数，彻底解决二次专注卡死",
-        "切后台 1 分钟自动刷新重连（前台绝不误刷）",
-        "干掉锁屏音乐播放条 · 补全全套游戏手机通知"
       ]
     }
   ],
