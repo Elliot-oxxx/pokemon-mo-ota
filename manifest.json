@@ -1,29 +1,55 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.132",
-  "build": 132,
-  "shellVersion": "20261206v132",
-  "minNativeBuild": 121,
+  "version": "2.0.133",
+  "build": 133,
+  "shellVersion": "20261206v133",
+  "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "6 大体验与稳定性核心修复：04:00 日切 · 音乐盒防闪退 · 3D 远征严审 · 惩罚到点秒消",
+  "title": "全新重磅玩法：周度暗影 Boss 讨伐战 · 12只真3D神兽轮换 · 全员半血P2真变身",
   "notes": [
-    "一口气根治音乐盒挑歌卡顿重启、惩罚计时归零消不掉、半夜 12 点弹总结等 6 项高频痛点，抓球屋全道具池也同步补全！",
-    "商店音乐盒防卡死/防重启回主界面（iOS 内存防爆架构）",
-    "惩罚倒计时归零后立现绿色「确认完成」按钮，彻底消除红条残留",
-    "每日总结改为大厂手游标准「凌晨 04:00 日切」，绝不半夜 12 点突袭弹脸"
+    "展示架正式新增「暗影讨伐」与 3 个扩展槽位！每周降临 1 只专属场景真 3D 传说神兽/魔王，真实规划与专注自动释放商业级 3D 打击特效扣血，半血无缝觉醒二阶段形态并切燃曲！",
+    "12 只真 3D 传说神兽/魔王每周一 04:00 轮换，一怪一专属 2D 史诗战场",
+    "接入日厂商用级 Effekseer 3D 粒子打击系统，进场自动清算绝不重播",
+    "12/12 全员半血 ≤50% 开启 P2 二阶段真形态变身 + 双阶段原曲 BGM 无缝切换"
   ],
-  "sizeBytes": 17551814,
-  "sha256": "7fb70e1d9b4e5e292f7c090bd42a1cabce6a9556860c7002255e05fb53cdbcbd",
+  "sizeBytes": 17582666,
+  "sha256": "83ba1100c013c2f4e504572df7a970ee352a98cfff51566256dd55d2a708d211",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.132/packages/mo-hot-2.0.132.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.132/packages/mo-hot-2.0.132.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.132.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.132/mo-hot-2.0.132.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-hot-2.0.133.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-hot-2.0.133.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.133.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.133/mo-hot-2.0.133.zip"
   ],
   "deleteFiles": [],
-  "assetPacks": [],
+  "assetPacks": [
+    {
+      "id": "boss_raid_v1",
+      "title": "周度暗影Boss12套专属战场与双阶段原曲包",
+      "addedInBuild": 133,
+      "sizeBytes": 12744030,
+      "sha256": "334b44bd9b0f6e644c2cb87055384053750714318291a2ed22bfeecb356e2d1b",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-asset-boss_raid_v1-334b44bd.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-asset-boss_raid_v1-334b44bd.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_raid_v1-334b44bd.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.133/mo-asset-boss_raid_v1-334b44bd.zip"
+      ]
+    }
+  ],
   "recentReleases": [
+    {
+      "version": "2.0.133",
+      "build": 133,
+      "date": "2026.12.06",
+      "title": "全新重磅玩法：周度暗影 Boss 讨伐战 · 12只真3D神兽轮换 · 全员半血P2真变身",
+      "notes": [
+        "展示架正式新增「暗影讨伐」与 3 个扩展槽位！每周降临 1 只专属场景真 3D 传说神兽/魔王，真实规划与专注自动释放商业级 3D 打击特效扣血，半血无缝觉醒二阶段形态并切燃曲！",
+        "12 只真 3D 传说神兽/魔王每周一 04:00 轮换，一怪一专属 2D 史诗战场",
+        "接入日厂商用级 Effekseer 3D 粒子打击系统，进场自动清算绝不重播",
+        "12/12 全员半血 ≤50% 开启 P2 二阶段真形态变身 + 双阶段原曲 BGM 无缝切换"
+      ]
+    },
     {
       "version": "2.0.132",
       "build": 132,
@@ -151,18 +177,6 @@
         "新增「增量素材包账本」与断点续补机制",
         "跨多版本更新自动汇总全部跳过版本的改动与清理旧文件",
         "已完整内置 v121 智能锁屏通知精调与名片「已是最新」防误点升级"
-      ]
-    },
-    {
-      "version": "2.0.121",
-      "build": 121,
-      "date": "2026.12.05",
-      "title": "通知防打扰精调 & 名片「已是最新」防误点升级",
-      "notes": [
-        "全面精调锁屏通知触发规则（不重复不打扰、关键节点更准时），移除名片 5 秒测试卡，并升级名片更新卡：已是最新版本直接显示「已是最新 · 暂无更新」，再也不会误点！",
-        "早安 09:00 / 午后 12:00 智能防打扰 & 免费卡包仅留 2/2 满格提醒",
-        "专注暂停 10 分钟「伴灵敲屏」与有氧计时达标接入锁屏通知",
-        "移除名片 5 秒通知测试卡，版本卡升级「已是最新 · 暂无更新」提示"
       ]
     }
   ],

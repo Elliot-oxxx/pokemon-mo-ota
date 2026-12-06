@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T10:19:38.961Z",
-  "lastVersion": "2.0.132",
-  "lastBuild": 132,
+  "updatedAt": "2026-12-06T12:45:42.444Z",
+  "lastVersion": "2.0.133",
+  "lastBuild": 133,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -41,6 +41,7 @@
     "css/patch-notes.css",
     "css/perfect10-systems.css",
     "css/s3-tactical-ui.css",
+    "css/shadow-boss-raid.css",
     "css/shop-8styles-demo.css",
     "css/shop-noir-v2.css",
     "css/v85-systems.css",
@@ -100,11 +101,32 @@
     "src/real-sfx-engine.js",
     "src/reforge-vfx-engine.js",
     "src/rest-stage.js",
+    "src/shadow-boss-raid.js",
     "src/stage3d.js",
     "src/state.js",
     "src/theme-vfx-engine.js",
     "src/vfx-arsenal-engine.js"
   ],
   "deletedHistory": [],
-  "assetPacks": []
+  "assetPacks": [
+    {
+      "id": "boss_raid_v1",
+      "title": "周度暗影Boss12套专属战场与双阶段原曲包",
+      "addedInBuild": 133,
+      "paths": [
+        "img/boss_raid",
+        "audio/boss_raid"
+      ],
+      "fileName": "mo-asset-boss_raid_v1-334b44bd.zip",
+      "tag": "v2.0.133",
+      "sizeBytes": 12744030,
+      "sha256": "334b44bd9b0f6e644c2cb87055384053750714318291a2ed22bfeecb356e2d1b",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-asset-boss_raid_v1-334b44bd.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-asset-boss_raid_v1-334b44bd.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_raid_v1-334b44bd.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.133/mo-asset-boss_raid_v1-334b44bd.zip"
+      ]
+    }
+  ]
 }
