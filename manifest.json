@@ -1,25 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.133",
-  "build": 133,
-  "shellVersion": "20261206v133",
+  "version": "2.0.134",
+  "build": 134,
+  "shellVersion": "20261206v134",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "全新重磅玩法：周度暗影 Boss 讨伐战 · 12只真3D神兽轮换 · 全员半血P2真变身",
+  "title": "专项稳定性修复：根治暗影 Boss 讨伐战进场闪退 & 商店卡背选购卡顿闪退",
   "notes": [
-    "展示架正式新增「暗影讨伐」与 3 个扩展槽位！每周降临 1 只专属场景真 3D 传说神兽/魔王，真实规划与专注自动释放商业级 3D 打击特效扣血，半血无缝觉醒二阶段形态并切燃曲！",
-    "12 只真 3D 传说神兽/魔王每周一 04:00 轮换，一怪一专属 2D 史诗战场",
-    "接入日厂商用级 Effekseer 3D 粒子打击系统，进场自动清算绝不重播",
-    "12/12 全员半血 ≤50% 开启 P2 二阶段真形态变身 + 双阶段原曲 BGM 无缝切换"
+    "针对 iPhone 显存峰值做深度专项减负：彻底根治点进暗影讨伐闪退回主页，以及逛商店卡背卡顿/偶发闪退的问题，其他系统零改动。",
+    "周度暗影 Boss 讨伐战 iOS 单上下文防爆内存架构",
+    "商店卡背 3D 滑廊环形复用池 & 双列橱窗每页 20 套分页防爆"
   ],
-  "sizeBytes": 17582666,
-  "sha256": "83ba1100c013c2f4e504572df7a970ee352a98cfff51566256dd55d2a708d211",
+  "sizeBytes": 17596176,
+  "sha256": "b1799b3c794ece6f376589520c905f3a2e74e162d81db5174c1896acea3691d1",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-hot-2.0.133.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-hot-2.0.133.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.133.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.133/mo-hot-2.0.133.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.134/packages/mo-hot-2.0.134.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.134/packages/mo-hot-2.0.134.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.134.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.134/mo-hot-2.0.134.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -38,6 +37,17 @@
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.134",
+      "build": 134,
+      "date": "2026.12.06",
+      "title": "专项稳定性修复：根治暗影 Boss 讨伐战进场闪退 & 商店卡背选购卡顿闪退",
+      "notes": [
+        "针对 iPhone 显存峰值做深度专项减负：彻底根治点进暗影讨伐闪退回主页，以及逛商店卡背卡顿/偶发闪退的问题，其他系统零改动。",
+        "周度暗影 Boss 讨伐战 iOS 单上下文防爆内存架构",
+        "商店卡背 3D 滑廊环形复用池 & 双列橱窗每页 20 套分页防爆"
+      ]
+    },
     {
       "version": "2.0.133",
       "build": 133,
@@ -165,18 +175,6 @@
         "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
         "每日规划任务修复「+6币」假数值 · 伴灵羁绊实时计入任务金币",
         "补齐 2D UR 与全阶伴灵羁绊成长 · 伴灵选择页直显金币加成"
-      ]
-    },
-    {
-      "version": "2.0.122",
-      "build": 122,
-      "date": "2026.12.05",
-      "title": "热更新引擎升级 · 跳过任意版本也能一键全量补齐不漏资源",
-      "notes": [
-        "升级热更新为「全量核心代码 + 增量素材账本」双轨架构：哪怕跳过 5 个、10 个版本没更，之后一次点更新也会自动补齐全部最新代码、中间新增的图片/音频素材与废弃文件清理，支持断点续补！",
-        "新增「增量素材包账本」与断点续补机制",
-        "跨多版本更新自动汇总全部跳过版本的改动与清理旧文件",
-        "已完整内置 v121 智能锁屏通知精调与名片「已是最新」防误点升级"
       ]
     }
   ],
