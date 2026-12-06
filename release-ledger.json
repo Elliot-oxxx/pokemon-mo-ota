@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T15:20:46.010Z",
-  "lastVersion": "2.0.139",
-  "lastBuild": 139,
+  "updatedAt": "2026-12-06T17:38:02.168Z",
+  "lastVersion": "2.0.140",
+  "lastBuild": 140,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -237,6 +237,87 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-asset-exp_rip_b-128861fd.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-exp_rip_b-128861fd.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.139/mo-asset-exp_rip_b-128861fd.zip"
+      ]
+    },
+    {
+      "id": "boss_v2_core_w1_3",
+      "title": "暗影讨伐12动态战场与首领卷1",
+      "addedInBuild": 140,
+      "paths": [
+        "vendor/createjs/createjs.min.js",
+        "img/boss_raid/arenas",
+        "assets/boss_gbf/manifests.json",
+        "assets/boss_gbf/calibration.json",
+        "assets/boss_gbf/enemy_7300213",
+        "assets/boss_gbf/enemy_7300863",
+        "assets/boss_gbf/enemy_7300723",
+        "assets/boss_gbf/enemy_9101263",
+        "assets/boss_gbf/enemy_9101283",
+        "assets/boss_gbf/enemy_9101273",
+        "assets/boss_gbf/enemy_4300733",
+        "assets/boss_gbf/enemy_4300743"
+      ],
+      "fileName": "mo-asset-boss_v2_core_w1_3-695c9756.zip",
+      "tag": "v2.0.140",
+      "sizeBytes": 13561974,
+      "sha256": "695c9756fe3af48cbec78b0e7114806231a1e6adac6ce0a511a16caa51b53ac9",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_core_w1_3-695c9756.zip"
+      ]
+    },
+    {
+      "id": "boss_v2_w4_8",
+      "title": "暗影讨伐多阶段首领卷2",
+      "addedInBuild": 140,
+      "paths": [
+        "assets/boss_gbf/enemy_7300553",
+        "assets/boss_gbf/enemy_7300563",
+        "assets/boss_gbf/enemy_9101303",
+        "assets/boss_gbf/enemy_9101533",
+        "assets/boss_gbf/enemy_8102353",
+        "assets/boss_gbf/enemy_8102703",
+        "assets/boss_gbf/enemy_8101293",
+        "assets/boss_gbf/enemy_8101313",
+        "assets/boss_gbf/enemy_8102313",
+        "assets/boss_gbf/enemy_8102323"
+      ],
+      "fileName": "mo-asset-boss_v2_w4_8-4c01bafc.zip",
+      "tag": "v2.0.140",
+      "sizeBytes": 14340872,
+      "sha256": "4c01bafc2e2cad6ef276fa37418f9f73be4bc225e631e0c1f3594a0d36ab633b",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_w4_8-4c01bafc.zip"
+      ]
+    },
+    {
+      "id": "boss_v2_w9_12",
+      "title": "暗影讨伐多阶段首领卷3",
+      "addedInBuild": 140,
+      "paths": [
+        "assets/boss_gbf/enemy_8102103",
+        "assets/boss_gbf/enemy_8102333",
+        "assets/boss_gbf/enemy_7300653",
+        "assets/boss_gbf/enemy_7300843",
+        "assets/boss_gbf/enemy_8100273",
+        "assets/boss_gbf/enemy_8104253",
+        "assets/boss_gbf/enemy_8101603",
+        "assets/boss_gbf/enemy_8103623"
+      ],
+      "fileName": "mo-asset-boss_v2_w9_12-653996ad.zip",
+      "tag": "v2.0.140",
+      "sizeBytes": 12886120,
+      "sha256": "653996ad5629eade94b804538d5a45f40e08156431acb9e9d55f9952c91d6316",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_w9_12-653996ad.zip"
       ]
     }
   ]

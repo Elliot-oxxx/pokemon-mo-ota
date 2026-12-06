@@ -1,23 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.139",
-  "build": 139,
-  "shellVersion": "20261206v139",
+  "version": "2.0.140",
+  "build": 140,
+  "shellVersion": "20261207v140",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-06",
-  "title": "伴灵探索新增秘境突发奇遇与专属纪念演出",
+  "date": "2026-12-07",
+  "title": "周度暗影讨伐全面重制 · 动态战场与多阶段首领实装",
   "notes": [
-    "伴灵探索玩法内容扩充，旅途中将可能邂逅全新神秘突发事件与定制彩绘演出，欢迎前往体验。",
-    "伴灵探索新增秘境突发事件与专属纪念弹窗"
+    "周度暗影讨伐迎来全面视觉与演出重制，每周降临全新多阶段动态首领与专属动态战场，界面同步精简升级。",
+    "全新 12 周动态首领与专属动态战场实装",
+    "打击特效升级与极简全屏界面优化",
+    "商店音乐盒滑动试听体验与稳定性优化"
   ],
-  "sizeBytes": 17644891,
-  "sha256": "5d922d8c29f6b687a8b962ab1427097f5b47036d3836d939f90bed9eb5b00fc9",
+  "sizeBytes": 17650242,
+  "sha256": "6fb52963a98de36fdb0bbcf8e347159785f43dead754dede3b7ac40f2029cf5d",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-hot-2.0.139.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-hot-2.0.139.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.139.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.139/mo-hot-2.0.139.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-hot-2.0.140.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-hot-2.0.140.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.140.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-hot-2.0.140.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -109,9 +111,60 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-exp_rip_b-128861fd.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.139/mo-asset-exp_rip_b-128861fd.zip"
       ]
+    },
+    {
+      "id": "boss_v2_core_w1_3",
+      "title": "暗影讨伐12动态战场与首领卷1",
+      "addedInBuild": 140,
+      "sizeBytes": 13561974,
+      "sha256": "695c9756fe3af48cbec78b0e7114806231a1e6adac6ce0a511a16caa51b53ac9",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_core_w1_3-695c9756.zip"
+      ]
+    },
+    {
+      "id": "boss_v2_w4_8",
+      "title": "暗影讨伐多阶段首领卷2",
+      "addedInBuild": 140,
+      "sizeBytes": 14340872,
+      "sha256": "4c01bafc2e2cad6ef276fa37418f9f73be4bc225e631e0c1f3594a0d36ab633b",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_w4_8-4c01bafc.zip"
+      ]
+    },
+    {
+      "id": "boss_v2_w9_12",
+      "title": "暗影讨伐多阶段首领卷3",
+      "addedInBuild": 140,
+      "sizeBytes": 12886120,
+      "sha256": "653996ad5629eade94b804538d5a45f40e08156431acb9e9d55f9952c91d6316",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_w9_12-653996ad.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.140",
+      "build": 140,
+      "date": "2026.12.07",
+      "title": "周度暗影讨伐全面重制 · 动态战场与多阶段首领实装",
+      "notes": [
+        "周度暗影讨伐迎来全面视觉与演出重制，每周降临全新多阶段动态首领与专属动态战场，界面同步精简升级。",
+        "全新 12 周动态首领与专属动态战场实装",
+        "打击特效升级与极简全屏界面优化",
+        "商店音乐盒滑动试听体验与稳定性优化"
+      ]
+    },
     {
       "version": "2.0.139",
       "build": 139,
@@ -235,18 +288,6 @@
         "还原大家一直习惯的清透水滴点击音效、音乐盒拨轮音及完成任务/翻卡/升级原声，同时完整保留 v128 的音乐正常播放、零锁屏音乐条与右上角秒开不卡死修复！",
         "全站点击音效 100% 恢复原版清脆水滴音",
         "任务结算、翻卡与升级音效恢复原版配音"
-      ]
-    },
-    {
-      "version": "2.0.128",
-      "build": 128,
-      "date": "2026.12.05",
-      "title": "彻底修复 iOS 全站音乐/音效播不了 & 右上角菜单点开卡死关不掉",
-      "notes": [
-        "精准根治 v125~v127 在 iOS 端因本地媒体协议 status=0 导致的音乐全哑 + 报错连环风暴，并彻底移除根容器 contain 与抽屉嵌套滚动合成冻结陷阱！",
-        "彻底修复 iOS 端大厅音乐、音乐盒、商店与点击音效全部无法播放",
-        "彻底修复右上角菜单点开卡住、点进名片或其他入口后关不掉",
-        "优化热更节点防旧缓存策略"
       ]
     }
   ],
