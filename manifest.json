@@ -1,25 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.136",
-  "build": 136,
-  "shellVersion": "20261206v136",
+  "version": "2.0.137",
+  "build": 137,
+  "shellVersion": "20261206v137",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "精灵球屋重磅升级：50台一机一限定卡池 · 极低概率音乐盒 & 全站8大类主题0重复直出",
+  "title": "精灵球屋补齐「📦 奖池」直达入口 · 窄屏单行排布优化",
   "notes": [
-    "50 款球屋涂装全部进化为专属限定抓卡池（已购机台免解锁卡包抢先抓）！新增极低概率音乐盒（1%）与全站 8 大类外观主题（2%）三层防重直出，抽到支持当场一键换上。",
-    "50 台球屋涂装全面绑定 57 套专属卡池（选项 A 机台特权抢先抓）",
-    "新增极低概率「音乐盒 1% + 全站 8 大类主题 2%」三层防重终极池",
-    "球屋「奖池一览」四段明码概率 + 破壳卡片支持一键立即换上/试听"
+    "在精灵球屋顶栏补回「📦 奖池」金边按钮，同时点击底部限定池提示条也可直接滑出奖池抽屉，随时查看当前机台限定池与全站 8 大类/音乐盒实时收集进度。",
+    "球屋顶栏新增「📦 奖池」按钮 + 底部限定池提示条支持点击直开"
   ],
-  "sizeBytes": 17628033,
-  "sha256": "998961a00770a9ab37ed4461f613eeebbb13cc2e81a2003af1551bcb7e605d3f",
+  "sizeBytes": 17628360,
+  "sha256": "0372db1176c204012142f5c3520f6b32b0921cf54219749047b9f3155add0658",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.136/packages/mo-hot-2.0.136.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.136/packages/mo-hot-2.0.136.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.136.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.136/mo-hot-2.0.136.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.137/packages/mo-hot-2.0.137.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.137/packages/mo-hot-2.0.137.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.137.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.137/mo-hot-2.0.137.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -38,6 +36,16 @@
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.137",
+      "build": 137,
+      "date": "2026.12.06",
+      "title": "精灵球屋补齐「📦 奖池」直达入口 · 窄屏单行排布优化",
+      "notes": [
+        "在精灵球屋顶栏补回「📦 奖池」金边按钮，同时点击底部限定池提示条也可直接滑出奖池抽屉，随时查看当前机台限定池与全站 8 大类/音乐盒实时收集进度。",
+        "球屋顶栏新增「📦 奖池」按钮 + 底部限定池提示条支持点击直开"
+      ]
+    },
     {
       "version": "2.0.136",
       "build": 136,
@@ -164,18 +172,6 @@
         "打开或切回 App 改为四个云端节点同时并发竞速（最快 0.3 秒命中新版，彻底告别单节点旧缓存或卡顿），并且挂着专注/休息倒计时也能自动弹强制热更、更新重载后倒计时一秒不丢！",
         "挂着专注/休息倒计时也能自动弹强制更新（重载无损续接计时）",
         "热更新清单升级为四节点并发竞速（告别 GitHub Pages 10 分钟旧缓存）"
-      ]
-    },
-    {
-      "version": "2.0.125",
-      "build": 125,
-      "date": "2026.12.05",
-      "title": "彻底干掉锁屏音乐条 · 每日规划不封顶衰减 & 方案A违约惩罚 · 一周孵蛋约2次",
-      "notes": [
-        "iOS 端音乐全量切换纯 WebAudio 通道，切回桌面/锁屏彻底告别媒体播放条与误播外放（锁屏通知 100% 保留）；每日规划取消 6 条硬封顶改用衰减法+3分钟防刷+方案A违约惩罚，孵蛋节奏精调至约每周 2 次！",
-        "彻底消除锁屏/控制中心音乐播放条，锁屏通知一条不丢",
-        "取消 6 条封顶改用衰减法 · 3 分钟防秒刷 · 阶梯全清宝箱",
-        "方案 A · 轻重联动：跨 0 点未完成 & 中途点 × 放弃统一算账"
       ]
     }
   ],
