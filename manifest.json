@@ -1,29 +1,41 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.131",
-  "build": 131,
-  "shellVersion": "20261206v131",
+  "version": "2.0.132",
+  "build": 132,
+  "shellVersion": "20261206v132",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "铁血自律双升级：周考 B 级起罚（方案 A 娱乐禁闭+干活赎罪）· 规划专注 10m~10h 自由调时",
+  "title": "6 大体验与稳定性核心修复：04:00 日切 · 音乐盒防闪退 · 3D 远征严审 · 惩罚到点秒消",
   "notes": [
-    "周报不再当老好人，每周一 0 点对「专注 / 健身 / 核心★」三红线终审，B 级起直接上铁链禁闭；规划旁点「▶ 专注」原地自由选时 1 秒开跑！",
-    "周考方案 A：只有 S/A 合格领奖，B/C/D 触发 24h~72h 娱乐铁链禁闭",
-    "规划旁「▶ 专注」原地弹极简选时轻卡片，支持 10 分钟 ~ 10 小时任意调节",
-    "新建规划支持预设默认专注时长 · 大专注页同步补齐 10m~55m 与 4h/5h 档"
+    "一口气根治音乐盒挑歌卡顿重启、惩罚计时归零消不掉、半夜 12 点弹总结等 6 项高频痛点，抓球屋全道具池也同步补全！",
+    "商店音乐盒防卡死/防重启回主界面（iOS 内存防爆架构）",
+    "惩罚倒计时归零后立现绿色「确认完成」按钮，彻底消除红条残留",
+    "每日总结改为大厂手游标准「凌晨 04:00 日切」，绝不半夜 12 点突袭弹脸"
   ],
-  "sizeBytes": 17539044,
-  "sha256": "3cb3e785de6be2540c4f287e69a08f2a89a954e67233a593afe57ea4a0091beb",
+  "sizeBytes": 17551814,
+  "sha256": "7fb70e1d9b4e5e292f7c090bd42a1cabce6a9556860c7002255e05fb53cdbcbd",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.131/packages/mo-hot-2.0.131.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.131/packages/mo-hot-2.0.131.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.131.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.131/mo-hot-2.0.131.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.132/packages/mo-hot-2.0.132.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.132/packages/mo-hot-2.0.132.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.132.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.132/mo-hot-2.0.132.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.132",
+      "build": 132,
+      "date": "2026.12.06",
+      "title": "6 大体验与稳定性核心修复：04:00 日切 · 音乐盒防闪退 · 3D 远征严审 · 惩罚到点秒消",
+      "notes": [
+        "一口气根治音乐盒挑歌卡顿重启、惩罚计时归零消不掉、半夜 12 点弹总结等 6 项高频痛点，抓球屋全道具池也同步补全！",
+        "商店音乐盒防卡死/防重启回主界面（iOS 内存防爆架构）",
+        "惩罚倒计时归零后立现绿色「确认完成」按钮，彻底消除红条残留",
+        "每日总结改为大厂手游标准「凌晨 04:00 日切」，绝不半夜 12 点突袭弹脸"
+      ]
+    },
     {
       "version": "2.0.131",
       "build": 131,
@@ -151,18 +163,6 @@
         "早安 09:00 / 午后 12:00 智能防打扰 & 免费卡包仅留 2/2 满格提醒",
         "专注暂停 10 分钟「伴灵敲屏」与有氧计时达标接入锁屏通知",
         "移除名片 5 秒通知测试卡，版本卡升级「已是最新 · 暂无更新」提示"
-      ]
-    },
-    {
-      "version": "2.0.120",
-      "build": 120,
-      "date": "2026.12.05",
-      "title": "热更新引擎真机深度修复 · 彻底解决 iOS 更新卡死与无响应",
-      "notes": [
-        "紧急修复 iOS 真机热更新路径解析、WebView 重载阻塞与全屏弹层触摸命中异常，同时完整内置 v119 护眼微休升级（取消点屏 15 下 + 穿透锁屏通知）。",
-        "修复 iOS 原生热更路径软链偏差与重载卡死问题",
-        "修复 iOS 弹窗叠在 WebGL 上触发触摸冻结与模糊卡死",
-        "已内置 v119 整点 3 分钟护眼微休（取消 15 次深蹲点屏 + 锁屏响铃）"
       ]
     }
   ],
