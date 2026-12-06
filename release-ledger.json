@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T14:31:37.915Z",
-  "lastVersion": "2.0.137",
-  "lastBuild": 137,
+  "updatedAt": "2026-12-06T15:10:32.537Z",
+  "lastVersion": "2.0.138",
+  "lastBuild": 138,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -126,6 +126,99 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.133/packages/mo-asset-boss_raid_v1-334b44bd.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_raid_v1-334b44bd.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.133/mo-asset-boss_raid_v1-334b44bd.zip"
+      ]
+    },
+    {
+      "id": "hot_covers",
+      "title": "热门曲目二次元黑胶封面",
+      "addedInBuild": 138,
+      "paths": [
+        "img/music_covers/hot"
+      ],
+      "fileName": "mo-asset-hot_covers-df74626a.zip",
+      "tag": "v2.0.138",
+      "sizeBytes": 7173177,
+      "sha256": "df74626a7680e485f1bb8ab1647ddfda79b67010f74f4840296b410031255062",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.138/packages/mo-asset-hot_covers-df74626a.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.138/packages/mo-asset-hot_covers-df74626a.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-hot_covers-df74626a.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_covers-df74626a.zip"
+      ]
+    },
+    {
+      "id": "hot_audio_1",
+      "title": "热门曲目曲库卷1",
+      "addedInBuild": 138,
+      "paths": [
+        "audio/music_box/hot/p1"
+      ],
+      "fileName": "",
+      "tag": "v2.0.138",
+      "sizeBytes": 86044221,
+      "sha256": "2d4e38206bd4ba8a0b1ad22f11ddc8f098fc928bd1174ff6bdb1426874c49c6e",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_audio_1-2d4e3820.zip"
+      ]
+    },
+    {
+      "id": "hot_audio_2",
+      "title": "热门曲目曲库卷2",
+      "addedInBuild": 138,
+      "paths": [
+        "audio/music_box/hot/p2"
+      ],
+      "fileName": "",
+      "tag": "v2.0.138",
+      "sizeBytes": 87874203,
+      "sha256": "63594d36ea0f5b11211097200051838937756d7c2a2a2a07d4634a525b0238b6",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_audio_2-63594d36.zip"
+      ]
+    },
+    {
+      "id": "hot_audio_3",
+      "title": "热门曲目曲库卷3",
+      "addedInBuild": 138,
+      "paths": [
+        "audio/music_box/hot/p3"
+      ],
+      "fileName": "",
+      "tag": "v2.0.138",
+      "sizeBytes": 94501861,
+      "sha256": "7734263d24197d142c58ca399c0719efe9e850a0005d384687b95883a0ed96e1",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_audio_3-7734263d.zip"
+      ]
+    },
+    {
+      "id": "hot_audio_4",
+      "title": "热门曲目曲库卷4",
+      "addedInBuild": 138,
+      "paths": [
+        "audio/music_box/hot/p4"
+      ],
+      "fileName": "",
+      "tag": "v2.0.138",
+      "sizeBytes": 85073200,
+      "sha256": "4e0166bba0a66cda10eee5c521e354a6bb8c1c9f6d141ba35e76da6e1742cfaa",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_audio_4-4e0166bb.zip"
+      ]
+    },
+    {
+      "id": "hot_audio_5",
+      "title": "热门曲目曲库卷5",
+      "addedInBuild": 138,
+      "paths": [
+        "audio/music_box/hot/p5"
+      ],
+      "fileName": "",
+      "tag": "v2.0.138",
+      "sizeBytes": 85096727,
+      "sha256": "157c4525452dd993b981a0a80c93c8c9eb5af8022518a14a9cbb32987eedc683",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_audio_5-157c4525.zip"
       ]
     }
   ]
