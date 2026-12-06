@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.135",
-  "build": 135,
-  "shellVersion": "20261206v135",
+  "version": "2.0.136",
+  "build": 136,
+  "shellVersion": "20261206v136",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "暗影 Boss 正式周赛规则定档 · 伴灵加成重构 · 快龙原色官模升级",
+  "title": "精灵球屋重磅升级：50台一机一限定卡池 · 极低概率音乐盒 & 全站8大类主题0重复直出",
   "notes": [
-    "W10 洛奇亚换装真双骑神兽蕾冠王，12 只 Boss 固定每周一 00:00 轮换且今晚 12 点正式首战免罚；伴灵金币加成彻底对齐真实稀有度，闪光快龙同步切换为经典 62 动作普通快龙。",
-    "W10 替换真双形态「双骑冥王 · 蕾冠王」+ 12 只固定每周轮换",
-    "首周定档今晚 00:00 正式开战（今晚免罚）+ 跨周零漏算防重机制",
-    "伴灵金币加成彻底对齐真实稀有度 + 闪光快龙换回 62 动作普通快龙"
+    "50 款球屋涂装全部进化为专属限定抓卡池（已购机台免解锁卡包抢先抓）！新增极低概率音乐盒（1%）与全站 8 大类外观主题（2%）三层防重直出，抽到支持当场一键换上。",
+    "50 台球屋涂装全面绑定 57 套专属卡池（选项 A 机台特权抢先抓）",
+    "新增极低概率「音乐盒 1% + 全站 8 大类主题 2%」三层防重终极池",
+    "球屋「奖池一览」四段明码概率 + 破壳卡片支持一键立即换上/试听"
   ],
-  "sizeBytes": 17600134,
-  "sha256": "b8044731f16282a1217c5413fff33c34a1b115f0469fb85fce578b17634f66a3",
+  "sizeBytes": 17628033,
+  "sha256": "998961a00770a9ab37ed4461f613eeebbb13cc2e81a2003af1551bcb7e605d3f",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.135/packages/mo-hot-2.0.135.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.135/packages/mo-hot-2.0.135.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.135.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.135/mo-hot-2.0.135.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.136/packages/mo-hot-2.0.136.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.136/packages/mo-hot-2.0.136.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.136.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.136/mo-hot-2.0.136.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -38,6 +38,18 @@
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.136",
+      "build": 136,
+      "date": "2026.12.06",
+      "title": "精灵球屋重磅升级：50台一机一限定卡池 · 极低概率音乐盒 & 全站8大类主题0重复直出",
+      "notes": [
+        "50 款球屋涂装全部进化为专属限定抓卡池（已购机台免解锁卡包抢先抓）！新增极低概率音乐盒（1%）与全站 8 大类外观主题（2%）三层防重直出，抽到支持当场一键换上。",
+        "50 台球屋涂装全面绑定 57 套专属卡池（选项 A 机台特权抢先抓）",
+        "新增极低概率「音乐盒 1% + 全站 8 大类主题 2%」三层防重终极池",
+        "球屋「奖池一览」四段明码概率 + 破壳卡片支持一键立即换上/试听"
+      ]
+    },
     {
       "version": "2.0.135",
       "build": 135,
@@ -164,18 +176,6 @@
         "彻底消除锁屏/控制中心音乐播放条，锁屏通知一条不丢",
         "取消 6 条封顶改用衰减法 · 3 分钟防秒刷 · 阶梯全清宝箱",
         "方案 A · 轻重联动：跨 0 点未完成 & 中途点 × 放弃统一算账"
-      ]
-    },
-    {
-      "version": "2.0.124",
-      "build": 124,
-      "date": "2026.12.05",
-      "title": "彻底修复热更 80% 解压校验失败 & 强制热更/伴灵羁绊实算全量就绪",
-      "notes": [
-        "修复旧壳热更解压超过 256KB 大文件时卡 80% 报错的根因（存量设备无需重装即可秒更），同时完整合入游戏内强制流光进度条热更与每日规划伴灵羁绊实时加成！",
-        "彻底修复热更新卡 80% 解压校验失败（兼容 v2.0.122 免重装直升）",
-        "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
-        "每日规划修复「+6币」假数值 · 伴灵羁绊实时计入任务金币"
       ]
     }
   ],
