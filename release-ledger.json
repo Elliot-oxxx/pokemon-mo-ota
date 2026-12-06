@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T15:10:32.537Z",
-  "lastVersion": "2.0.138",
-  "lastBuild": 138,
+  "updatedAt": "2026-12-06T15:20:46.010Z",
+  "lastVersion": "2.0.139",
+  "lastBuild": 139,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -219,6 +219,24 @@
       "sha256": "157c4525452dd993b981a0a80c93c8c9eb5af8022518a14a9cbb32987eedc683",
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_audio_5-157c4525.zip"
+      ]
+    },
+    {
+      "id": "exp_rip_b",
+      "title": "伴灵远征风格B告别插画",
+      "addedInBuild": 139,
+      "paths": [
+        "img/ui_pro/expedition_rip_b.webp"
+      ],
+      "fileName": "mo-asset-exp_rip_b-128861fd.zip",
+      "tag": "v2.0.139",
+      "sizeBytes": 84928,
+      "sha256": "128861fd5749ce780ed8d00dac19e224ebdb90010a761949fdcf5d6b5278e78f",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-asset-exp_rip_b-128861fd.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-asset-exp_rip_b-128861fd.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-exp_rip_b-128861fd.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.139/mo-asset-exp_rip_b-128861fd.zip"
       ]
     }
   ]

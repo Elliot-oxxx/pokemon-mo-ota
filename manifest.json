@@ -1,25 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.138",
-  "build": 138,
-  "shellVersion": "20261206v138",
+  "version": "2.0.139",
+  "build": 139,
+  "shellVersion": "20261206v139",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "音乐盒热门曲库大扩充 · 暗影讨伐全屏视觉与多项体验优化",
+  "title": "伴灵探索新增秘境突发奇遇与专属纪念演出",
   "notes": [
-    "音乐盒新增「热门曲目」精选专题曲库，同步优化暗影讨伐全屏比例、精灵球屋展示界面与伴灵探索派遣体验。",
-    "音乐盒新增「热门曲目」专题分类",
-    "暗影讨伐全屏画面与精灵球屋展示升级",
-    "伴灵探索派遣显示与状态校验修复"
+    "伴灵探索玩法内容扩充，旅途中将可能邂逅全新神秘突发事件与定制彩绘演出，欢迎前往体验。",
+    "伴灵探索新增秘境突发事件与专属纪念弹窗"
   ],
-  "sizeBytes": 17635999,
-  "sha256": "34ada4d5d95871acb231464f076b2637b6922a45797c73464dbe76867cf59182",
+  "sizeBytes": 17644891,
+  "sha256": "5d922d8c29f6b687a8b962ab1427097f5b47036d3836d939f90bed9eb5b00fc9",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.138/packages/mo-hot-2.0.138.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.138/packages/mo-hot-2.0.138.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.138.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-hot-2.0.138.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-hot-2.0.139.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-hot-2.0.139.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.139.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.139/mo-hot-2.0.139.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -98,9 +96,32 @@
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.138/mo-asset-hot_audio_5-157c4525.zip"
       ]
+    },
+    {
+      "id": "exp_rip_b",
+      "title": "伴灵远征风格B告别插画",
+      "addedInBuild": 139,
+      "sizeBytes": 84928,
+      "sha256": "128861fd5749ce780ed8d00dac19e224ebdb90010a761949fdcf5d6b5278e78f",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-asset-exp_rip_b-128861fd.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.139/packages/mo-asset-exp_rip_b-128861fd.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-exp_rip_b-128861fd.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.139/mo-asset-exp_rip_b-128861fd.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.139",
+      "build": 139,
+      "date": "2026.12.06",
+      "title": "伴灵探索新增秘境突发奇遇与专属纪念演出",
+      "notes": [
+        "伴灵探索玩法内容扩充，旅途中将可能邂逅全新神秘突发事件与定制彩绘演出，欢迎前往体验。",
+        "伴灵探索新增秘境突发事件与专属纪念弹窗"
+      ]
+    },
     {
       "version": "2.0.138",
       "build": 138,
@@ -226,17 +247,6 @@
         "彻底修复 iOS 端大厅音乐、音乐盒、商店与点击音效全部无法播放",
         "彻底修复右上角菜单点开卡住、点进名片或其他入口后关不掉",
         "优化热更节点防旧缓存策略"
-      ]
-    },
-    {
-      "version": "2.0.127",
-      "build": 127,
-      "date": "2026.12.05",
-      "title": "彻底修复右上角菜单点进名片/其他入口后卡住关不掉",
-      "notes": [
-        "修复 iOS 端打开右上角侧滑菜单后点击训练家名片、成长勋章、版本公告、签到/派遣/拍卖行等入口时，菜单层停留在顶层合成冻结导致关不掉的 BUG！",
-        "彻底修复右上角侧滑菜单切二级界面后卡死关不掉",
-        "放大右上角 ✕ 关闭按钮触控热区 & 强化左侧遮罩轻点即关"
       ]
     }
   ],
