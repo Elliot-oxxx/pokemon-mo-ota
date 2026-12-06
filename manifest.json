@@ -1,29 +1,41 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.130",
-  "build": 130,
-  "shellVersion": "20261206v130",
+  "version": "2.0.131",
+  "build": 131,
+  "shellVersion": "20261206v131",
   "minNativeBuild": 121,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "满分完整体大升级：规划×专注打通 · 30天冒险纪行 · 伴灵方向A · 拍卖悬赏 · 自律周报",
+  "title": "铁血自律双升级：周考 B 级起罚（方案 A 娱乐禁闭+干活赎罪）· 规划专注 10m~10h 自由调时",
   "notes": [
-    "不动主页与展示架排版，把规划、专注、复盘、伴灵羁绊、赛季纪行、拍卖行悬赏与存档备份焊成完整闭环，100% 兼容原有存档与 12GB 离线原画！",
-    "规划一键直通专注 · 今日核心★ · 明日预排 · 周日自律周报",
-    "上线单机版「30 天冒险纪行」（1~30 级）+ 新手 3 日轻指南",
-    "伴灵方向 A（本命平权 + 全链路联动 + 树果直喂）"
+    "周报不再当老好人，每周一 0 点对「专注 / 健身 / 核心★」三红线终审，B 级起直接上铁链禁闭；规划旁点「▶ 专注」原地自由选时 1 秒开跑！",
+    "周考方案 A：只有 S/A 合格领奖，B/C/D 触发 24h~72h 娱乐铁链禁闭",
+    "规划旁「▶ 专注」原地弹极简选时轻卡片，支持 10 分钟 ~ 10 小时任意调节",
+    "新建规划支持预设默认专注时长 · 大专注页同步补齐 10m~55m 与 4h/5h 档"
   ],
-  "sizeBytes": 17522318,
-  "sha256": "35641593ec61a261fd1b6e4ea1a491f5574c6aac804c5507ab2d4fb6b701c2ad",
+  "sizeBytes": 17539044,
+  "sha256": "3cb3e785de6be2540c4f287e69a08f2a89a954e67233a593afe57ea4a0091beb",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.130/packages/mo-hot-2.0.130.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.130/packages/mo-hot-2.0.130.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.130.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.130/mo-hot-2.0.130.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.131/packages/mo-hot-2.0.131.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.131/packages/mo-hot-2.0.131.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.131.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.131/mo-hot-2.0.131.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [],
   "recentReleases": [
+    {
+      "version": "2.0.131",
+      "build": 131,
+      "date": "2026.12.06",
+      "title": "铁血自律双升级：周考 B 级起罚（方案 A 娱乐禁闭+干活赎罪）· 规划专注 10m~10h 自由调时",
+      "notes": [
+        "周报不再当老好人，每周一 0 点对「专注 / 健身 / 核心★」三红线终审，B 级起直接上铁链禁闭；规划旁点「▶ 专注」原地自由选时 1 秒开跑！",
+        "周考方案 A：只有 S/A 合格领奖，B/C/D 触发 24h~72h 娱乐铁链禁闭",
+        "规划旁「▶ 专注」原地弹极简选时轻卡片，支持 10 分钟 ~ 10 小时任意调节",
+        "新建规划支持预设默认专注时长 · 大专注页同步补齐 10m~55m 与 4h/5h 档"
+      ]
+    },
     {
       "version": "2.0.130",
       "build": 130,
@@ -151,17 +163,6 @@
         "修复 iOS 原生热更路径软链偏差与重载卡死问题",
         "修复 iOS 弹窗叠在 WebGL 上触发触摸冻结与模糊卡死",
         "已内置 v119 整点 3 分钟护眼微休（取消 15 次深蹲点屏 + 锁屏响铃）"
-      ]
-    },
-    {
-      "version": "2.0.119",
-      "build": 119,
-      "date": "2026.12.05",
-      "title": "专注整点 3 分钟微休升级 · 穿透锁屏通知 & 彻底取消点屏 15 下",
-      "notes": [
-        "首波游戏内热更包来啦！彻底去掉整点微休逼你狂点 15 下屏幕与强制锁屏等 3 分钟的折腾设定，并把整点护眼微休升级为 iOS 时效性锁屏响铃通知。",
-        "取消整点微休「点 15 下深蹲 + 勾 3 项 + 强等 3 分钟」设定",
-        "整点微休升级 .timeSensitive 手机外部通知 + 修复连环弹窗"
       ]
     }
   ],
