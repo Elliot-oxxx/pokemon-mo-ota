@@ -1,24 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.134",
-  "build": 134,
-  "shellVersion": "20261206v134",
+  "version": "2.0.135",
+  "build": 135,
+  "shellVersion": "20261206v135",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-06",
-  "title": "专项稳定性修复：根治暗影 Boss 讨伐战进场闪退 & 商店卡背选购卡顿闪退",
+  "title": "暗影 Boss 正式周赛规则定档 · 伴灵加成重构 · 快龙原色官模升级",
   "notes": [
-    "针对 iPhone 显存峰值做深度专项减负：彻底根治点进暗影讨伐闪退回主页，以及逛商店卡背卡顿/偶发闪退的问题，其他系统零改动。",
-    "周度暗影 Boss 讨伐战 iOS 单上下文防爆内存架构",
-    "商店卡背 3D 滑廊环形复用池 & 双列橱窗每页 20 套分页防爆"
+    "W10 洛奇亚换装真双骑神兽蕾冠王，12 只 Boss 固定每周一 00:00 轮换且今晚 12 点正式首战免罚；伴灵金币加成彻底对齐真实稀有度，闪光快龙同步切换为经典 62 动作普通快龙。",
+    "W10 替换真双形态「双骑冥王 · 蕾冠王」+ 12 只固定每周轮换",
+    "首周定档今晚 00:00 正式开战（今晚免罚）+ 跨周零漏算防重机制",
+    "伴灵金币加成彻底对齐真实稀有度 + 闪光快龙换回 62 动作普通快龙"
   ],
-  "sizeBytes": 17596176,
-  "sha256": "b1799b3c794ece6f376589520c905f3a2e74e162d81db5174c1896acea3691d1",
+  "sizeBytes": 17600134,
+  "sha256": "b8044731f16282a1217c5413fff33c34a1b115f0469fb85fce578b17634f66a3",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.134/packages/mo-hot-2.0.134.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.134/packages/mo-hot-2.0.134.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.134.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.134/mo-hot-2.0.134.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.135/packages/mo-hot-2.0.135.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.135/packages/mo-hot-2.0.135.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.135.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.135/mo-hot-2.0.135.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -37,6 +38,18 @@
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.135",
+      "build": 135,
+      "date": "2026.12.06",
+      "title": "暗影 Boss 正式周赛规则定档 · 伴灵加成重构 · 快龙原色官模升级",
+      "notes": [
+        "W10 洛奇亚换装真双骑神兽蕾冠王，12 只 Boss 固定每周一 00:00 轮换且今晚 12 点正式首战免罚；伴灵金币加成彻底对齐真实稀有度，闪光快龙同步切换为经典 62 动作普通快龙。",
+        "W10 替换真双形态「双骑冥王 · 蕾冠王」+ 12 只固定每周轮换",
+        "首周定档今晚 00:00 正式开战（今晚免罚）+ 跨周零漏算防重机制",
+        "伴灵金币加成彻底对齐真实稀有度 + 闪光快龙换回 62 动作普通快龙"
+      ]
+    },
     {
       "version": "2.0.134",
       "build": 134,
@@ -163,18 +176,6 @@
         "彻底修复热更新卡 80% 解压校验失败（兼容 v2.0.122 免重装直升）",
         "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
         "每日规划修复「+6币」假数值 · 伴灵羁绊实时计入任务金币"
-      ]
-    },
-    {
-      "version": "2.0.123",
-      "build": 123,
-      "date": "2026.12.05",
-      "title": "强制游戏内进度条热更 & 每日规划伴灵羁绊实时计入金币",
-      "notes": [
-        "打开游戏有新版直接弹窗强制原地更新（带流光进度条、不跳转出去）；每日规划任务彻底告别「+6币」旧显示，实时显示当前出战伴灵羁绊加成并精准算进每张任务卡的金币！",
-        "打开即弹窗强制更新 · 界面内带进度条原地秒更不跳转",
-        "每日规划任务修复「+6币」假数值 · 伴灵羁绊实时计入任务金币",
-        "补齐 2D UR 与全阶伴灵羁绊成长 · 伴灵选择页直显金币加成"
       ]
     }
   ],
