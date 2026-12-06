@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.140",
-  "build": 140,
-  "shellVersion": "20261207v140",
+  "version": "2.0.141",
+  "build": 141,
+  "shellVersion": "20261207v141",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
@@ -13,13 +13,13 @@
     "打击特效升级与极简全屏界面优化",
     "商店音乐盒滑动试听体验与稳定性优化"
   ],
-  "sizeBytes": 17650242,
-  "sha256": "6fb52963a98de36fdb0bbcf8e347159785f43dead754dede3b7ac40f2029cf5d",
+  "sizeBytes": 18341679,
+  "sha256": "bfebdf31ac46ef0bfa87f51e40da06524260df09bb7af15df5b8a538a7a2f24b",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-hot-2.0.140.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-hot-2.0.140.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.140.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-hot-2.0.140.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-hot-2.0.141.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-hot-2.0.141.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.141.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.141/mo-hot-2.0.141.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -115,47 +115,47 @@
     {
       "id": "boss_v2_core_w1_3",
       "title": "暗影讨伐12动态战场与首领卷1",
-      "addedInBuild": 140,
-      "sizeBytes": 13561974,
-      "sha256": "695c9756fe3af48cbec78b0e7114806231a1e6adac6ce0a511a16caa51b53ac9",
+      "addedInBuild": 141,
+      "sizeBytes": 13581751,
+      "sha256": "aee8db93a7685bb7e361988c2bf2caaf8e816f22bbdfa74d97f6cfc3838bdf8d",
       "urls": [
-        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
-        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
-        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_core_w1_3-695c9756.zip",
-        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_core_w1_3-695c9756.zip"
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-asset-boss_v2_core_w1_3-aee8db93.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-asset-boss_v2_core_w1_3-aee8db93.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_core_w1_3-aee8db93.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.141/mo-asset-boss_v2_core_w1_3-aee8db93.zip"
       ]
     },
     {
       "id": "boss_v2_w4_8",
       "title": "暗影讨伐多阶段首领卷2",
-      "addedInBuild": 140,
-      "sizeBytes": 14340872,
-      "sha256": "4c01bafc2e2cad6ef276fa37418f9f73be4bc225e631e0c1f3594a0d36ab633b",
+      "addedInBuild": 141,
+      "sizeBytes": 14525755,
+      "sha256": "33bf6fb7f416cdba0bb9b6baee808b680ade03e3e0c3e5e3d40da10527ec785d",
       "urls": [
-        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
-        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
-        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w4_8-4c01bafc.zip",
-        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_w4_8-4c01bafc.zip"
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-asset-boss_v2_w4_8-33bf6fb7.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-asset-boss_v2_w4_8-33bf6fb7.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w4_8-33bf6fb7.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.141/mo-asset-boss_v2_w4_8-33bf6fb7.zip"
       ]
     },
     {
       "id": "boss_v2_w9_12",
       "title": "暗影讨伐多阶段首领卷3",
-      "addedInBuild": 140,
-      "sizeBytes": 12886120,
-      "sha256": "653996ad5629eade94b804538d5a45f40e08156431acb9e9d55f9952c91d6316",
+      "addedInBuild": 141,
+      "sizeBytes": 13062411,
+      "sha256": "296edc298b7563025796422681c0f77a8070cd2bdcc9ad1471835061ba63f0d8",
       "urls": [
-        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
-        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.140/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
-        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w9_12-653996ad.zip",
-        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.140/mo-asset-boss_v2_w9_12-653996ad.zip"
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-asset-boss_v2_w9_12-296edc29.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-asset-boss_v2_w9_12-296edc29.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w9_12-296edc29.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.141/mo-asset-boss_v2_w9_12-296edc29.zip"
       ]
     }
   ],
   "recentReleases": [
     {
-      "version": "2.0.140",
-      "build": 140,
+      "version": "2.0.141",
+      "build": 141,
       "date": "2026.12.07",
       "title": "周度暗影讨伐全面重制 · 动态战场与多阶段首领实装",
       "notes": [
