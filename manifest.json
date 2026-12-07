@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.146",
-  "build": 146,
-  "shellVersion": "20261207v146",
+  "version": "2.0.147",
+  "build": 147,
+  "shellVersion": "20261207v147",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "自律周报 12 套全屏演出实装 · 商店防闪退与球屋体验大优化",
+  "title": "暗影 Boss 讨伐存档修复 · 200 套 L2D 并入主页与惩罚舞台 · 曲库官方音质重制",
   "notes": [
-    "全新 12 套跨品类全屏自律周报与多档进阶评级正式上线，同步带来商店高精角色流畅度修复、精灵球屋奖池精简优化及全员福利补偿。",
-    "自律周报全面重制：12 套全屏演出与进阶评级上线",
-    "精灵球屋奖池精简优化 · 全员发放 +2 枚街机币补偿",
-    "体能特训体验升级与随机鼓励礼盒实装"
+    "修复周度暗影 Boss 讨伐进度重启回满问题；移除独立休息舞台并将全部 200 套高精 L2D 完整并入主页与惩罚舞台；同步对音乐盒曲库进行全量官方音质重制升级。",
+    "周度暗影 Boss 讨伐进度永久存档修复",
+    "移除独立休息舞台 · 200 套 L2D 全量并入主页背景与惩罚舞台",
+    "音乐盒全曲库音质排查与 62 首官方音源重制升级"
   ],
-  "sizeBytes": 18618704,
-  "sha256": "c79269795cd291da01a12ecdcfdae9d6afdaceaef9571ba2e4479aa07601b59d",
+  "sizeBytes": 19067756,
+  "sha256": "7ed6a57f6b7c4d93fc56ebbe97b9bfb27f453a0cfad646919ccf6897781fd81e",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-hot-2.0.146.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-hot-2.0.146.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.146.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.146/mo-hot-2.0.146.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-hot-2.0.147.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-hot-2.0.147.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.147.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-hot-2.0.147.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -163,9 +163,84 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine41_v145-493e22cb.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.146/mo-asset-spine41_v145-493e22cb.zip"
       ]
+    },
+    {
+      "id": "spine40_patch_v147",
+      "title": "Spine 4.0 防闪退补丁",
+      "addedInBuild": 147,
+      "sizeBytes": 230563,
+      "sha256": "48ff79c480baa1d062c70ffb2bbf3cb1876bfc15eccd12f308b86306ef325ee1",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-asset-spine40_patch_v147-48ff79c4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-asset-spine40_patch_v147-48ff79c4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine40_patch_v147-48ff79c4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-spine40_patch_v147-48ff79c4.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_1",
+      "title": "官方高音质重制音频 (卷 1/5)",
+      "addedInBuild": 147,
+      "sizeBytes": 69472158,
+      "sha256": "f101ef40f8aaef9d4aa3f5c1f6ad06a77479f1d29603ccdf857cd1642d2417a0",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_1-f101ef40.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_2",
+      "title": "官方高音质重制音频 (卷 2/5)",
+      "addedInBuild": 147,
+      "sizeBytes": 68046534,
+      "sha256": "7e35f7e9486e1448fa011ae6e42d2d46a992d301a3ac7f14bdcdd016894431bc",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_2-7e35f7e9.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_3",
+      "title": "官方高音质重制音频 (卷 3/5)",
+      "addedInBuild": 147,
+      "sizeBytes": 69010375,
+      "sha256": "39af7517a61578c99c6a19abe5988ba80aa3b63adc56777ab67a014a053d923f",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_3-39af7517.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_4",
+      "title": "官方高音质重制音频 (卷 4/5)",
+      "addedInBuild": 147,
+      "sizeBytes": 68718439,
+      "sha256": "0ff5df08556534683250d52bcce92aea4fe5c7f8f207b67564c1e467340c70c4",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_4-0ff5df08.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_5",
+      "title": "官方高音质重制音频 (卷 5/5)",
+      "addedInBuild": 147,
+      "sizeBytes": 66832252,
+      "sha256": "db01bef9a2d0f7e4522dd85f6a1e87f4abbe83dad82793d88f2b99e71723784b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_5-db01bef9.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.147",
+      "build": 147,
+      "date": "2026.12.07",
+      "title": "暗影 Boss 讨伐存档修复 · 200 套 L2D 并入主页与惩罚舞台 · 曲库官方音质重制",
+      "notes": [
+        "修复周度暗影 Boss 讨伐进度重启回满问题；移除独立休息舞台并将全部 200 套高精 L2D 完整并入主页与惩罚舞台；同步对音乐盒曲库进行全量官方音质重制升级。",
+        "周度暗影 Boss 讨伐进度永久存档修复",
+        "移除独立休息舞台 · 200 套 L2D 全量并入主页背景与惩罚舞台",
+        "音乐盒全曲库音质排查与 62 首官方音源重制升级"
+      ]
+    },
     {
       "version": "2.0.146",
       "build": 146,
@@ -287,18 +362,6 @@
         "12 只真 3D 传说神兽/魔王每周一 04:00 轮换，一怪一专属 2D 史诗战场",
         "接入日厂商用级 Effekseer 3D 粒子打击系统，进场自动清算绝不重播",
         "12/12 全员半血 ≤50% 开启 P2 二阶段真形态变身 + 双阶段原曲 BGM 无缝切换"
-      ]
-    },
-    {
-      "version": "2.0.132",
-      "build": 132,
-      "date": "2026.12.06",
-      "title": "6 大体验与稳定性核心修复：04:00 日切 · 音乐盒防闪退 · 3D 远征严审 · 惩罚到点秒消",
-      "notes": [
-        "一口气根治音乐盒挑歌卡顿重启、惩罚计时归零消不掉、半夜 12 点弹总结等 6 项高频痛点，抓球屋全道具池也同步补全！",
-        "商店音乐盒防卡死/防重启回主界面（iOS 内存防爆架构）",
-        "惩罚倒计时归零后立现绿色「确认完成」按钮，彻底消除红条残留",
-        "每日总结改为大厂手游标准「凌晨 04:00 日切」，绝不半夜 12 点突袭弹脸"
       ]
     }
   ],

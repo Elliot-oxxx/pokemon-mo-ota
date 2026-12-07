@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T11:28:48.166Z",
-  "lastVersion": "2.0.146",
-  "lastBuild": 146,
+  "updatedAt": "2026-12-07T12:54:58.131Z",
+  "lastVersion": "2.0.147",
+  "lastBuild": 147,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -338,6 +338,156 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-asset-spine41_v145-493e22cb.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine41_v145-493e22cb.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.146/mo-asset-spine41_v145-493e22cb.zip"
+      ]
+    },
+    {
+      "id": "spine40_patch_v147",
+      "title": "Spine 4.0 防闪退补丁",
+      "addedInBuild": 147,
+      "paths": [
+        "vendor/spine/spine-player4.0.js"
+      ],
+      "fileName": "mo-asset-spine40_patch_v147-48ff79c4.zip",
+      "tag": "v2.0.147",
+      "sizeBytes": 230563,
+      "sha256": "48ff79c480baa1d062c70ffb2bbf3cb1876bfc15eccd12f308b86306ef325ee1",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-asset-spine40_patch_v147-48ff79c4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-asset-spine40_patch_v147-48ff79c4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine40_patch_v147-48ff79c4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-spine40_patch_v147-48ff79c4.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_1",
+      "title": "官方高音质重制音频 (卷 1/5)",
+      "addedInBuild": 147,
+      "paths": [
+        "audio/music_box/aot/aot_under_tree.mp3",
+        "audio/music_box/ba_hsr/ba_re_aoharu.mp3",
+        "audio/music_box/ba_hsr/ba_unwelcome.mp3",
+        "audio/music_box/ba_hsr/hsr_white_night.mp3",
+        "audio/music_box/classic_anime/cls_op_new_genesis.mp3",
+        "audio/music_box/csm_kenshi/kenshi_loser.mp3",
+        "audio/music_box/frieren/frieren_grassy_hill.mp3",
+        "audio/music_box/frieren/frieren_time_flows.mp3",
+        "audio/music_box/hot/p1/hot_tttt_02_22710045.mp3",
+        "audio/music_box/hot/p1/hot_tttt_03_3317845602.mp3",
+        "audio/music_box/hot/p1/hot_tttt_06_404184375.mp3",
+        "audio/music_box/hot/p1/hot_tttt_07_1963704575.mp3",
+        "audio/music_box/hot/p1/hot_tttt_08_466126387.mp3",
+        "audio/music_box/hot/p1/hot_tttt_09_413961906.mp3"
+      ],
+      "fileName": "",
+      "tag": "v2.0.147",
+      "sizeBytes": 69472158,
+      "sha256": "f101ef40f8aaef9d4aa3f5c1f6ad06a77479f1d29603ccdf857cd1642d2417a0",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_1-f101ef40.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_2",
+      "title": "官方高音质重制音频 (卷 2/5)",
+      "addedInBuild": 147,
+      "paths": [
+        "audio/music_box/hot/p1/hot_tttt_10_596884.mp3",
+        "audio/music_box/hot/p1/hot_tttt_12_786689.mp3",
+        "audio/music_box/hot/p1/hot_tttt_13_1935910567.mp3",
+        "audio/music_box/hot/p1/hot_tttt_16_29786305.mp3",
+        "audio/music_box/hot/p2/hot_tttt_19_775653.mp3",
+        "audio/music_box/hot/p2/hot_tttt_22_406300340.mp3",
+        "audio/music_box/hot/p2/hot_tttt_25_2101463342.mp3",
+        "audio/music_box/hot/p2/hot_tttt_26_22683613.mp3",
+        "audio/music_box/hot/p2/hot_tttt_28_34532509.mp3",
+        "audio/music_box/hot/p2/hot_tttt_32_477839732.mp3",
+        "audio/music_box/hot/p2/hot_tttt_35_22651151.mp3"
+      ],
+      "fileName": "",
+      "tag": "v2.0.147",
+      "sizeBytes": 68046534,
+      "sha256": "7e35f7e9486e1448fa011ae6e42d2d46a992d301a3ac7f14bdcdd016894431bc",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_2-7e35f7e9.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_3",
+      "title": "官方高音质重制音频 (卷 3/5)",
+      "addedInBuild": 147,
+      "paths": [
+        "audio/music_box/hot/p3/hot_tttt_41_19039399.mp3",
+        "audio/music_box/hot/p3/hot_tttt_43_1406460507.mp3",
+        "audio/music_box/hot/p3/hot_tttt_44_22652526.mp3",
+        "audio/music_box/hot/p3/hot_tttt_47_3361295293.mp3",
+        "audio/music_box/hot/p3/hot_tttt_48_1418284311.mp3",
+        "audio/music_box/hot/p3/hot_tttt_51_28718934.mp3",
+        "audio/music_box/hot/p3/hot_tttt_52_26383055.mp3",
+        "audio/music_box/hot/p3/hot_tttt_53_22736703.mp3",
+        "audio/music_box/hot/p4/hot_tttt_55_2735307688.mp3",
+        "audio/music_box/hot/p4/hot_tttt_57_3357653408.mp3",
+        "audio/music_box/hot/p4/hot_tttt_58_3342666762.mp3",
+        "audio/music_box/hot/p4/hot_tttt_60_22062998.mp3"
+      ],
+      "fileName": "",
+      "tag": "v2.0.147",
+      "sizeBytes": 69010375,
+      "sha256": "39af7517a61578c99c6a19abe5988ba80aa3b63adc56777ab67a014a053d923f",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_3-39af7517.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_4",
+      "title": "官方高音质重制音频 (卷 4/5)",
+      "addedInBuild": 147,
+      "paths": [
+        "audio/music_box/hot/p4/hot_tttt_62_1452449052.mp3",
+        "audio/music_box/hot/p4/hot_tttt_65_2699501152.mp3",
+        "audio/music_box/hot/p4/hot_tttt_67_1452448266.mp3",
+        "audio/music_box/hot/p5/hot_tttt_73_734475.mp3",
+        "audio/music_box/hot/p5/hot_tttt_74_22776740.mp3",
+        "audio/music_box/hot/p5/hot_tttt_76_3343935488.mp3",
+        "audio/music_box/hot/p5/hot_tttt_78_22642065.mp3",
+        "audio/music_box/hot/p5/hot_tttt_80_3347571414.mp3",
+        "audio/music_box/hot/p5/hot_tttt_81_1332957194.mp3",
+        "audio/music_box/hot/p5/hot_tttt_82_734670.mp3",
+        "audio/music_box/hot/p5/hot_tttt_85_2720696874.mp3",
+        "audio/music_box/hot/p5/hot_tttt_86_1898113522.mp3",
+        "audio/music_box/hot/p5/hot_tttt_89_3343261126.mp3"
+      ],
+      "fileName": "",
+      "tag": "v2.0.147",
+      "sizeBytes": 68718439,
+      "sha256": "0ff5df08556534683250d52bcce92aea4fe5c7f8f207b67564c1e467340c70c4",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_4-0ff5df08.zip"
+      ]
+    },
+    {
+      "id": "music_hq_v147_5",
+      "title": "官方高音质重制音频 (卷 5/5)",
+      "addedInBuild": 147,
+      "paths": [
+        "audio/music_box/jazzhiphop/jh_nujabes_feather.mp3",
+        "audio/music_box/kanye/kanye_all_of_lights.mp3",
+        "audio/music_box/kanye/kanye_bound_2.mp3",
+        "audio/music_box/kanye/kanye_cant_tell.mp3",
+        "audio/music_box/kanye/kanye_gold_digger.mp3",
+        "audio/music_box/naruto/naruto_girei.mp3",
+        "audio/music_box/naruto/naruto_go.mp3",
+        "audio/music_box/naruto/naruto_guren.mp3",
+        "audio/music_box/naruto/naruto_seishun.mp3",
+        "audio/music_box/naruto/naruto_sign.mp3",
+        "audio/music_box/oshinoko_yoasobi/oshi_fatale.mp3",
+        "audio/music_box/shinkai_radwimps/rad_mitsuha.mp3"
+      ],
+      "fileName": "",
+      "tag": "v2.0.147",
+      "sizeBytes": 66832252,
+      "sha256": "db01bef9a2d0f7e4522dd85f6a1e87f4abbe83dad82793d88f2b99e71723784b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_5-db01bef9.zip"
       ]
     }
   ]
