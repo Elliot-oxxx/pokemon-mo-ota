@@ -1,24 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.149",
-  "build": 149,
-  "shellVersion": "20261207v149",
+  "version": "2.0.150",
+  "build": 150,
+  "shellVersion": "20261207v150",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "精简移除休息计时模块 · 每周周报主题顺序轮换升级",
+  "title": "每周周报角色与主页主题完全同步",
   "notes": [
-    "彻底精简移除「休息」计时入口与长专注金库，专注倒计时更纯粹聚焦；同步调整每周周报演出为按顺序逐周解锁轮换，每周打开都有新鲜感。",
-    "全面移除「休息」模块与主页快捷入口",
-    "12 套周报演出改为每周自动顺序轮换"
+    "周报结算画面现已全面跟随你当前装备的主页主题角色出场，并进一步精简规则抽屉交互。",
+    "周报出场角色严格同步当前主页主题"
   ],
-  "sizeBytes": 18964336,
-  "sha256": "dcae8019071254f9f12de869a97c019928a28b98097cfff711c5edfd0f125bf7",
+  "sizeBytes": 18964736,
+  "sha256": "49907ba88edd33d9067c5d8d9d52befa1c06f88b06261052ae1492b1234d1be8",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.149/packages/mo-hot-2.0.149.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.149/packages/mo-hot-2.0.149.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.149.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.149/mo-hot-2.0.149.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.150/packages/mo-hot-2.0.150.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.150/packages/mo-hot-2.0.150.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.150.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.150/mo-hot-2.0.150.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -229,6 +228,16 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.150",
+      "build": 150,
+      "date": "2026.12.07",
+      "title": "每周周报角色与主页主题完全同步",
+      "notes": [
+        "周报结算画面现已全面跟随你当前装备的主页主题角色出场，并进一步精简规则抽屉交互。",
+        "周报出场角色严格同步当前主页主题"
+      ]
+    },
+    {
       "version": "2.0.149",
       "build": 149,
       "date": "2026.12.07",
@@ -349,18 +358,6 @@
         "精灵球屋全系列机台内容迎来重磅扩充，更多限定藏品、音画与主题奖励等你亲自探索发现。",
         "精灵球屋各主题机台专属藏品池上线",
         "球屋开奖演出与快捷应用体验升级"
-      ]
-    },
-    {
-      "version": "2.0.135",
-      "build": 135,
-      "date": "2026.12.06",
-      "title": "暗影 Boss 正式周赛规则定档 · 伴灵加成重构 · 快龙原色官模升级",
-      "notes": [
-        "W10 洛奇亚换装真双骑神兽蕾冠王，12 只 Boss 固定每周一 00:00 轮换且今晚 12 点正式首战免罚；伴灵金币加成彻底对齐真实稀有度，闪光快龙同步切换为经典 62 动作普通快龙。",
-        "W10 替换真双形态「双骑冥王 · 蕾冠王」+ 12 只固定每周轮换",
-        "首周定档今晚 00:00 正式开战（今晚免罚）+ 跨周零漏算防重机制",
-        "伴灵金币加成彻底对齐真实稀有度 + 闪光快龙换回 62 动作普通快龙"
       ]
     }
   ],
