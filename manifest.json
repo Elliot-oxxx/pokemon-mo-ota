@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.147",
-  "build": 147,
-  "shellVersion": "20261207v147",
+  "version": "2.0.148",
+  "build": 148,
+  "shellVersion": "20261207v148",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "暗影 Boss 讨伐存档修复 · 200 套 L2D 并入主页与惩罚舞台 · 曲库官方音质重制",
+  "title": "勋章密匣主题入库修复 · 全站发奖与装扮同步专项修缮",
   "notes": [
-    "修复周度暗影 Boss 讨伐进度重启回满问题；移除独立休息舞台并将全部 200 套高精 L2D 完整并入主页与惩罚舞台；同步对音乐盒曲库进行全量官方音质重制升级。",
-    "周度暗影 Boss 讨伐进度永久存档修复",
-    "移除独立休息舞台 · 200 套 L2D 全量并入主页背景与惩罚舞台",
-    "音乐盒全曲库音质排查与 62 首官方音源重制升级"
+    "彻底修复勋章墙「主题解封密匣」抽中主页主题后未入库与快捷换装失灵问题，并全面排查修复全站奖励发放、装扮装备及勋章计数细节。",
+    "勋章墙「主题解封密匣」永久入库与一键换装修复",
+    "全站多处奖励到账与装扮快捷换装同步修复",
+    "荣耀勋章进度统计与引导跳转细节完善"
   ],
-  "sizeBytes": 19067756,
-  "sha256": "7ed6a57f6b7c4d93fc56ebbe97b9bfb27f453a0cfad646919ccf6897781fd81e",
+  "sizeBytes": 19071929,
+  "sha256": "1ae480c29fd563fa5abaed7d325e1b608e2eee03e9c2dee4575fed6ba4708198",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-hot-2.0.147.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.147/packages/mo-hot-2.0.147.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.147.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-hot-2.0.147.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.148/packages/mo-hot-2.0.148.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.148/packages/mo-hot-2.0.148.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.148.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.148/mo-hot-2.0.148.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -230,6 +230,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.148",
+      "build": 148,
+      "date": "2026.12.07",
+      "title": "勋章密匣主题入库修复 · 全站发奖与装扮同步专项修缮",
+      "notes": [
+        "彻底修复勋章墙「主题解封密匣」抽中主页主题后未入库与快捷换装失灵问题，并全面排查修复全站奖励发放、装扮装备及勋章计数细节。",
+        "勋章墙「主题解封密匣」永久入库与一键换装修复",
+        "全站多处奖励到账与装扮快捷换装同步修复",
+        "荣耀勋章进度统计与引导跳转细节完善"
+      ]
+    },
+    {
       "version": "2.0.147",
       "build": 147,
       "date": "2026.12.07",
@@ -350,18 +362,6 @@
         "针对 iPhone 显存峰值做深度专项减负：彻底根治点进暗影讨伐闪退回主页，以及逛商店卡背卡顿/偶发闪退的问题，其他系统零改动。",
         "周度暗影 Boss 讨伐战 iOS 单上下文防爆内存架构",
         "商店卡背 3D 滑廊环形复用池 & 双列橱窗每页 20 套分页防爆"
-      ]
-    },
-    {
-      "version": "2.0.133",
-      "build": 133,
-      "date": "2026.12.06",
-      "title": "全新重磅玩法：周度暗影 Boss 讨伐战 · 12只真3D神兽轮换 · 全员半血P2真变身",
-      "notes": [
-        "展示架正式新增「暗影讨伐」与 3 个扩展槽位！每周降临 1 只专属场景真 3D 传说神兽/魔王，真实规划与专注自动释放商业级 3D 打击特效扣血，半血无缝觉醒二阶段形态并切燃曲！",
-        "12 只真 3D 传说神兽/魔王每周一 04:00 轮换，一怪一专属 2D 史诗战场",
-        "接入日厂商用级 Effekseer 3D 粒子打击系统，进场自动清算绝不重播",
-        "12/12 全员半血 ≤50% 开启 P2 二阶段真形态变身 + 双阶段原曲 BGM 无缝切换"
       ]
     }
   ],
