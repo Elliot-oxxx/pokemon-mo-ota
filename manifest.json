@@ -1,25 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.148",
-  "build": 148,
-  "shellVersion": "20261207v148",
+  "version": "2.0.149",
+  "build": 149,
+  "shellVersion": "20261207v149",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "勋章密匣主题入库修复 · 全站发奖与装扮同步专项修缮",
+  "title": "精简移除休息计时模块 · 每周周报主题顺序轮换升级",
   "notes": [
-    "彻底修复勋章墙「主题解封密匣」抽中主页主题后未入库与快捷换装失灵问题，并全面排查修复全站奖励发放、装扮装备及勋章计数细节。",
-    "勋章墙「主题解封密匣」永久入库与一键换装修复",
-    "全站多处奖励到账与装扮快捷换装同步修复",
-    "荣耀勋章进度统计与引导跳转细节完善"
+    "彻底精简移除「休息」计时入口与长专注金库，专注倒计时更纯粹聚焦；同步调整每周周报演出为按顺序逐周解锁轮换，每周打开都有新鲜感。",
+    "全面移除「休息」模块与主页快捷入口",
+    "12 套周报演出改为每周自动顺序轮换"
   ],
-  "sizeBytes": 19071929,
-  "sha256": "1ae480c29fd563fa5abaed7d325e1b608e2eee03e9c2dee4575fed6ba4708198",
+  "sizeBytes": 18964336,
+  "sha256": "dcae8019071254f9f12de869a97c019928a28b98097cfff711c5edfd0f125bf7",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.148/packages/mo-hot-2.0.148.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.148/packages/mo-hot-2.0.148.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.148.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.148/mo-hot-2.0.148.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.149/packages/mo-hot-2.0.149.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.149/packages/mo-hot-2.0.149.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.149.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.149/mo-hot-2.0.149.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -230,6 +229,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.149",
+      "build": 149,
+      "date": "2026.12.07",
+      "title": "精简移除休息计时模块 · 每周周报主题顺序轮换升级",
+      "notes": [
+        "彻底精简移除「休息」计时入口与长专注金库，专注倒计时更纯粹聚焦；同步调整每周周报演出为按顺序逐周解锁轮换，每周打开都有新鲜感。",
+        "全面移除「休息」模块与主页快捷入口",
+        "12 套周报演出改为每周自动顺序轮换"
+      ]
+    },
+    {
       "version": "2.0.148",
       "build": 148,
       "date": "2026.12.07",
@@ -351,17 +361,6 @@
         "W10 替换真双形态「双骑冥王 · 蕾冠王」+ 12 只固定每周轮换",
         "首周定档今晚 00:00 正式开战（今晚免罚）+ 跨周零漏算防重机制",
         "伴灵金币加成彻底对齐真实稀有度 + 闪光快龙换回 62 动作普通快龙"
-      ]
-    },
-    {
-      "version": "2.0.134",
-      "build": 134,
-      "date": "2026.12.06",
-      "title": "专项稳定性修复：根治暗影 Boss 讨伐战进场闪退 & 商店卡背选购卡顿闪退",
-      "notes": [
-        "针对 iPhone 显存峰值做深度专项减负：彻底根治点进暗影讨伐闪退回主页，以及逛商店卡背卡顿/偶发闪退的问题，其他系统零改动。",
-        "周度暗影 Boss 讨伐战 iOS 单上下文防爆内存架构",
-        "商店卡背 3D 滑廊环形复用池 & 双列橱窗每页 20 套分页防爆"
       ]
     }
   ],
