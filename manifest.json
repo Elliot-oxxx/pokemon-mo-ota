@@ -1,23 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.150",
-  "build": 150,
-  "shellVersion": "20261207v150",
+  "version": "2.0.151",
+  "build": 151,
+  "shellVersion": "20261207v151",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "每周周报角色与主页主题完全同步",
+  "title": "异色闪光宝可梦与全卡伴灵树果养成 · 每周趣味挑战与主题自选券",
   "notes": [
-    "周报结算画面现已全面跟随你当前装备的主页主题角色出场，并进一步精简规则抽屉交互。",
-    "周报出场角色严格同步当前主页主题"
+    "宝可梦扩展包与培育孵蛋现已支持邂逅异色闪光宝可梦，图鉴与伴灵全面开放全卡直喂文柚果。",
+    "每日趣味挑战升级为每周趣味挑战，全清可领未拥有主页主题与黑胶音乐盒双大奖。",
+    "自律周报高阶主题奖励升级为主题自选券，商店及全站所有主题解锁均加入确认弹窗防误触。"
   ],
-  "sizeBytes": 18964736,
-  "sha256": "49907ba88edd33d9067c5d8d9d52befa1c06f88b06261052ae1492b1234d1be8",
+  "sizeBytes": 18985298,
+  "sha256": "4e60ebb5164319700d63a046526c11a953d46638f0e2e940dffeacff963676bb",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.150/packages/mo-hot-2.0.150.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.150/packages/mo-hot-2.0.150.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.150.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.150/mo-hot-2.0.150.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.151/packages/mo-hot-2.0.151.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.151/packages/mo-hot-2.0.151.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.151.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.151/mo-hot-2.0.151.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -228,6 +229,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.151",
+      "build": 151,
+      "date": "2026.12.07",
+      "title": "异色闪光宝可梦与全卡伴灵树果养成 · 每周趣味挑战与主题自选券上线",
+      "notes": [
+        "全新异色闪光宝可梦收藏体系与全卡平权树果养成正式上线！同步将每日趣味挑战升级为每周趣味挑战、周报主题奖励升级为主题自选券，并为全站主题解锁加入二次确认弹窗防误触。",
+        "异色闪光宝可梦邂逅 & 全卡平权树果养成",
+        "「每日趣味挑战」升级为「每周趣味挑战」",
+        "周报主题奖励改为「主题自选券」+ 解锁防误触确认窗"
+      ]
+    },
+    {
       "version": "2.0.150",
       "build": 150,
       "date": "2026.12.07",
@@ -347,17 +360,6 @@
       "notes": [
         "优化精灵球屋顶部功能栏布局，补齐奖池浏览入口，提升单手竖屏操作顺手度。",
         "精灵球屋顶部功能栏与奖池入口优化"
-      ]
-    },
-    {
-      "version": "2.0.136",
-      "build": 136,
-      "date": "2026.12.06",
-      "title": "精灵球屋内容扩充与主题藏品升级",
-      "notes": [
-        "精灵球屋全系列机台内容迎来重磅扩充，更多限定藏品、音画与主题奖励等你亲自探索发现。",
-        "精灵球屋各主题机台专属藏品池上线",
-        "球屋开奖演出与快捷应用体验升级"
       ]
     }
   ],
