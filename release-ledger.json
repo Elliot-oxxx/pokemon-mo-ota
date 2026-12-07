@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T04:44:22.750Z",
-  "lastVersion": "2.0.143",
-  "lastBuild": 143,
+  "updatedAt": "2026-12-07T11:28:48.166Z",
+  "lastVersion": "2.0.146",
+  "lastBuild": 146,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -45,6 +45,7 @@
     "css/shop-8styles-demo.css",
     "css/shop-noir-v2.css",
     "css/v85-systems.css",
+    "css/weekly-settlement-v2.css",
     "data/anime_3d_manifest.js",
     "data/auction_bidders_manifest.js",
     "data/base_catalog_cache.json",
@@ -105,7 +106,8 @@
     "src/stage3d.js",
     "src/state.js",
     "src/theme-vfx-engine.js",
-    "src/vfx-arsenal-engine.js"
+    "src/vfx-arsenal-engine.js",
+    "src/weekly-settlement-v2.js"
   ],
   "deletedHistory": [],
   "assetPacks": [
@@ -318,6 +320,24 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-asset-boss_v2_w9_12-296edc29.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w9_12-296edc29.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.141/mo-asset-boss_v2_w9_12-296edc29.zip"
+      ]
+    },
+    {
+      "id": "spine41_v145",
+      "title": "Spine4.1防闪退渲染引擎补丁",
+      "addedInBuild": 146,
+      "paths": [
+        "vendor/spine/spine-player4.1.js"
+      ],
+      "fileName": "mo-asset-spine41_v145-493e22cb.zip",
+      "tag": "v2.0.146",
+      "sizeBytes": 540354,
+      "sha256": "493e22cba18742842b3565bea6c51a66184195246b5ef4fdf4ee41e45bac99f2",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-asset-spine41_v145-493e22cb.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-asset-spine41_v145-493e22cb.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine41_v145-493e22cb.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.146/mo-asset-spine41_v145-493e22cb.zip"
       ]
     }
   ]

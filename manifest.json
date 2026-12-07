@@ -1,24 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.143",
-  "build": 143,
-  "shellVersion": "20261207v143",
+  "version": "2.0.146",
+  "build": 146,
+  "shellVersion": "20261207v146",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "全量异常惩罚解除与金币返还补丁",
+  "title": "自律周报 12 套全屏演出实装 · 商店防闪退与球屋体验大优化",
   "notes": [
-    "彻底清除当前挂起的全部异常惩罚队列与锁定状态，并将扣除金币返还至账户余额。",
-    "一键清除挂起惩罚与锁定限制",
-    "扣除金币自动退回账户"
+    "全新 12 套跨品类全屏自律周报与多档进阶评级正式上线，同步带来商店高精角色流畅度修复、精灵球屋奖池精简优化及全员福利补偿。",
+    "自律周报全面重制：12 套全屏演出与进阶评级上线",
+    "精灵球屋奖池精简优化 · 全员发放 +2 枚街机币补偿",
+    "体能特训体验升级与随机鼓励礼盒实装"
   ],
-  "sizeBytes": 18442071,
-  "sha256": "7895193202a4f9d681fa00e09169ce711b61e329885246f246a8f63f7b8dba50",
+  "sizeBytes": 18618704,
+  "sha256": "c79269795cd291da01a12ecdcfdae9d6afdaceaef9571ba2e4479aa07601b59d",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.143/packages/mo-hot-2.0.143.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.143/packages/mo-hot-2.0.143.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.143.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.143/mo-hot-2.0.143.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-hot-2.0.146.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-hot-2.0.146.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.146.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.146/mo-hot-2.0.146.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -149,9 +150,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-boss_v2_w9_12-296edc29.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.141/mo-asset-boss_v2_w9_12-296edc29.zip"
       ]
+    },
+    {
+      "id": "spine41_v145",
+      "title": "Spine4.1防闪退渲染引擎补丁",
+      "addedInBuild": 146,
+      "sizeBytes": 540354,
+      "sha256": "493e22cba18742842b3565bea6c51a66184195246b5ef4fdf4ee41e45bac99f2",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-asset-spine41_v145-493e22cb.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.146/packages/mo-asset-spine41_v145-493e22cb.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine41_v145-493e22cb.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.146/mo-asset-spine41_v145-493e22cb.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.146",
+      "build": 146,
+      "date": "2026.12.07",
+      "title": "自律周报 12 套全屏演出实装 · 商店防闪退与球屋体验大优化",
+      "notes": [
+        "全新 12 套跨品类全屏自律周报与多档进阶评级正式上线，同步带来商店高精角色流畅度修复、精灵球屋奖池精简优化及全员福利补偿。",
+        "自律周报全面重制：12 套全屏演出与进阶评级上线",
+        "精灵球屋奖池精简优化 · 全员发放 +2 枚街机币补偿",
+        "体能特训体验升级与随机鼓励礼盒实装"
+      ]
+    },
     {
       "version": "2.0.143",
       "build": 143,
@@ -273,18 +299,6 @@
         "商店音乐盒防卡死/防重启回主界面（iOS 内存防爆架构）",
         "惩罚倒计时归零后立现绿色「确认完成」按钮，彻底消除红条残留",
         "每日总结改为大厂手游标准「凌晨 04:00 日切」，绝不半夜 12 点突袭弹脸"
-      ]
-    },
-    {
-      "version": "2.0.131",
-      "build": 131,
-      "date": "2026.12.06",
-      "title": "铁血自律双升级：周考 B 级起罚（方案 A 娱乐禁闭+干活赎罪）· 规划专注 10m~10h 自由调时",
-      "notes": [
-        "周报不再当老好人，每周一 0 点对「专注 / 健身 / 核心★」三红线终审，B 级起直接上铁链禁闭；规划旁点「▶ 专注」原地自由选时 1 秒开跑！",
-        "周考方案 A：只有 S/A 合格领奖，B/C/D 触发 24h~72h 娱乐铁链禁闭",
-        "规划旁「▶ 专注」原地弹极简选时轻卡片，支持 10 分钟 ~ 10 小时任意调节",
-        "新建规划支持预设默认专注时长 · 大专注页同步补齐 10m~55m 与 4h/5h 档"
       ]
     }
   ],
