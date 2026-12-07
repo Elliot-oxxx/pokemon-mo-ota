@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.151",
-  "build": 151,
-  "shellVersion": "20261207v151",
+  "version": "2.0.152",
+  "build": 152,
+  "shellVersion": "20261207v152",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "异色闪光宝可梦与全卡伴灵树果养成 · 每周趣味挑战与主题自选券",
+  "title": "主页视野全面净空 · 全新右翼战术侧栏上线",
   "notes": [
-    "宝可梦扩展包与培育孵蛋现已支持邂逅异色闪光宝可梦，图鉴与伴灵全面开放全卡直喂文柚果。",
-    "每日趣味挑战升级为每周趣味挑战，全清可领未拥有主页主题与黑胶音乐盒双大奖。",
-    "自律周报高阶主题奖励升级为主题自选券，商店及全站所有主题解锁均加入确认弹窗防误触。"
+    "撤掉主页顶部大横条并调轻顶部渐变，胡桃蝴蝶结、兔耳等角色头饰完整透亮呈现。",
+    "全新上线右侧极细半透战术翼栏，自由专注、今日规划圆环、培育孵蛋、得卡挑战与主题换肤/纯赏一键直达。",
+    "主页左下精简保留精灵球计时台，同步优化 iOS 真机低温渲染与横幅避让。"
   ],
-  "sizeBytes": 18985298,
-  "sha256": "4e60ebb5164319700d63a046526c11a953d46638f0e2e940dffeacff963676bb",
+  "sizeBytes": 18988720,
+  "sha256": "fde6102f6d0388f87dbf7e089da3d16717b6d358f1e86790ea1591fe95d05e16",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.151/packages/mo-hot-2.0.151.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.151/packages/mo-hot-2.0.151.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.151.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.151/mo-hot-2.0.151.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.152/packages/mo-hot-2.0.152.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.152/packages/mo-hot-2.0.152.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.152.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.152/mo-hot-2.0.152.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -229,6 +229,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.152",
+      "build": 152,
+      "date": "2026.12.07",
+      "title": "主页视野全面净空 · 全新右翼战术侧栏上线",
+      "notes": [
+        "彻底移除原先挡住角色头顶的顶部大横条，全新升级极细半透右翼战术侧栏，大幅释放主页上半屏立绘视野。",
+        "主页顶部大横条退场，角色头饰完整呈现",
+        "全新右侧竖排半透战术翼栏"
+      ]
+    },
+    {
       "version": "2.0.151",
       "build": 151,
       "date": "2026.12.07",
@@ -350,16 +361,6 @@
         "音乐盒新增「热门曲目」专题分类",
         "暗影讨伐全屏画面与精灵球屋展示升级",
         "伴灵探索派遣显示与状态校验修复"
-      ]
-    },
-    {
-      "version": "2.0.137",
-      "build": 137,
-      "date": "2026.12.06",
-      "title": "精灵球屋界面优化与体验微调",
-      "notes": [
-        "优化精灵球屋顶部功能栏布局，补齐奖池浏览入口，提升单手竖屏操作顺手度。",
-        "精灵球屋顶部功能栏与奖池入口优化"
       ]
     }
   ],
