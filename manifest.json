@@ -1,25 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.141",
-  "build": 141,
-  "shellVersion": "20261207v141",
+  "version": "2.0.142",
+  "build": 142,
+  "shellVersion": "20261207v142",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "周度暗影讨伐全面重制 · 动态战场与多阶段首领实装",
+  "title": "周报首周异常惩罚修复与金币退还",
   "notes": [
-    "周度暗影讨伐迎来全面视觉与演出重制，每周降临全新多阶段动态首领与专属动态战场，界面同步精简升级。",
-    "全新 12 周动态首领与专属动态战场实装",
-    "打击特效升级与极简全屏界面优化",
-    "商店音乐盒滑动试听体验与稳定性优化"
+    "修复新上线周报跨周时异常触发惩罚的问题，已自动解除异常限制并原额退还扣除金币。",
+    "自动解除上周周报异常惩罚并退还金币"
   ],
-  "sizeBytes": 18341679,
-  "sha256": "bfebdf31ac46ef0bfa87f51e40da06524260df09bb7af15df5b8a538a7a2f24b",
+  "sizeBytes": 18440921,
+  "sha256": "bb7d41ea252c784b9e8eebac8ea25e8a372e08c60870dae22a41c8285fe748d0",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-hot-2.0.141.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.141/packages/mo-hot-2.0.141.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.141.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.141/mo-hot-2.0.141.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.142/packages/mo-hot-2.0.142.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.142/packages/mo-hot-2.0.142.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.142.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.142/mo-hot-2.0.142.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -154,6 +152,16 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.142",
+      "build": 142,
+      "date": "2026.12.07",
+      "title": "周报首周异常惩罚修复与金币退还",
+      "notes": [
+        "修复新上线周报跨周时异常触发惩罚的问题，已自动解除异常限制并原额退还扣除金币。",
+        "自动解除上周周报异常惩罚并退还金币"
+      ]
+    },
+    {
       "version": "2.0.141",
       "build": 141,
       "date": "2026.12.07",
@@ -277,17 +285,6 @@
         "规划一键直通专注 · 今日核心★ · 明日预排 · 周日自律周报",
         "上线单机版「30 天冒险纪行」（1~30 级）+ 新手 3 日轻指南",
         "伴灵方向 A（本命平权 + 全链路联动 + 树果直喂）"
-      ]
-    },
-    {
-      "version": "2.0.129",
-      "build": 129,
-      "date": "2026.12.05",
-      "title": "100% 还原原版点击音效与全站交互音效",
-      "notes": [
-        "还原大家一直习惯的清透水滴点击音效、音乐盒拨轮音及完成任务/翻卡/升级原声，同时完整保留 v128 的音乐正常播放、零锁屏音乐条与右上角秒开不卡死修复！",
-        "全站点击音效 100% 恢复原版清脆水滴音",
-        "任务结算、翻卡与升级音效恢复原版配音"
       ]
     }
   ],
