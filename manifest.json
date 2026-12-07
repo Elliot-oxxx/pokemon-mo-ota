@@ -1,23 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.142",
-  "build": 142,
-  "shellVersion": "20261207v142",
+  "version": "2.0.143",
+  "build": 143,
+  "shellVersion": "20261207v143",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-07",
-  "title": "周报首周异常惩罚修复与金币退还",
+  "title": "全量异常惩罚解除与金币返还补丁",
   "notes": [
-    "修复新上线周报跨周时异常触发惩罚的问题，已自动解除异常限制并原额退还扣除金币。",
-    "自动解除上周周报异常惩罚并退还金币"
+    "彻底清除当前挂起的全部异常惩罚队列与锁定状态，并将扣除金币返还至账户余额。",
+    "一键清除挂起惩罚与锁定限制",
+    "扣除金币自动退回账户"
   ],
-  "sizeBytes": 18440921,
-  "sha256": "bb7d41ea252c784b9e8eebac8ea25e8a372e08c60870dae22a41c8285fe748d0",
+  "sizeBytes": 18442071,
+  "sha256": "7895193202a4f9d681fa00e09169ce711b61e329885246f246a8f63f7b8dba50",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.142/packages/mo-hot-2.0.142.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.142/packages/mo-hot-2.0.142.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.142.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.142/mo-hot-2.0.142.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.143/packages/mo-hot-2.0.143.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.143/packages/mo-hot-2.0.143.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.143.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.143/mo-hot-2.0.143.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -152,6 +153,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.143",
+      "build": 143,
+      "date": "2026.12.07",
+      "title": "全量异常惩罚解除与金币返还补丁",
+      "notes": [
+        "彻底清除当前挂起的全部异常惩罚队列与锁定状态，并将扣除金币返还至账户余额。",
+        "一键清除挂起惩罚与锁定限制",
+        "扣除金币自动退回账户"
+      ]
+    },
+    {
       "version": "2.0.142",
       "build": 142,
       "date": "2026.12.07",
@@ -273,18 +285,6 @@
         "周考方案 A：只有 S/A 合格领奖，B/C/D 触发 24h~72h 娱乐铁链禁闭",
         "规划旁「▶ 专注」原地弹极简选时轻卡片，支持 10 分钟 ~ 10 小时任意调节",
         "新建规划支持预设默认专注时长 · 大专注页同步补齐 10m~55m 与 4h/5h 档"
-      ]
-    },
-    {
-      "version": "2.0.130",
-      "build": 130,
-      "date": "2026.12.06",
-      "title": "满分完整体大升级：规划×专注打通 · 30天冒险纪行 · 伴灵方向A · 拍卖悬赏 · 自律周报",
-      "notes": [
-        "不动主页与展示架排版，把规划、专注、复盘、伴灵羁绊、赛季纪行、拍卖行悬赏与存档备份焊成完整闭环，100% 兼容原有存档与 12GB 离线原画！",
-        "规划一键直通专注 · 今日核心★ · 明日预排 · 周日自律周报",
-        "上线单机版「30 天冒险纪行」（1~30 级）+ 新手 3 日轻指南",
-        "伴灵方向 A（本命平权 + 全链路联动 + 树果直喂）"
       ]
     }
   ],
