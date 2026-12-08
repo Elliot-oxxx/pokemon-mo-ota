@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T15:23:16.017Z",
-  "lastVersion": "2.0.160",
-  "lastBuild": 160,
+  "updatedAt": "2026-12-08T15:52:12.171Z",
+  "lastVersion": "2.0.161",
+  "lastBuild": 161,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -590,6 +590,26 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.160/packages/mo-asset-spine40_vram_v160-daec2a8b.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine40_vram_v160-daec2a8b.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.160/mo-asset-spine40_vram_v160-daec2a8b.zip"
+      ]
+    },
+    {
+      "id": "page_flip_sfx_v161",
+      "title": "重制清脆自然翻页原声",
+      "addedInBuild": 161,
+      "paths": [
+        "audio/sfx_real/page_flip_single.mp3",
+        "audio/sfx_real/page_flip_stiff.mp3",
+        "audio/sfx_real/page_flip_thick.mp3"
+      ],
+      "fileName": "mo-asset-page_flip_sfx_v161-45d3976d.zip",
+      "tag": "v2.0.161",
+      "sizeBytes": 15212,
+      "sha256": "45d3976dd8ea75a9b7a144e92000ac9d4817bbdbc9e8ecdcd7ad6cafd175ba07",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-asset-page_flip_sfx_v161-45d3976d.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-asset-page_flip_sfx_v161-45d3976d.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-page_flip_sfx_v161-45d3976d.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.161/mo-asset-page_flip_sfx_v161-45d3976d.zip"
       ]
     }
   ]

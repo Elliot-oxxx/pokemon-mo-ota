@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.160",
-  "build": 160,
-  "shellVersion": "20261208v160",
+  "version": "2.0.161",
+  "build": 161,
+  "shellVersion": "20261208v161",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "卡牌重铸四阶觉醒演出焕新 & 移动端稳定性深度加固",
+  "title": "翻页原声重制 &「转运军团」降温稳帧与自律限时升级",
   "notes": [
-    "全新升级卡牌重铸的炼金/星穹合成演出与 3D 翻牌揭晓，同步修复合成确认异常关闭问题，并全面优化高刷机型长时间游玩的内存稳态。",
-    "卡牌重铸全新四阶合成特效与 3D 翻牌揭晓上线",
-    "修复重铸确认后弹窗异常关闭与界面遮挡问题",
-    "全面升级全屏页面与动态角色的显存调度回收机制"
+    "全新重制图鉴与星牌收藏的干净翻页原声；全面优化「转运军团」手机端发热掉帧问题，同步升级每日自律限时开放与策略挑战体验。",
+    "图鉴与星牌收藏翻页原声全面重制",
+    "「转运军团」底层渲染与帧率调度深度减负",
+    "「转运军团」新增每日早晚限时开放与转盘操作引导"
   ],
-  "sizeBytes": 19638078,
-  "sha256": "f592a576590f0865405577f086499ea04732c5a5cdfd344601c6b2de4b14c55c",
+  "sizeBytes": 19653805,
+  "sha256": "8bfacbcc6c5bfc31cf3fe5357dfb539ee40a2eb2284905371612f3025a0b63f5",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.160/packages/mo-hot-2.0.160.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.160/packages/mo-hot-2.0.160.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.160.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.160/mo-hot-2.0.160.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-hot-2.0.161.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-hot-2.0.161.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.161.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.161/mo-hot-2.0.161.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -291,9 +291,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine40_vram_v160-daec2a8b.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.160/mo-asset-spine40_vram_v160-daec2a8b.zip"
       ]
+    },
+    {
+      "id": "page_flip_sfx_v161",
+      "title": "重制清脆自然翻页原声",
+      "addedInBuild": 161,
+      "sizeBytes": 15212,
+      "sha256": "45d3976dd8ea75a9b7a144e92000ac9d4817bbdbc9e8ecdcd7ad6cafd175ba07",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-asset-page_flip_sfx_v161-45d3976d.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-asset-page_flip_sfx_v161-45d3976d.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-page_flip_sfx_v161-45d3976d.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.161/mo-asset-page_flip_sfx_v161-45d3976d.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.161",
+      "build": 161,
+      "date": "2026.12.08",
+      "title": "翻页原声重制 &「转运军团」降温稳帧与自律限时升级",
+      "notes": [
+        "全新重制图鉴与星牌收藏的干净翻页原声；全面优化「转运军团」手机端发热掉帧问题，同步升级每日自律限时开放与策略挑战体验。",
+        "图鉴与星牌收藏翻页原声全面重制",
+        "「转运军团」底层渲染与帧率调度深度减负",
+        "「转运军团」新增每日早晚限时开放与转盘操作引导"
+      ]
+    },
     {
       "version": "2.0.160",
       "build": 160,
@@ -419,17 +444,6 @@
       "notes": [
         "周报结算画面现已全面跟随你当前装备的主页主题角色出场，并进一步精简规则抽屉交互。",
         "周报出场角色严格同步当前主页主题"
-      ]
-    },
-    {
-      "version": "2.0.149",
-      "build": 149,
-      "date": "2026.12.07",
-      "title": "精简移除休息计时模块 · 每周周报主题顺序轮换升级",
-      "notes": [
-        "彻底精简移除「休息」计时入口与长专注金库，专注倒计时更纯粹聚焦；同步调整每周周报演出为按顺序逐周解锁轮换，每周打开都有新鲜感。",
-        "全面移除「休息」模块与主页快捷入口",
-        "12 套周报演出改为每周自动顺序轮换"
       ]
     }
   ],
