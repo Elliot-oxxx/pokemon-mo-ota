@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.161",
-  "build": 161,
-  "shellVersion": "20261208v161",
+  "version": "2.0.162",
+  "build": 162,
+  "shellVersion": "20261209v162",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-08",
-  "title": "翻页原声重制 &「转运军团」降温稳帧与自律限时升级",
+  "date": "2026-12-09",
+  "title": "开包图鉴极简重构 · 高阶卡包估值升级 & 抓球屋十连免单券上线",
   "notes": [
-    "全新重制图鉴与星牌收藏的干净翻页原声；全面优化「转运军团」手机端发热掉帧问题，同步升级每日自律限时开放与策略挑战体验。",
-    "图鉴与星牌收藏翻页原声全面重制",
-    "「转运军团」底层渲染与帧率调度深度减负",
-    "「转运军团」新增每日早晚限时开放与转盘操作引导"
+    "全新升级卡牌图鉴「已拥有」快捷分类与清晰估值条；开包工坊支持智能底栏与抓球屋新晋「十连豪华包免费券」；同步重构高阶卡包稀有卡价值体系、下调重铸消耗并深度打磨「转运军团」硬核策略平衡。",
+    "抓球屋新增「十连豪华包免费券」& 资产明细升级",
+    "卡牌图鉴默认「已拥有」+ 全新鎏金估值条与检视行情卡",
+    "开包工坊防误触简化 & UR 保底券正式启用"
   ],
-  "sizeBytes": 19653805,
-  "sha256": "8bfacbcc6c5bfc31cf3fe5357dfb539ee40a2eb2284905371612f3025a0b63f5",
+  "sizeBytes": 19675501,
+  "sha256": "ffd67454a950aa0e0cdb2e0bd1585836baee6d88da23e2f28e79afe76b81a037",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-hot-2.0.161.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.161/packages/mo-hot-2.0.161.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.161.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.161/mo-hot-2.0.161.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.162/packages/mo-hot-2.0.162.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.162/packages/mo-hot-2.0.162.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.162.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.162/mo-hot-2.0.162.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -308,6 +308,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.162",
+      "build": 162,
+      "date": "2026.12.09",
+      "title": "开包图鉴极简重构 · 高阶卡包估值升级 & 抓球屋十连免单券上线",
+      "notes": [
+        "全新升级卡牌图鉴「已拥有」快捷分类与清晰估值条；开包工坊支持智能底栏与抓球屋新晋「十连豪华包免费券」；同步重构高阶卡包稀有卡价值体系、下调重铸消耗并深度打磨「转运军团」硬核策略平衡。",
+        "抓球屋新增「十连豪华包免费券」& 资产明细升级",
+        "卡牌图鉴默认「已拥有」+ 全新鎏金估值条与检视行情卡",
+        "开包工坊防误触简化 & UR 保底券正式启用"
+      ]
+    },
+    {
       "version": "2.0.161",
       "build": 161,
       "date": "2026.12.08",
@@ -434,16 +446,6 @@
         "异色闪光宝可梦邂逅 & 全卡平权树果养成",
         "「每日趣味挑战」升级为「每周趣味挑战」",
         "周报主题奖励改为「主题自选券」+ 解锁防误触确认窗"
-      ]
-    },
-    {
-      "version": "2.0.150",
-      "build": 150,
-      "date": "2026.12.07",
-      "title": "每周周报角色与主页主题完全同步",
-      "notes": [
-        "周报结算画面现已全面跟随你当前装备的主页主题角色出场，并进一步精简规则抽屉交互。",
-        "周报出场角色严格同步当前主页主题"
       ]
     }
   ],
