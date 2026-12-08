@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T08:50:23.159Z",
-  "lastVersion": "2.0.154",
-  "lastBuild": 154,
+  "updatedAt": "2026-12-08T09:23:33.700Z",
+  "lastVersion": "2.0.155",
+  "lastBuild": 155,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -512,6 +512,24 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.154/mo-asset-slotbound_art_v154-0536b0b7.zip"
+      ]
+    },
+    {
+      "id": "slotbound_bgs_v155",
+      "title": "转运军团6套正统2D手绘实景战场",
+      "addedInBuild": 155,
+      "paths": [
+        "img/slotbound_bgs"
+      ],
+      "fileName": "mo-asset-slotbound_bgs_v155-7135c85b.zip",
+      "tag": "v2.0.155",
+      "sizeBytes": 1320388,
+      "sha256": "7135c85b411900be1535c18d4259e4d98c3193b53bab8cb2a79c89358e781952",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.155/mo-asset-slotbound_bgs_v155-7135c85b.zip"
       ]
     }
   ]

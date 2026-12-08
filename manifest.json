@@ -1,24 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.154",
-  "build": 154,
-  "shellVersion": "20261208v154",
+  "version": "2.0.155",
+  "build": 155,
+  "shellVersion": "20261208v155",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "全新玩法「转运军团」上线 · 图鉴翻页音效修复",
+  "title": "「转运军团」手绘实景战场与清晰度升级",
   "notes": [
-    "展示架全新肉鸽玩法「转运军团」现已正式开放！同步修复卡牌图鉴翻页音效偶发无声的问题，进一步打磨视听触控体验。",
-    "展示架新开「转运军团」星穹拉霸肉鸽",
-    "修复卡牌图鉴活页翻页音效无声问题"
+    "全面升级「转运军团」上半屏战斗清晰度、替换 6 套正统 2D 手绘实景战场，并重写清爽直观的官方玩法说明。",
+    "6 套全新 2D 手绘风格战场上线",
+    "战场精灵、血条与顶部按钮清晰度大幅提升",
+    "重写大白话正式版「玩法说明」与新手提示"
   ],
-  "sizeBytes": 19201282,
-  "sha256": "4fca23789e316fd46e450bc549cbb5a64324b6314b1cad0a6da67ff01add3f6a",
+  "sizeBytes": 19201347,
+  "sha256": "04ff359ea17f0dcb9f43c3aaaa79d18fc8e8d02eb42beb51da94ffed90e49ed2",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-hot-2.0.154.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-hot-2.0.154.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.154.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.154/mo-hot-2.0.154.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-hot-2.0.155.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-hot-2.0.155.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.155.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.155/mo-hot-2.0.155.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -238,9 +239,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.154/mo-asset-slotbound_art_v154-0536b0b7.zip"
       ]
+    },
+    {
+      "id": "slotbound_bgs_v155",
+      "title": "转运军团6套正统2D手绘实景战场",
+      "addedInBuild": 155,
+      "sizeBytes": 1320388,
+      "sha256": "7135c85b411900be1535c18d4259e4d98c3193b53bab8cb2a79c89358e781952",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.155/mo-asset-slotbound_bgs_v155-7135c85b.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.155",
+      "build": 155,
+      "date": "2026.12.08",
+      "title": "「转运军团」手绘实景战场与清晰度升级",
+      "notes": [
+        "全面升级「转运军团」上半屏战斗清晰度、替换 6 套正统 2D 手绘实景战场，并重写清爽直观的官方玩法说明。",
+        "6 套全新 2D 手绘风格战场上线",
+        "战场精灵、血条与顶部按钮清晰度大幅提升",
+        "重写大白话正式版「玩法说明」与新手提示"
+      ]
+    },
     {
       "version": "2.0.154",
       "build": 154,
@@ -362,18 +388,6 @@
       "notes": [
         "修复新上线周报跨周时异常触发惩罚的问题，已自动解除异常限制并原额退还扣除金币。",
         "自动解除上周周报异常惩罚并退还金币"
-      ]
-    },
-    {
-      "version": "2.0.141",
-      "build": 141,
-      "date": "2026.12.07",
-      "title": "周度暗影讨伐全面重制 · 动态战场与多阶段首领实装",
-      "notes": [
-        "周度暗影讨伐迎来全面视觉与演出重制，每周降临全新多阶段动态首领与专属动态战场，界面同步精简升级。",
-        "全新 12 周动态首领与专属动态战场实装",
-        "打击特效升级与极简全屏界面优化",
-        "商店音乐盒滑动试听体验与稳定性优化"
       ]
     }
   ],
