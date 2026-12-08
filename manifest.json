@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.159",
-  "build": 159,
-  "shellVersion": "20261208v159",
+  "version": "2.0.160",
+  "build": 160,
+  "shellVersion": "20261208v160",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "星牌收藏选卡视觉、流畅度深度优化 & 体能补练计次升级",
+  "title": "卡牌重铸四阶觉醒演出焕新 & 移动端稳定性深度加固",
   "notes": [
-    "全面焕新星牌收藏的选卡界面与手动凑绊进度指引，大幅提升手机端丝滑帧率；体能补练同步升级为更贴合真实训练的分次计次模式。",
-    "星牌收藏换卡抽屉重构为高清三列大图，彻底解决堆叠遮挡",
-    "星牌收藏与名片展柜帧率深度减负，滑动更丝滑省电",
-    "体能补练分流升级：俯卧撑/深蹲/引体改为自由分次计次模式"
+    "全新升级卡牌重铸的炼金/星穹合成演出与 3D 翻牌揭晓，同步修复合成确认异常关闭问题，并全面优化高刷机型长时间游玩的内存稳态。",
+    "卡牌重铸全新四阶合成特效与 3D 翻牌揭晓上线",
+    "修复重铸确认后弹窗异常关闭与界面遮挡问题",
+    "全面升级全屏页面与动态角色的显存调度回收机制"
   ],
-  "sizeBytes": 19512756,
-  "sha256": "5a49dccf9c604aadef7bdd93cdb965400ba3f6c3180c68a49bb423d0c7b26c15",
+  "sizeBytes": 19638078,
+  "sha256": "f592a576590f0865405577f086499ea04732c5a5cdfd344601c6b2de4b14c55c",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.159/packages/mo-hot-2.0.159.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.159/packages/mo-hot-2.0.159.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.159.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.159/mo-hot-2.0.159.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.160/packages/mo-hot-2.0.160.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.160/packages/mo-hot-2.0.160.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.160.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.160/mo-hot-2.0.160.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -278,9 +278,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-star_album_icon_v158-77574375.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.158/mo-asset-star_album_icon_v158-77574375.zip"
       ]
+    },
+    {
+      "id": "spine40_vram_v160",
+      "title": "Spine 4.0 显存硬释放内核",
+      "addedInBuild": 160,
+      "sizeBytes": 231008,
+      "sha256": "daec2a8b79c75ba464bf54b9562c22224a9b6c0e3b1eebb2984eca976aaf72c9",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.160/packages/mo-asset-spine40_vram_v160-daec2a8b.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.160/packages/mo-asset-spine40_vram_v160-daec2a8b.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-spine40_vram_v160-daec2a8b.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.160/mo-asset-spine40_vram_v160-daec2a8b.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.160",
+      "build": 160,
+      "date": "2026.12.08",
+      "title": "卡牌重铸四阶觉醒演出焕新 & 移动端稳定性深度加固",
+      "notes": [
+        "全新升级卡牌重铸的炼金/星穹合成演出与 3D 翻牌揭晓，同步修复合成确认异常关闭问题，并全面优化高刷机型长时间游玩的内存稳态。",
+        "卡牌重铸全新四阶合成特效与 3D 翻牌揭晓上线",
+        "修复重铸确认后弹窗异常关闭与界面遮挡问题",
+        "全面升级全屏页面与动态角色的显存调度回收机制"
+      ]
+    },
     {
       "version": "2.0.159",
       "build": 159,
@@ -405,18 +430,6 @@
         "彻底精简移除「休息」计时入口与长专注金库，专注倒计时更纯粹聚焦；同步调整每周周报演出为按顺序逐周解锁轮换，每周打开都有新鲜感。",
         "全面移除「休息」模块与主页快捷入口",
         "12 套周报演出改为每周自动顺序轮换"
-      ]
-    },
-    {
-      "version": "2.0.148",
-      "build": 148,
-      "date": "2026.12.07",
-      "title": "勋章密匣主题入库修复 · 全站发奖与装扮同步专项修缮",
-      "notes": [
-        "彻底修复勋章墙「主题解封密匣」抽中主页主题后未入库与快捷换装失灵问题，并全面排查修复全站奖励发放、装扮装备及勋章计数细节。",
-        "勋章墙「主题解封密匣」永久入库与一键换装修复",
-        "全站多处奖励到账与装扮快捷换装同步修复",
-        "荣耀勋章进度统计与引导跳转细节完善"
       ]
     }
   ],
