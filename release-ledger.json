@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T05:26:23.683Z",
-  "lastVersion": "2.0.153",
-  "lastBuild": 153,
+  "updatedAt": "2026-12-08T08:50:23.159Z",
+  "lastVersion": "2.0.154",
+  "lastBuild": 154,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -44,6 +44,7 @@
     "css/shadow-boss-raid.css",
     "css/shop-8styles-demo.css",
     "css/shop-noir-v2.css",
+    "css/slotbound-mode.css",
     "css/v85-systems.css",
     "css/weekly-settlement-v2.css",
     "data/anime_3d_manifest.js",
@@ -67,6 +68,8 @@
     "data/pokemon_ani_manifest.js",
     "data/promoted_pokemon_3d_manifest.js",
     "data/rest_stage_200.js",
+    "data/slotbound_data.js",
+    "data/sprites_ani_index.js",
     "data/trainer_avatars_manifest.js",
     "src/achievements-vault.js",
     "src/app.js",
@@ -75,6 +78,7 @@
     "src/cardbacks-catalog.js",
     "src/cards-physics.js",
     "src/claw-machine-3d.js",
+    "src/combat-vfx-core.js",
     "src/countdown-stage.js",
     "src/data-config.js",
     "src/discipline-center.js",
@@ -103,6 +107,7 @@
     "src/reforge-vfx-engine.js",
     "src/rest-stage.js",
     "src/shadow-boss-raid.js",
+    "src/slotbound-mode.js",
     "src/stage3d.js",
     "src/state.js",
     "src/theme-vfx-engine.js",
@@ -488,6 +493,25 @@
       "sha256": "db01bef9a2d0f7e4522dd85f6a1e87f4abbe83dad82793d88f2b99e71723784b",
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_5-db01bef9.zip"
+      ]
+    },
+    {
+      "id": "slotbound_art_v154",
+      "title": "转运军团与精铸战斗纹章美术包",
+      "addedInBuild": 154,
+      "paths": [
+        "img/combat_pro",
+        "img/ui_pro/icon_slotbound_3d.png"
+      ],
+      "fileName": "mo-asset-slotbound_art_v154-0536b0b7.zip",
+      "tag": "v2.0.154",
+      "sizeBytes": 754613,
+      "sha256": "0536b0b7e9e91e938ccd8bb1b10fbd7886b26f88b9468159f1d5a73c2f225520",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.154/mo-asset-slotbound_art_v154-0536b0b7.zip"
       ]
     }
   ]

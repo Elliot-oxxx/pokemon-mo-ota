@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.153",
-  "build": 153,
-  "shellVersion": "20261208v153",
+  "version": "2.0.154",
+  "build": 154,
+  "shellVersion": "20261208v154",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "凌晨规划归属修复与日程体验优化",
+  "title": "全新玩法「转运军团」上线 · 图鉴翻页音效修复",
   "notes": [
-    "修复凌晨时段新建每日规划在跨日后被误计入前一日未完成的问题，并同步优化凌晨排程提示、星期日程归类及异常回滚处理。",
-    "修复凌晨新建规划跨日误判未完成问题",
-    "次日预排清单与自定义星期日程体验升级"
+    "展示架全新肉鸽玩法「转运军团」现已正式开放！同步修复卡牌图鉴翻页音效偶发无声的问题，进一步打磨视听触控体验。",
+    "展示架新开「转运军团」星穹拉霸肉鸽",
+    "修复卡牌图鉴活页翻页音效无声问题"
   ],
-  "sizeBytes": 18995032,
-  "sha256": "94fed218cc33567af49ae15899547bc70f2d8435942d207baad20f01e782232a",
+  "sizeBytes": 19201282,
+  "sha256": "4fca23789e316fd46e450bc549cbb5a64324b6314b1cad0a6da67ff01add3f6a",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.153/packages/mo-hot-2.0.153.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.153/packages/mo-hot-2.0.153.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.153.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.153/mo-hot-2.0.153.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-hot-2.0.154.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-hot-2.0.154.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.154.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.154/mo-hot-2.0.154.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -225,9 +225,33 @@
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.147/mo-asset-music_hq_v147_5-db01bef9.zip"
       ]
+    },
+    {
+      "id": "slotbound_art_v154",
+      "title": "转运军团与精铸战斗纹章美术包",
+      "addedInBuild": 154,
+      "sizeBytes": 754613,
+      "sha256": "0536b0b7e9e91e938ccd8bb1b10fbd7886b26f88b9468159f1d5a73c2f225520",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.154/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_art_v154-0536b0b7.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.154/mo-asset-slotbound_art_v154-0536b0b7.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.154",
+      "build": 154,
+      "date": "2026.12.08",
+      "title": "全新玩法「转运军团」上线 · 图鉴翻页音效修复",
+      "notes": [
+        "展示架全新肉鸽玩法「转运军团」现已正式开放！同步修复卡牌图鉴翻页音效偶发无声的问题，进一步打磨视听触控体验。",
+        "展示架新开「转运军团」星穹拉霸肉鸽",
+        "修复卡牌图鉴活页翻页音效无声问题"
+      ]
+    },
     {
       "version": "2.0.153",
       "build": 153,
@@ -350,16 +374,6 @@
         "全新 12 周动态首领与专属动态战场实装",
         "打击特效升级与极简全屏界面优化",
         "商店音乐盒滑动试听体验与稳定性优化"
-      ]
-    },
-    {
-      "version": "2.0.139",
-      "build": 139,
-      "date": "2026.12.06",
-      "title": "伴灵探索新增秘境突发奇遇与专属纪念演出",
-      "notes": [
-        "伴灵探索玩法内容扩充，旅途中将可能邂逅全新神秘突发事件与定制彩绘演出，欢迎前往体验。",
-        "伴灵探索新增秘境突发事件与专属纪念弹窗"
       ]
     }
   ],
