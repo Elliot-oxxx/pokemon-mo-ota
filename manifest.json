@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.152",
-  "build": 152,
-  "shellVersion": "20261207v152",
+  "version": "2.0.153",
+  "build": 153,
+  "shellVersion": "20261208v153",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-07",
-  "title": "主页视野全面净空 · 全新右翼战术侧栏上线",
+  "date": "2026-12-08",
+  "title": "凌晨规划归属修复与日程体验优化",
   "notes": [
-    "撤掉主页顶部大横条并调轻顶部渐变，胡桃蝴蝶结、兔耳等角色头饰完整透亮呈现。",
-    "全新上线右侧极细半透战术翼栏，自由专注、今日规划圆环、培育孵蛋、得卡挑战与主题换肤/纯赏一键直达。",
-    "主页左下精简保留精灵球计时台，同步优化 iOS 真机低温渲染与横幅避让。"
+    "修复凌晨时段新建每日规划在跨日后被误计入前一日未完成的问题，并同步优化凌晨排程提示、星期日程归类及异常回滚处理。",
+    "修复凌晨新建规划跨日误判未完成问题",
+    "次日预排清单与自定义星期日程体验升级"
   ],
-  "sizeBytes": 18988720,
-  "sha256": "fde6102f6d0388f87dbf7e089da3d16717b6d358f1e86790ea1591fe95d05e16",
+  "sizeBytes": 18995032,
+  "sha256": "94fed218cc33567af49ae15899547bc70f2d8435942d207baad20f01e782232a",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.152/packages/mo-hot-2.0.152.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.152/packages/mo-hot-2.0.152.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.152.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.152/mo-hot-2.0.152.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.153/packages/mo-hot-2.0.153.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.153/packages/mo-hot-2.0.153.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.153.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.153/mo-hot-2.0.153.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -229,6 +229,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.153",
+      "build": 153,
+      "date": "2026.12.08",
+      "title": "凌晨规划归属修复与日程体验优化",
+      "notes": [
+        "修复凌晨时段新建每日规划在跨日后被误计入前一日未完成的问题，并同步优化凌晨排程提示、星期日程归类及异常回滚处理。",
+        "修复凌晨新建规划跨日误判未完成问题",
+        "次日预排清单与自定义星期日程体验升级"
+      ]
+    },
+    {
       "version": "2.0.152",
       "build": 152,
       "date": "2026.12.07",
@@ -349,18 +360,6 @@
       "notes": [
         "伴灵探索玩法内容扩充，旅途中将可能邂逅全新神秘突发事件与定制彩绘演出，欢迎前往体验。",
         "伴灵探索新增秘境突发事件与专属纪念弹窗"
-      ]
-    },
-    {
-      "version": "2.0.138",
-      "build": 138,
-      "date": "2026.12.06",
-      "title": "音乐盒热门曲库大扩充 · 暗影讨伐全屏视觉与多项体验优化",
-      "notes": [
-        "音乐盒新增「热门曲目」精选专题曲库，同步优化暗影讨伐全屏比例、精灵球屋展示界面与伴灵探索派遣体验。",
-        "音乐盒新增「热门曲目」专题分类",
-        "暗影讨伐全屏画面与精灵球屋展示升级",
-        "伴灵探索派遣显示与状态校验修复"
       ]
     }
   ],
