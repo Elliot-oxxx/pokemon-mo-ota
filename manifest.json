@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.162",
-  "build": 162,
-  "shellVersion": "20261209v162",
+  "version": "2.0.163",
+  "build": 163,
+  "shellVersion": "20261209v163",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "开包图鉴极简重构 · 高阶卡包估值升级 & 抓球屋十连免单券上线",
+  "title": "异色闪光典藏价值跃升 · 经典扩展包品阶分布均衡优化",
   "notes": [
-    "全新升级卡牌图鉴「已拥有」快捷分类与清晰估值条；开包工坊支持智能底栏与抓球屋新晋「十连豪华包免费券」；同步重构高阶卡包稀有卡价值体系、下调重铸消耗并深度打磨「转运军团」硬核策略平衡。",
-    "抓球屋新增「十连豪华包免费券」& 资产明细升级",
-    "卡牌图鉴默认「已拥有」+ 全新鎏金估值条与检视行情卡",
-    "开包工坊防误触简化 & UR 保底券正式启用"
+    "全面提升全系异色闪光宝可梦的殿堂级收藏价值与交易地位；同步理顺部分经典扩展包的卡池品阶阶梯与全站显示一致性，让拆包惊喜与图鉴收藏体验更顺滑均衡。",
+    "异色闪光宝可梦独立殿堂估值升级",
+    "5 大经典主题扩展包品阶分布优化",
+    "图鉴排序、伴灵徽章与出金演出统一同步"
   ],
-  "sizeBytes": 19675501,
-  "sha256": "ffd67454a950aa0e0cdb2e0bd1585836baee6d88da23e2f28e79afe76b81a037",
+  "sizeBytes": 19683122,
+  "sha256": "572303b6d76dc318e1ac09787b4cbfb7b2f34da5ce9eefcdfc61af9969880463",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.162/packages/mo-hot-2.0.162.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.162/packages/mo-hot-2.0.162.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.162.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.162/mo-hot-2.0.162.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.163/packages/mo-hot-2.0.163.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.163/packages/mo-hot-2.0.163.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.163.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.163/mo-hot-2.0.163.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -308,6 +308,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.163",
+      "build": 163,
+      "date": "2026.12.09",
+      "title": "异色闪光典藏价值跃升 · 经典扩展包品阶分布均衡优化",
+      "notes": [
+        "全面提升全系异色闪光宝可梦的殿堂级收藏价值与交易地位；同步理顺部分经典扩展包的卡池品阶阶梯与全站显示一致性，让拆包惊喜与图鉴收藏体验更顺滑均衡。",
+        "异色闪光宝可梦独立殿堂估值升级",
+        "5 大经典主题扩展包品阶分布优化",
+        "图鉴排序、伴灵徽章与出金演出统一同步"
+      ]
+    },
+    {
       "version": "2.0.162",
       "build": 162,
       "date": "2026.12.09",
@@ -434,18 +446,6 @@
         "彻底移除原先挡住角色头顶的顶部大横条，全新升级极细半透右翼战术侧栏，大幅释放主页上半屏立绘视野。",
         "主页顶部大横条退场，角色头饰完整呈现",
         "全新右侧竖排半透战术翼栏"
-      ]
-    },
-    {
-      "version": "2.0.151",
-      "build": 151,
-      "date": "2026.12.07",
-      "title": "异色闪光宝可梦与全卡伴灵树果养成 · 每周趣味挑战与主题自选券上线",
-      "notes": [
-        "全新异色闪光宝可梦收藏体系与全卡平权树果养成正式上线！同步将每日趣味挑战升级为每周趣味挑战、周报主题奖励升级为主题自选券，并为全站主题解锁加入二次确认弹窗防误触。",
-        "异色闪光宝可梦邂逅 & 全卡平权树果养成",
-        "「每日趣味挑战」升级为「每周趣味挑战」",
-        "周报主题奖励改为「主题自选券」+ 解锁防误触确认窗"
       ]
     }
   ],
