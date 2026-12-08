@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.157",
-  "build": 157,
-  "shellVersion": "20261208v157",
+  "version": "2.0.158",
+  "build": 158,
+  "shellVersion": "20261208v158",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "「转运军团」硬核无尽改版、同品质卡牌重铸与金币账本上线",
+  "title": "全新「星牌收藏」黑曜星穹册与名片圣域外显上线",
   "notes": [
-    "转运军团全面升级为拨轮无尽投币撤离制，卡牌重铸开放任意同品质升阶并守护图鉴永久点亮，同步上线金币明细账本与午夜今日足迹回顾。",
-    "「转运军团」全新拨轮硬核无尽与首领撤离抉择",
-    "卡牌重铸放开任意同品质合成 + 永久图鉴账本保护",
-    "训练家金币收支账本 & 午夜 00:00「今日足迹」回顾"
+    "展示架槽位 ③「星牌收藏」正式开放！摆入心仪同品质同系藏卡点亮满页圣域特效，并实时同步至训练家名片展示。",
+    "展示架开放「星牌收藏 · 黑曜星穹册」",
+    "全属性与跨界阵营满页羁绊特效登场",
+    "训练家名片新增「星牌收藏展柜」实时外显"
   ],
-  "sizeBytes": 19344771,
-  "sha256": "5f7ee3ae875a17c02565dc6b3240f57b814b728e0fa36e56b2bc3bfb54760235",
+  "sizeBytes": 19484436,
+  "sha256": "de47ee6ca059f53e29174da3b4ed8b59c431a992ca7fd00af0c31407a57ae90c",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-hot-2.0.157.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-hot-2.0.157.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.157.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.157/mo-hot-2.0.157.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-hot-2.0.158.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-hot-2.0.158.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.158.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.158/mo-hot-2.0.158.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -265,9 +265,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.157/mo-asset-page_flip_sfx_v157-8d1c15e3.zip"
       ]
+    },
+    {
+      "id": "star_album_icon_v158",
+      "title": "星牌收藏黑曜星穹入口图标",
+      "addedInBuild": 158,
+      "sizeBytes": 56356,
+      "sha256": "77574375c67c926c29cf0fbf1c8f7b65d27ffe5eb2219d738148d35618ea2a20",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-asset-star_album_icon_v158-77574375.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-asset-star_album_icon_v158-77574375.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-star_album_icon_v158-77574375.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.158/mo-asset-star_album_icon_v158-77574375.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.158",
+      "build": 158,
+      "date": "2026.12.08",
+      "title": "全新「星牌收藏」黑曜星穹册与名片圣域外显上线",
+      "notes": [
+        "展示架槽位 ③「星牌收藏」正式开放！摆入心仪同品质同系藏卡点亮满页圣域特效，并实时同步至训练家名片展示。",
+        "展示架开放「星牌收藏 · 黑曜星穹册」",
+        "全属性与跨界阵营满页羁绊特效登场",
+        "训练家名片新增「星牌收藏展柜」实时外显"
+      ]
+    },
     {
       "version": "2.0.157",
       "build": 157,
@@ -392,18 +417,6 @@
         "周度暗影 Boss 讨伐进度永久存档修复",
         "移除独立休息舞台 · 200 套 L2D 全量并入主页背景与惩罚舞台",
         "音乐盒全曲库音质排查与 62 首官方音源重制升级"
-      ]
-    },
-    {
-      "version": "2.0.146",
-      "build": 146,
-      "date": "2026.12.07",
-      "title": "自律周报 12 套全屏演出实装 · 商店防闪退与球屋体验大优化",
-      "notes": [
-        "全新 12 套跨品类全屏自律周报与多档进阶评级正式上线，同步带来商店高精角色流畅度修复、精灵球屋奖池精简优化及全员福利补偿。",
-        "自律周报全面重制：12 套全屏演出与进阶评级上线",
-        "精灵球屋奖池精简优化 · 全员发放 +2 枚街机币补偿",
-        "体能特训体验升级与随机鼓励礼盒实装"
       ]
     }
   ],

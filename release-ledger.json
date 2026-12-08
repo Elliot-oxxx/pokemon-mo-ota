@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T12:04:26.208Z",
-  "lastVersion": "2.0.157",
-  "lastBuild": 157,
+  "updatedAt": "2026-12-08T13:35:13.084Z",
+  "lastVersion": "2.0.158",
+  "lastBuild": 158,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -46,6 +46,7 @@
     "css/shop-8styles-demo.css",
     "css/shop-noir-v2.css",
     "css/slotbound-mode.css",
+    "css/star-album.css",
     "css/v85-systems.css",
     "css/weekly-settlement-v2.css",
     "data/anime_3d_manifest.js",
@@ -111,6 +112,7 @@
     "src/shadow-boss-raid.js",
     "src/slotbound-mode.js",
     "src/stage3d.js",
+    "src/star-album.js",
     "src/state.js",
     "src/theme-vfx-engine.js",
     "src/vfx-arsenal-engine.js",
@@ -552,6 +554,24 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.157/mo-asset-page_flip_sfx_v157-8d1c15e3.zip"
+      ]
+    },
+    {
+      "id": "star_album_icon_v158",
+      "title": "星牌收藏黑曜星穹入口图标",
+      "addedInBuild": 158,
+      "paths": [
+        "img/ui_pro/icon_star_album_3d.png"
+      ],
+      "fileName": "mo-asset-star_album_icon_v158-77574375.zip",
+      "tag": "v2.0.158",
+      "sizeBytes": 56356,
+      "sha256": "77574375c67c926c29cf0fbf1c8f7b65d27ffe5eb2219d738148d35618ea2a20",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-asset-star_album_icon_v158-77574375.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-asset-star_album_icon_v158-77574375.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-star_album_icon_v158-77574375.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.158/mo-asset-star_album_icon_v158-77574375.zip"
       ]
     }
   ]
