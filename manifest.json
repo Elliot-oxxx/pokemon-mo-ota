@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.155",
-  "build": 155,
-  "shellVersion": "20261208v155",
+  "version": "2.0.156",
+  "build": 156,
+  "shellVersion": "20261208v156",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "「转运军团」手绘实景战场与清晰度升级",
+  "title": "「转运军团」防重叠布阵、攻击音效与品阶清晰化升级",
   "notes": [
-    "全面升级「转运军团」上半屏战斗清晰度、替换 6 套正统 2D 手绘实景战场，并重写清爽直观的官方玩法说明。",
-    "6 套全新 2D 手绘风格战场上线",
-    "战场精灵、血条与顶部按钮清晰度大幅提升",
-    "重写大白话正式版「玩法说明」与新手提示"
+    "根治超载站位重叠、全面修复战斗打击音效并补齐各选择界面品阶标签，同步优化多项对局细节。",
+    "彻底修复编队超载时宝可梦重叠与无法选中问题",
+    "重校全属性攻击、暴击、击破与受击战斗音效",
+    "全选择弹窗补齐「普通 / 稀有 / 史诗 / 传说 / 神话」醒目品阶标注"
   ],
-  "sizeBytes": 19201347,
-  "sha256": "04ff359ea17f0dcb9f43c3aaaa79d18fc8e8d02eb42beb51da94ffed90e49ed2",
+  "sizeBytes": 19215100,
+  "sha256": "6f15d6dc3cced046944c675335a7aba7c101c0aed4ba808e43862cb582ffd305",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-hot-2.0.155.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-hot-2.0.155.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.155.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.155/mo-hot-2.0.155.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.156/packages/mo-hot-2.0.156.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.156/packages/mo-hot-2.0.156.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.156.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.156/mo-hot-2.0.156.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -256,6 +256,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.156",
+      "build": 156,
+      "date": "2026.12.08",
+      "title": "「转运军团」防重叠布阵、攻击音效与品阶清晰化升级",
+      "notes": [
+        "根治超载站位重叠、全面修复战斗打击音效并补齐各选择界面品阶标签，同步优化多项对局细节。",
+        "彻底修复编队超载时宝可梦重叠与无法选中问题",
+        "重校全属性攻击、暴击、击破与受击战斗音效",
+        "全选择弹窗补齐「普通 / 稀有 / 史诗 / 传说 / 神话」醒目品阶标注"
+      ]
+    },
+    {
       "version": "2.0.155",
       "build": 155,
       "date": "2026.12.08",
@@ -378,16 +390,6 @@
         "彻底清除当前挂起的全部异常惩罚队列与锁定状态，并将扣除金币返还至账户余额。",
         "一键清除挂起惩罚与锁定限制",
         "扣除金币自动退回账户"
-      ]
-    },
-    {
-      "version": "2.0.142",
-      "build": 142,
-      "date": "2026.12.07",
-      "title": "周报首周异常惩罚修复与金币退还",
-      "notes": [
-        "修复新上线周报跨周时异常触发惩罚的问题，已自动解除异常限制并原额退还扣除金币。",
-        "自动解除上周周报异常惩罚并退还金币"
       ]
     }
   ],
