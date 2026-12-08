@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T18:38:07.985Z",
-  "lastVersion": "2.0.163",
-  "lastBuild": 163,
+  "updatedAt": "2026-12-08T19:03:40.529Z",
+  "lastVersion": "2.0.164",
+  "lastBuild": 164,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -70,6 +70,7 @@
     "data/pokemon_ani_manifest.js",
     "data/promoted_pokemon_3d_manifest.js",
     "data/rest_stage_200.js",
+    "data/shiny_gold_manifest.js",
     "data/slotbound_data.js",
     "data/sprites_ani_index.js",
     "data/trainer_avatars_manifest.js",

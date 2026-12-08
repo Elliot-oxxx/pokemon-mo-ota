@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.163",
-  "build": 163,
-  "shellVersion": "20261209v163",
+  "version": "2.0.164",
+  "build": 164,
+  "shellVersion": "20261209v164",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "异色闪光典藏价值跃升 · 经典扩展包品阶分布均衡优化",
+  "title": "全 57 卡包「✨ 闪光金卡」典藏体系全面上线",
   "notes": [
-    "全面提升全系异色闪光宝可梦的殿堂级收藏价值与交易地位；同步理顺部分经典扩展包的卡池品阶阶梯与全站显示一致性，让拆包惊喜与图鉴收藏体验更顺滑均衡。",
-    "异色闪光宝可梦独立殿堂估值升级",
-    "5 大经典主题扩展包品阶分布优化",
-    "图鉴排序、伴灵徽章与出金演出统一同步"
+    "不再限于宝可梦主包！全站 50 套动漫、二游、3D 典藏与私密臻选扩展包全面实装专属「✨ 闪光金卡」，配有 24K 鎏金微雕卡面特效、匹配卡包身价的顶阶估值体系与全套出战共鸣礼遇。",
+    "全 50 套非宝可梦扩展包实装专属「✨ 闪光金卡」",
+    "24K 鎏金微雕卡框、360° 黄金全息与图鉴专属筛选",
+    "四档阶梯天价估值 & 伴灵顶阶共鸣全站平权"
   ],
-  "sizeBytes": 19683122,
-  "sha256": "572303b6d76dc318e1ac09787b4cbfb7b2f34da5ce9eefcdfc61af9969880463",
+  "sizeBytes": 19692263,
+  "sha256": "6d421e3cc04d18c03025ed6cc17fcf5deb9de98bf4beb801fc97ba35a6d73d8a",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.163/packages/mo-hot-2.0.163.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.163/packages/mo-hot-2.0.163.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.163.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.163/mo-hot-2.0.163.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.164/packages/mo-hot-2.0.164.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.164/packages/mo-hot-2.0.164.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.164.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.164/mo-hot-2.0.164.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -308,6 +308,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.164",
+      "build": 164,
+      "date": "2026.12.09",
+      "title": "全 57 卡包「✨ 闪光金卡」典藏体系全面上线",
+      "notes": [
+        "不再限于宝可梦主包！全站 50 套动漫、二游、3D 典藏与私密臻选扩展包全面实装专属「✨ 闪光金卡」，配有 24K 鎏金微雕卡面特效、匹配卡包身价的顶阶估值体系与全套出战共鸣礼遇。",
+        "全 50 套非宝可梦扩展包实装专属「✨ 闪光金卡」",
+        "24K 鎏金微雕卡框、360° 黄金全息与图鉴专属筛选",
+        "四档阶梯天价估值 & 伴灵顶阶共鸣全站平权"
+      ]
+    },
+    {
       "version": "2.0.163",
       "build": 163,
       "date": "2026.12.09",
@@ -435,17 +447,6 @@
         "修复凌晨时段新建每日规划在跨日后被误计入前一日未完成的问题，并同步优化凌晨排程提示、星期日程归类及异常回滚处理。",
         "修复凌晨新建规划跨日误判未完成问题",
         "次日预排清单与自定义星期日程体验升级"
-      ]
-    },
-    {
-      "version": "2.0.152",
-      "build": 152,
-      "date": "2026.12.07",
-      "title": "主页视野全面净空 · 全新右翼战术侧栏上线",
-      "notes": [
-        "彻底移除原先挡住角色头顶的顶部大横条，全新升级极细半透右翼战术侧栏，大幅释放主页上半屏立绘视野。",
-        "主页顶部大横条退场，角色头饰完整呈现",
-        "全新右侧竖排半透战术翼栏"
       ]
     }
   ],
