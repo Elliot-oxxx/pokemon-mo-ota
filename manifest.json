@@ -1,25 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.164",
-  "build": 164,
-  "shellVersion": "20261209v164",
+  "version": "2.0.165",
+  "build": 165,
+  "shellVersion": "20261209v165",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "全 57 卡包「✨ 闪光金卡」典藏体系全面上线",
+  "title": "顶配典藏扩展包命名润色优化",
   "notes": [
-    "不再限于宝可梦主包！全站 50 套动漫、二游、3D 典藏与私密臻选扩展包全面实装专属「✨ 闪光金卡」，配有 24K 鎏金微雕卡面特效、匹配卡包身价的顶阶估值体系与全套出战共鸣礼遇。",
-    "全 50 套非宝可梦扩展包实装专属「✨ 闪光金卡」",
-    "24K 鎏金微雕卡框、360° 黄金全息与图鉴专属筛选",
-    "四档阶梯天价估值 & 伴灵顶阶共鸣全站平权"
+    "润色最后两款顶配女神物语扩展包与关联卡面系列名称，与殿堂定位更契合，既有存档与藏卡不受任何影响。",
+    "女神物语顶配双盒更名焕新"
   ],
-  "sizeBytes": 19692263,
-  "sha256": "6d421e3cc04d18c03025ed6cc17fcf5deb9de98bf4beb801fc97ba35a6d73d8a",
+  "sizeBytes": 19687740,
+  "sha256": "e468c52f7bfd179ea0fb80cb54feccedfadcbec0679f77c8fd2cda28a2e65005",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.164/packages/mo-hot-2.0.164.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.164/packages/mo-hot-2.0.164.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.164.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.164/mo-hot-2.0.164.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.165/packages/mo-hot-2.0.165.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.165/packages/mo-hot-2.0.165.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.165.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.165/mo-hot-2.0.165.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -308,6 +306,16 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.165",
+      "build": 165,
+      "date": "2026.12.09",
+      "title": "顶配典藏扩展包命名润色优化",
+      "notes": [
+        "润色最后两款顶配女神物语扩展包与关联卡面系列名称，与殿堂定位更契合，既有存档与藏卡不受任何影响。",
+        "女神物语顶配双盒更名焕新"
+      ]
+    },
+    {
       "version": "2.0.164",
       "build": 164,
       "date": "2026.12.09",
@@ -436,17 +444,6 @@
         "展示架全新肉鸽玩法「转运军团」现已正式开放！同步修复卡牌图鉴翻页音效偶发无声的问题，进一步打磨视听触控体验。",
         "展示架新开「转运军团」星穹拉霸肉鸽",
         "修复卡牌图鉴活页翻页音效无声问题"
-      ]
-    },
-    {
-      "version": "2.0.153",
-      "build": 153,
-      "date": "2026.12.08",
-      "title": "凌晨规划归属修复与日程体验优化",
-      "notes": [
-        "修复凌晨时段新建每日规划在跨日后被误计入前一日未完成的问题，并同步优化凌晨排程提示、星期日程归类及异常回滚处理。",
-        "修复凌晨新建规划跨日误判未完成问题",
-        "次日预排清单与自定义星期日程体验升级"
       ]
     }
   ],
