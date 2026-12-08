@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.158",
-  "build": 158,
-  "shellVersion": "20261208v158",
+  "version": "2.0.159",
+  "build": 159,
+  "shellVersion": "20261208v159",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "全新「星牌收藏」黑曜星穹册与名片圣域外显上线",
+  "title": "星牌收藏选卡视觉、流畅度深度优化 & 体能补练计次升级",
   "notes": [
-    "展示架槽位 ③「星牌收藏」正式开放！摆入心仪同品质同系藏卡点亮满页圣域特效，并实时同步至训练家名片展示。",
-    "展示架开放「星牌收藏 · 黑曜星穹册」",
-    "全属性与跨界阵营满页羁绊特效登场",
-    "训练家名片新增「星牌收藏展柜」实时外显"
+    "全面焕新星牌收藏的选卡界面与手动凑绊进度指引，大幅提升手机端丝滑帧率；体能补练同步升级为更贴合真实训练的分次计次模式。",
+    "星牌收藏换卡抽屉重构为高清三列大图，彻底解决堆叠遮挡",
+    "星牌收藏与名片展柜帧率深度减负，滑动更丝滑省电",
+    "体能补练分流升级：俯卧撑/深蹲/引体改为自由分次计次模式"
   ],
-  "sizeBytes": 19484436,
-  "sha256": "de47ee6ca059f53e29174da3b4ed8b59c431a992ca7fd00af0c31407a57ae90c",
+  "sizeBytes": 19512756,
+  "sha256": "5a49dccf9c604aadef7bdd93cdb965400ba3f6c3180c68a49bb423d0c7b26c15",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-hot-2.0.158.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.158/packages/mo-hot-2.0.158.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.158.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.158/mo-hot-2.0.158.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.159/packages/mo-hot-2.0.159.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.159/packages/mo-hot-2.0.159.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.159.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.159/mo-hot-2.0.159.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -282,6 +282,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.159",
+      "build": 159,
+      "date": "2026.12.08",
+      "title": "星牌收藏选卡视觉、流畅度深度优化 & 体能补练计次升级",
+      "notes": [
+        "全面焕新星牌收藏的选卡界面与手动凑绊进度指引，大幅提升手机端丝滑帧率；体能补练同步升级为更贴合真实训练的分次计次模式。",
+        "星牌收藏换卡抽屉重构为高清三列大图，彻底解决堆叠遮挡",
+        "星牌收藏与名片展柜帧率深度减负，滑动更丝滑省电",
+        "体能补练分流升级：俯卧撑/深蹲/引体改为自由分次计次模式"
+      ]
+    },
+    {
       "version": "2.0.158",
       "build": 158,
       "date": "2026.12.08",
@@ -405,18 +417,6 @@
         "勋章墙「主题解封密匣」永久入库与一键换装修复",
         "全站多处奖励到账与装扮快捷换装同步修复",
         "荣耀勋章进度统计与引导跳转细节完善"
-      ]
-    },
-    {
-      "version": "2.0.147",
-      "build": 147,
-      "date": "2026.12.07",
-      "title": "暗影 Boss 讨伐存档修复 · 200 套 L2D 并入主页与惩罚舞台 · 曲库官方音质重制",
-      "notes": [
-        "修复周度暗影 Boss 讨伐进度重启回满问题；移除独立休息舞台并将全部 200 套高精 L2D 完整并入主页与惩罚舞台；同步对音乐盒曲库进行全量官方音质重制升级。",
-        "周度暗影 Boss 讨伐进度永久存档修复",
-        "移除独立休息舞台 · 200 套 L2D 全量并入主页背景与惩罚舞台",
-        "音乐盒全曲库音质排查与 62 首官方音源重制升级"
       ]
     }
   ],
