@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.156",
-  "build": 156,
-  "shellVersion": "20261208v156",
+  "version": "2.0.157",
+  "build": 157,
+  "shellVersion": "20261208v157",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-08",
-  "title": "「转运军团」防重叠布阵、攻击音效与品阶清晰化升级",
+  "title": "「转运军团」硬核无尽改版、同品质卡牌重铸与金币账本上线",
   "notes": [
-    "根治超载站位重叠、全面修复战斗打击音效并补齐各选择界面品阶标签，同步优化多项对局细节。",
-    "彻底修复编队超载时宝可梦重叠与无法选中问题",
-    "重校全属性攻击、暴击、击破与受击战斗音效",
-    "全选择弹窗补齐「普通 / 稀有 / 史诗 / 传说 / 神话」醒目品阶标注"
+    "转运军团全面升级为拨轮无尽投币撤离制，卡牌重铸开放任意同品质升阶并守护图鉴永久点亮，同步上线金币明细账本与午夜今日足迹回顾。",
+    "「转运军团」全新拨轮硬核无尽与首领撤离抉择",
+    "卡牌重铸放开任意同品质合成 + 永久图鉴账本保护",
+    "训练家金币收支账本 & 午夜 00:00「今日足迹」回顾"
   ],
-  "sizeBytes": 19215100,
-  "sha256": "6f15d6dc3cced046944c675335a7aba7c101c0aed4ba808e43862cb582ffd305",
+  "sizeBytes": 19344771,
+  "sha256": "5f7ee3ae875a17c02565dc6b3240f57b814b728e0fa36e56b2bc3bfb54760235",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.156/packages/mo-hot-2.0.156.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.156/packages/mo-hot-2.0.156.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.156.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.156/mo-hot-2.0.156.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-hot-2.0.157.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-hot-2.0.157.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.157.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.157/mo-hot-2.0.157.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -252,9 +252,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.155/mo-asset-slotbound_bgs_v155-7135c85b.zip"
       ]
+    },
+    {
+      "id": "page_flip_sfx_v157",
+      "title": "图鉴实体厚纸翻页三轨真实录音",
+      "addedInBuild": 157,
+      "sizeBytes": 19810,
+      "sha256": "8d1c15e38f573efaa3f8d828f91fd714c3b73c3c61252a39bca6d95b53b2ca92",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.157/mo-asset-page_flip_sfx_v157-8d1c15e3.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.157",
+      "build": 157,
+      "date": "2026.12.08",
+      "title": "「转运军团」硬核无尽改版、同品质卡牌重铸与金币账本上线",
+      "notes": [
+        "转运军团全面升级为拨轮无尽投币撤离制，卡牌重铸开放任意同品质升阶并守护图鉴永久点亮，同步上线金币明细账本与午夜今日足迹回顾。",
+        "「转运军团」全新拨轮硬核无尽与首领撤离抉择",
+        "卡牌重铸放开任意同品质合成 + 永久图鉴账本保护",
+        "训练家金币收支账本 & 午夜 00:00「今日足迹」回顾"
+      ]
+    },
     {
       "version": "2.0.156",
       "build": 156,
@@ -379,17 +404,6 @@
         "自律周报全面重制：12 套全屏演出与进阶评级上线",
         "精灵球屋奖池精简优化 · 全员发放 +2 枚街机币补偿",
         "体能特训体验升级与随机鼓励礼盒实装"
-      ]
-    },
-    {
-      "version": "2.0.143",
-      "build": 143,
-      "date": "2026.12.07",
-      "title": "全量异常惩罚解除与金币返还补丁",
-      "notes": [
-        "彻底清除当前挂起的全部异常惩罚队列与锁定状态，并将扣除金币返还至账户余额。",
-        "一键清除挂起惩罚与锁定限制",
-        "扣除金币自动退回账户"
       ]
     }
   ],

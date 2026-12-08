@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T10:05:36.109Z",
-  "lastVersion": "2.0.156",
-  "lastBuild": 156,
+  "updatedAt": "2026-12-08T12:04:26.208Z",
+  "lastVersion": "2.0.157",
+  "lastBuild": 157,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -29,6 +29,7 @@
     "css/cards/v-max.css",
     "css/cards/v-regular.css",
     "css/cards/v-star.css",
+    "css/coin-ledger-recap.css",
     "css/global.css",
     "css/hall-base.css",
     "css/holo-pack-engine.css",
@@ -78,6 +79,7 @@
     "src/cardbacks-catalog.js",
     "src/cards-physics.js",
     "src/claw-machine-3d.js",
+    "src/coin-ledger-recap.js",
     "src/combat-vfx-core.js",
     "src/countdown-stage.js",
     "src/data-config.js",
@@ -530,6 +532,26 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.155/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-slotbound_bgs_v155-7135c85b.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.155/mo-asset-slotbound_bgs_v155-7135c85b.zip"
+      ]
+    },
+    {
+      "id": "page_flip_sfx_v157",
+      "title": "图鉴实体厚纸翻页三轨真实录音",
+      "addedInBuild": 157,
+      "paths": [
+        "audio/sfx_real/page_flip_single.mp3",
+        "audio/sfx_real/page_flip_stiff.mp3",
+        "audio/sfx_real/page_flip_thick.mp3"
+      ],
+      "fileName": "mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
+      "tag": "v2.0.157",
+      "sizeBytes": 19810,
+      "sha256": "8d1c15e38f573efaa3f8d828f91fd714c3b73c3c61252a39bca6d95b53b2ca92",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.157/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-page_flip_sfx_v157-8d1c15e3.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.157/mo-asset-page_flip_sfx_v157-8d1c15e3.zip"
       ]
     }
   ]
