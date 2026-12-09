@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.170",
-  "build": 170,
-  "shellVersion": "20261209v170",
+  "version": "2.0.171",
+  "build": 171,
+  "shellVersion": "20261209v171",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "「碧蓝航线 × Last Origin」重磅动态典藏扩充 · 直接拖拽吞噬与商店收藏夹上线",
+  "title": "全站动态主题超清画质升级 · 构图精校与加载流畅度全面修复",
   "notes": [
-    "全新收录《碧蓝航线》与《Last Origin》海量可交互动态角色并同步接入主页、惩罚与专注三大舞台；「转运军团」支持直接拖拽吞噬；同步上线商店星标收藏夹、已拥有置顶排序与主页主题自动交互。",
-    "《碧蓝航线》×《Last Origin》近 500 套可交互动态主题同步登台",
-    "「转运军团」全新直接拖拽吞噬（含满格候补席直拖）",
-    "商店看板星标收藏夹 & 全站已拥有主题置顶展示"
+    "全面升级主页、商店与倒计时三大动态舞台的高清渲染锐度；彻底修复此前部分《Last Origin》与经典动态主题模糊、卡顿、空白或切镜裁偏问题，每一套立绘都清透居中、丝滑互动。",
+    "全站动态立绘与静态壁纸超高清锐度升级",
+    "修复《Last Origin》动态引擎缺失与快速切换卡顿问题",
+    "千套动态主题实机巡检：重调偏心构图并清理异常切镜动作"
   ],
-  "sizeBytes": 19839559,
-  "sha256": "cbdb48660d53b04a6669c0797ad730b401ba542ff6e390934f225083dcce406e",
+  "sizeBytes": 19835129,
+  "sha256": "361554722c391bf59ec74efcfca2a5fc190dc32e19a3927647089ac5cfd308a4",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.170/packages/mo-hot-2.0.170.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.170/packages/mo-hot-2.0.170.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.170.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-hot-2.0.170.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-hot-2.0.171.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-hot-2.0.171.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.171.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-hot-2.0.171.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -620,9 +620,47 @@
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_16-212cb8b8.zip"
       ]
+    },
+    {
+      "id": "v171_hd_engines_lo_gamma",
+      "title": "超清全引擎含LOGamma与Spine4.0至4.2",
+      "addedInBuild": 171,
+      "sizeBytes": 1961838,
+      "sha256": "967cb5720b8512e574b6d2716cdbbc771dd61292e55dde7b3bf5ae8eced8868f",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip"
+      ]
+    },
+    {
+      "id": "v171_reframed_thumbs",
+      "title": "93套精校构图高清封面",
+      "addedInBuild": 171,
+      "sizeBytes": 3586014,
+      "sha256": "7479d3d41cccef3e61cd0cde971dad2a83521a69ff508409ddf17caa66559e4a",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-asset-v171_reframed_thumbs-7479d3d4.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.171",
+      "build": 171,
+      "date": "2026.12.09",
+      "title": "全站动态主题超清画质升级 · 构图精校与加载流畅度全面修复",
+      "notes": [
+        "全面升级主页、商店与倒计时三大动态舞台的高清渲染锐度；彻底修复此前部分《Last Origin》与经典动态主题模糊、卡顿、空白或切镜裁偏问题，每一套立绘都清透居中、丝滑互动。",
+        "全站动态立绘与静态壁纸超高清锐度升级",
+        "修复《Last Origin》动态引擎缺失与快速切换卡顿问题",
+        "千套动态主题实机巡检：重调偏心构图并清理异常切镜动作"
+      ]
+    },
     {
       "version": "2.0.170",
       "build": 170,
@@ -751,18 +789,6 @@
         "卡牌重铸全新四阶合成特效与 3D 翻牌揭晓上线",
         "修复重铸确认后弹窗异常关闭与界面遮挡问题",
         "全面升级全屏页面与动态角色的显存调度回收机制"
-      ]
-    },
-    {
-      "version": "2.0.159",
-      "build": 159,
-      "date": "2026.12.08",
-      "title": "星牌收藏选卡视觉、流畅度深度优化 & 体能补练计次升级",
-      "notes": [
-        "全面焕新星牌收藏的选卡界面与手动凑绊进度指引，大幅提升手机端丝滑帧率；体能补练同步升级为更贴合真实训练的分次计次模式。",
-        "星牌收藏换卡抽屉重构为高清三列大图，彻底解决堆叠遮挡",
-        "星牌收藏与名片展柜帧率深度减负，滑动更丝滑省电",
-        "体能补练分流升级：俯卧撑/深蹲/引体改为自由分次计次模式"
       ]
     }
   ],

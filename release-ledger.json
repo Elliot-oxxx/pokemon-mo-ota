@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T12:32:58.376Z",
-  "lastVersion": "2.0.170",
-  "lastBuild": 170,
+  "updatedAt": "2026-12-09T13:52:13.182Z",
+  "lastVersion": "2.0.171",
+  "lastBuild": 171,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -1552,6 +1552,45 @@
       "sha256": "212cb8b81c0873ae4f0847045f1823d9edfdf975fa7cdacf35679d8e84bc2a27",
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_16-212cb8b8.zip"
+      ]
+    },
+    {
+      "id": "v171_hd_engines_lo_gamma",
+      "title": "超清全引擎含LOGamma与Spine4.0至4.2",
+      "addedInBuild": 171,
+      "paths": [
+        "vendor/lo_gamma",
+        "vendor/spine/spine-player4.0.js",
+        "vendor/spine/spine-player4.1.js",
+        "vendor/spine/spine-player4.2.js"
+      ],
+      "fileName": "mo-asset-v171_hd_engines_lo_gamma-967cb572.zip",
+      "tag": "v2.0.171",
+      "sizeBytes": 1961838,
+      "sha256": "967cb5720b8512e574b6d2716cdbbc771dd61292e55dde7b3bf5ae8eced8868f",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-asset-v171_hd_engines_lo_gamma-967cb572.zip"
+      ]
+    },
+    {
+      "id": "v171_reframed_thumbs",
+      "title": "93套精校构图高清封面",
+      "addedInBuild": 171,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/97a4f09847e2f792/.gemini/antigravity-cli/brain/d4b3325d-7b4c-4030-8837-e74e3e3a4c44/scratch/v171_reframed_thumbs.txt"
+      ],
+      "fileName": "mo-asset-v171_reframed_thumbs-7479d3d4.zip",
+      "tag": "v2.0.171",
+      "sizeBytes": 3586014,
+      "sha256": "7479d3d41cccef3e61cd0cde971dad2a83521a69ff508409ddf17caa66559e4a",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-asset-v171_reframed_thumbs-7479d3d4.zip"
       ]
     }
   ]
