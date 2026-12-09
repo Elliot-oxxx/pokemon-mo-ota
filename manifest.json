@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.173",
-  "build": 173,
-  "shellVersion": "20261210v173",
+  "version": "2.0.174",
+  "build": 174,
+  "shellVersion": "20261210v174",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "新增 204 套 4K 无损真动态主题 · 契约画报焕新 · 稳定防退与全局拖拽全面升级",
+  "title": "50套2D宝可梦展示架·BD2无白圈修复·契约4K实景·拍卖行1~3天提速",
   "notes": [
-    "重磅上新 204 套超清无损真动态 L2D 典藏并彻底清除白噪点；主页「高赌注契约」换装看板联动全屏画报与鎏金印章入口；全面根治开包与切主题偶发闪退回主页、展示架 3D 偶发消失及「转运军团」全屏拖拽手感问题。",
-    "新增 204 套 4K 无损零噪点真动态 L2D 典藏",
-    "「高赌注契约」入口与全屏二次元画报面板全面升级",
-    "根治开包/逛商店闪退回主页与展示架 3D 模型消失问题"
+    "新增50套纯2D宝可梦生态微动展示架背景（商店总计78套）",
+    "全面无损修复111套《棕尘2》眼嘴白圈并锁正技能演出镜头",
+    "高赌注契约升级直通主页4K实时动态看板",
+    "拍卖行自动寄售周期全面提速至1~3天"
   ],
-  "sizeBytes": 19892373,
-  "sha256": "aef4577bf781eba3cbdb9e844369f07abc92b0fede09b7f8397f004b2c018467",
+  "sizeBytes": 19901719,
+  "sha256": "e4ea5cf8d5574dd1799c12b2783e751ff973c6be51a3fb22eae6161606d59e9c",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-hot-2.0.173.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-hot-2.0.173.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.173.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-hot-2.0.173.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-hot-2.0.174.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-hot-2.0.174.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.174.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-hot-2.0.174.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -818,9 +818,104 @@
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_11-13d31c46.zip"
       ]
+    },
+    {
+      "id": "desk_50_v174",
+      "title": "50套纯2D宝可梦展示架背景",
+      "addedInBuild": 174,
+      "sizeBytes": 7217096,
+      "sha256": "82f9877c463d65866eb2dccbfdd884ea59c66f791b2b0b1780f8fc926af372f9",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-asset-desk_50_v174-82f9877c.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-asset-desk_50_v174-82f9877c.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-desk_50_v174-82f9877c.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-desk_50_v174-82f9877c.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_1",
+      "title": "棕尘2原画直通道精修卷1",
+      "addedInBuild": 174,
+      "sizeBytes": 78723654,
+      "sha256": "b111f4c72bdd27bda9cb8828a6a49352feecfe5d1d14dc2e3af9c316ef246a71",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_1-b111f4c7.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_2",
+      "title": "棕尘2原画直通道精修卷2",
+      "addedInBuild": 174,
+      "sizeBytes": 79250166,
+      "sha256": "4efd7c8c151b60629fb2b24ba9ac1cae8efb563a438f11a3e4e059fb9d69cb88",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_2-4efd7c8c.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_3",
+      "title": "棕尘2原画直通道精修卷3",
+      "addedInBuild": 174,
+      "sizeBytes": 77565454,
+      "sha256": "a75f044eab83bd495c8d756ee98b1c40c251ccddfed3379dd43cd31b09cbe15b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_3-a75f044e.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_4",
+      "title": "棕尘2原画直通道精修卷4",
+      "addedInBuild": 174,
+      "sizeBytes": 78377218,
+      "sha256": "617ed5afd104cd27eb7376863211d10e9872d9de002f20cfed712e60f3fd8c34",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_4-617ed5af.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_5",
+      "title": "棕尘2原画直通道精修卷5",
+      "addedInBuild": 174,
+      "sizeBytes": 79207908,
+      "sha256": "d2f538b561db76a30fbf6ba399ca7ddc663a2d103d2ea89392df470baa260c74",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_5-d2f538b5.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_6",
+      "title": "棕尘2原画直通道精修卷6",
+      "addedInBuild": 174,
+      "sizeBytes": 77997134,
+      "sha256": "2bc090c731cd0ff64482611b05a8c8cdb07604b334158c37d870671c16b5838a",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_6-2bc090c7.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_7",
+      "title": "棕尘2原画直通道精修卷7",
+      "addedInBuild": 174,
+      "sizeBytes": 61136308,
+      "sha256": "47627885ed7b0c3a8fb023e67d334e413344fb9df64e3759f0e0b2500b1600ec",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_7-47627885.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.174",
+      "build": 174,
+      "date": "2026.12.10",
+      "title": "50 套纯 2D 宝可梦展示架背景全量入库 · 契约实景原画 · 眼嘴白圈修复 · 拍卖行极速成交",
+      "notes": [
+        "全新上架 50 套纯 2D 宝可梦高精微动展示架背景；彻底修复部分《棕色尘埃2》动态立绘眼部与唇边白圈异常；「高赌注契约」升级直通主页原画动态舞台；拍卖行全面提速至 1~3 天极速撮合。",
+        "50 套纯 2D 宝可梦生态 / 神兽微动展示架背景全部入库",
+        "彻底修复部分动态立绘眼部、眉部与唇边白圈异常",
+        "「高赌注契约」背景升级为主页 4K 实时动态原画舞台"
+      ]
+    },
     {
       "version": "2.0.173",
       "build": 173,
@@ -949,18 +1044,6 @@
         "异色闪光宝可梦独立殿堂估值升级",
         "5 大经典主题扩展包品阶分布优化",
         "图鉴排序、伴灵徽章与出金演出统一同步"
-      ]
-    },
-    {
-      "version": "2.0.162",
-      "build": 162,
-      "date": "2026.12.09",
-      "title": "开包图鉴极简重构 · 高阶卡包估值升级 & 抓球屋十连免单券上线",
-      "notes": [
-        "全新升级卡牌图鉴「已拥有」快捷分类与清晰估值条；开包工坊支持智能底栏与抓球屋新晋「十连豪华包免费券」；同步重构高阶卡包稀有卡价值体系、下调重铸消耗并深度打磨「转运军团」硬核策略平衡。",
-        "抓球屋新增「十连豪华包免费券」& 资产明细升级",
-        "卡牌图鉴默认「已拥有」+ 全新鎏金估值条与检视行情卡",
-        "开包工坊防误触简化 & UR 保底券正式启用"
       ]
     }
   ],

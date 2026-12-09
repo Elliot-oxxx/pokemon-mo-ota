@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T17:56:07.512Z",
-  "lastVersion": "2.0.173",
-  "lastBuild": 173,
+  "updatedAt": "2026-12-09T19:02:49.454Z",
+  "lastVersion": "2.0.174",
+  "lastBuild": 174,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -55,6 +55,7 @@
     "data/base_catalog_cache.json",
     "data/card_gap_pending_manifest.js",
     "data/cards_bundle.js",
+    "data/desk_themes_50.js",
     "data/disabled_3d_models.json",
     "data/diverse_3d_manifest.js",
     "data/hardcore_medals_108.js",
@@ -1847,6 +1848,129 @@
       "sha256": "13d31c468facecd33945a71ff0a488fcb408911be5ba000da2fbc2963d61118b",
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_11-13d31c46.zip"
+      ]
+    },
+    {
+      "id": "desk_50_v174",
+      "title": "50套纯2D宝可梦展示架背景",
+      "addedInBuild": 174,
+      "paths": [
+        "img/desk_50"
+      ],
+      "fileName": "mo-asset-desk_50_v174-82f9877c.zip",
+      "tag": "v2.0.174",
+      "sizeBytes": 7217096,
+      "sha256": "82f9877c463d65866eb2dccbfdd884ea59c66f791b2b0b1780f8fc926af372f9",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-asset-desk_50_v174-82f9877c.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-asset-desk_50_v174-82f9877c.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-desk_50_v174-82f9877c.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-desk_50_v174-82f9877c.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_1",
+      "title": "棕尘2原画直通道精修卷1",
+      "addedInBuild": 174,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/4cc64324-e012-4145-a1a4-c0b882e5645a/scratch/v174_lists/bd2_fix_1.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.174",
+      "sizeBytes": 78723654,
+      "sha256": "b111f4c72bdd27bda9cb8828a6a49352feecfe5d1d14dc2e3af9c316ef246a71",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_1-b111f4c7.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_2",
+      "title": "棕尘2原画直通道精修卷2",
+      "addedInBuild": 174,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/4cc64324-e012-4145-a1a4-c0b882e5645a/scratch/v174_lists/bd2_fix_2.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.174",
+      "sizeBytes": 79250166,
+      "sha256": "4efd7c8c151b60629fb2b24ba9ac1cae8efb563a438f11a3e4e059fb9d69cb88",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_2-4efd7c8c.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_3",
+      "title": "棕尘2原画直通道精修卷3",
+      "addedInBuild": 174,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/4cc64324-e012-4145-a1a4-c0b882e5645a/scratch/v174_lists/bd2_fix_3.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.174",
+      "sizeBytes": 77565454,
+      "sha256": "a75f044eab83bd495c8d756ee98b1c40c251ccddfed3379dd43cd31b09cbe15b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_3-a75f044e.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_4",
+      "title": "棕尘2原画直通道精修卷4",
+      "addedInBuild": 174,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/4cc64324-e012-4145-a1a4-c0b882e5645a/scratch/v174_lists/bd2_fix_4.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.174",
+      "sizeBytes": 78377218,
+      "sha256": "617ed5afd104cd27eb7376863211d10e9872d9de002f20cfed712e60f3fd8c34",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_4-617ed5af.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_5",
+      "title": "棕尘2原画直通道精修卷5",
+      "addedInBuild": 174,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/4cc64324-e012-4145-a1a4-c0b882e5645a/scratch/v174_lists/bd2_fix_5.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.174",
+      "sizeBytes": 79207908,
+      "sha256": "d2f538b561db76a30fbf6ba399ca7ddc663a2d103d2ea89392df470baa260c74",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_5-d2f538b5.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_6",
+      "title": "棕尘2原画直通道精修卷6",
+      "addedInBuild": 174,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/4cc64324-e012-4145-a1a4-c0b882e5645a/scratch/v174_lists/bd2_fix_6.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.174",
+      "sizeBytes": 77997134,
+      "sha256": "2bc090c731cd0ff64482611b05a8c8cdb07604b334158c37d870671c16b5838a",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_6-2bc090c7.zip"
+      ]
+    },
+    {
+      "id": "bd2_pma_fix_v174_7",
+      "title": "棕尘2原画直通道精修卷7",
+      "addedInBuild": 174,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/4cc64324-e012-4145-a1a4-c0b882e5645a/scratch/v174_lists/bd2_fix_7.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.174",
+      "sizeBytes": 61136308,
+      "sha256": "47627885ed7b0c3a8fb023e67d334e413344fb9df64e3759f0e0b2500b1600ec",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_7-47627885.zip"
       ]
     }
   ]
