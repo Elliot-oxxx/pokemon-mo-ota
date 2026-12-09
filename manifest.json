@@ -1,24 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.175",
-  "build": 175,
-  "shellVersion": "20261210v175",
+  "version": "2.0.176",
+  "build": 176,
+  "shellVersion": "20261210v176",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "展示架3D伴灵防卡死·触控丝滑与切页自愈升级",
+  "title": "展示架3D进场秒开·彻底根治闪回主页与卡死问题",
   "notes": [
-    "彻底修复关闭羁绊/纪行等弹层后3D伴灵定格卡死",
-    "升级3D伴灵单指轻触、防中断与双指缩放手感",
-    "主页展示架切换保留黄金视角+3D舞台上下文瞬时自愈"
+    "彻底修复手机端进展示架旧画布误触发无限重建与并发加载导致的卡死闪回主页",
+    "主页与展示架动态画布严格错峰释放显存，峰值并发降至单画布",
+    "精简全局DOM监测为直接子节点监听，切页与开弹窗更轻快"
   ],
-  "sizeBytes": 19916960,
-  "sha256": "b1528bd252c87b0025a7e63d3cc8deb2e7c7c868e25554b9b81fec48dfb41781",
+  "sizeBytes": 19922368,
+  "sha256": "c76d589e89f66cfa34947a06f31ece3478e3ac30de5657a2b819fd9d8c6672c3",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-hot-2.0.175.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-hot-2.0.175.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.175.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.175/mo-hot-2.0.175.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.176/packages/mo-hot-2.0.176.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.176/packages/mo-hot-2.0.176.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.176.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.176/mo-hot-2.0.176.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -917,6 +917,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.176",
+      "build": 176,
+      "date": "2026.12.10",
+      "title": "展示架 3D 进场秒开顺滑 · 彻底根治闪回主页与卡死问题",
+      "notes": [
+        "紧急修复手机端进入展示架卡住并闪回主页的问题，重做主页与展示架的显存交替释放顺序，让 3D 伴灵进场秒开、稳帧畅玩。",
+        "彻底修复进入展示架卡死与闪回主页异常",
+        "主页与展示架动态画布严格错峰切换",
+        "大幅精简全局页面监测开销"
+      ]
+    },
+    {
       "version": "2.0.175",
       "build": 175,
       "date": "2026.12.10",
@@ -1044,18 +1056,6 @@
       "notes": [
         "润色最后两款顶配女神物语扩展包与关联卡面系列名称，与殿堂定位更契合，既有存档与藏卡不受任何影响。",
         "女神物语顶配双盒更名焕新"
-      ]
-    },
-    {
-      "version": "2.0.164",
-      "build": 164,
-      "date": "2026.12.09",
-      "title": "全 57 卡包「✨ 闪光金卡」典藏体系全面上线",
-      "notes": [
-        "不再限于宝可梦主包！全站 50 套动漫、二游、3D 典藏与私密臻选扩展包全面实装专属「✨ 闪光金卡」，配有 24K 鎏金微雕卡面特效、匹配卡包身价的顶阶估值体系与全套出战共鸣礼遇。",
-        "全 50 套非宝可梦扩展包实装专属「✨ 闪光金卡」",
-        "24K 鎏金微雕卡框、360° 黄金全息与图鉴专属筛选",
-        "四档阶梯天价估值 & 伴灵顶阶共鸣全站平权"
       ]
     }
   ],
