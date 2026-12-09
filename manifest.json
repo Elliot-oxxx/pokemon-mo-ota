@@ -1,23 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.165",
-  "build": 165,
-  "shellVersion": "20261209v165",
+  "version": "2.0.166",
+  "build": 166,
+  "shellVersion": "20261209v166",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "顶配典藏扩展包命名润色优化",
+  "title": "27 套热番大神卡包 × 300 套动态主页主题焕新",
   "notes": [
-    "润色最后两款顶配女神物语扩展包与关联卡面系列名称，与殿堂定位更契合，既有存档与藏卡不受任何影响。",
-    "女神物语顶配双盒更名焕新"
+    "全新上线 27 套高人气动漫实卡扩展包与 300 套精选可交互动态主页主题，全面净化商店主题库并优化看板随机切换体验。",
+    "新增 27 套动漫热番典藏实卡包",
+    "新增 300 套高精可交互/动态主页主题",
+    "全面清理异常主题与商店真随机修复"
   ],
-  "sizeBytes": 19687740,
-  "sha256": "e468c52f7bfd179ea0fb80cb54feccedfadcbec0679f77c8fd2cda28a2e65005",
+  "sizeBytes": 19707748,
+  "sha256": "5b4a679ade12447411f84c7ec4f5e00ed5d1fdd79a4dbf6c3907a112869665e5",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.165/packages/mo-hot-2.0.165.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.165/packages/mo-hot-2.0.165.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.165.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.165/mo-hot-2.0.165.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.166/packages/mo-hot-2.0.166.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.166/packages/mo-hot-2.0.166.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.166.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-hot-2.0.166.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -302,9 +304,124 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-page_flip_sfx_v161-45d3976d.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.161/mo-asset-page_flip_sfx_v161-45d3976d.zip"
       ]
+    },
+    {
+      "id": "anime27_covers_v166",
+      "title": "27套热番卡包高清封面",
+      "addedInBuild": 166,
+      "sizeBytes": 3057826,
+      "sha256": "afd8be4d91550d17ef1c417a3cdcdb55e893ec2dcb4a784751aa1c68d4e9e50f",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.166/packages/mo-asset-anime27_covers_v166-afd8be4d.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.166/packages/mo-asset-anime27_covers_v166-afd8be4d.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-anime27_covers_v166-afd8be4d.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_covers_v166-afd8be4d.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_1",
+      "title": "27套热番高清卡图卷1",
+      "addedInBuild": 166,
+      "sizeBytes": 69387646,
+      "sha256": "eb7adb7d8193cc75daa6d8709014f84e196506c8f7519e6bc936da40c50e5719",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_1-eb7adb7d.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_2",
+      "title": "27套热番高清卡图卷2",
+      "addedInBuild": 166,
+      "sizeBytes": 71062450,
+      "sha256": "9bcc6607af380c5a78a1f5626bd96681899dd0f51763731363b9862fc0ba4b55",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_2-9bcc6607.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_3",
+      "title": "27套热番高清卡图卷3",
+      "addedInBuild": 166,
+      "sizeBytes": 69544330,
+      "sha256": "11aea83c2d1ab0c2bcb5cd77d5b95242c8e19ae52958c918917d4c6e4c638eb8",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_3-11aea83c.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_4",
+      "title": "27套热番高清卡图卷4",
+      "addedInBuild": 166,
+      "sizeBytes": 67674452,
+      "sha256": "30039ad7cdd825a05050b20b57c78350ec23a0e0ec50f6332cd61b430fd87eb3",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_4-30039ad7.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_5",
+      "title": "27套热番高清卡图卷5",
+      "addedInBuild": 166,
+      "sizeBytes": 69442894,
+      "sha256": "4b3f9d0e062a521a61678d4cc1cddeba37ca0aa30a3056dbbca9bf040b027bb8",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_5-4b3f9d0e.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_6",
+      "title": "27套热番高清卡图卷6",
+      "addedInBuild": 166,
+      "sizeBytes": 71430988,
+      "sha256": "f41a5e7fc0566324c4f706ba4248602271e402a38b73756462162b9aaaec5e7b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_6-f41a5e7f.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_7",
+      "title": "27套热番高清卡图卷7",
+      "addedInBuild": 166,
+      "sizeBytes": 67818726,
+      "sha256": "abdb8ed534f1c7d8f4af7fda0fc8393027c1a35b3f364a9865a74013c6f5e6c3",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_7-abdb8ed5.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_8",
+      "title": "27套热番高清卡图卷8",
+      "addedInBuild": 166,
+      "sizeBytes": 68063918,
+      "sha256": "496829f7a26dd480bac2732560a93a0cdbbd92668bd474a578006c527a91261a",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_8-496829f7.zip"
+      ]
+    },
+    {
+      "id": "anime27_cards_v166_9",
+      "title": "27套热番高清卡图卷9",
+      "addedInBuild": 166,
+      "sizeBytes": 67640388,
+      "sha256": "ff52957587b5b4df6c5b24b0e692296073380dc97c613df1211dec106ef2d659",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_9-ff529575.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.166",
+      "build": 166,
+      "date": "2026.12.09",
+      "title": "27 套热番大神卡包 × 300 套动态主页主题焕新",
+      "notes": [
+        "全新上线 27 套高人气动漫实卡扩展包与 300 套精选可交互动态主页主题，全面净化商店主题库并优化看板随机切换体验。",
+        "新增 27 套动漫热番典藏实卡包",
+        "新增 300 套高精可交互/动态主页主题",
+        "全面清理异常主题与商店真随机修复"
+      ]
+    },
     {
       "version": "2.0.165",
       "build": 165,
@@ -433,17 +550,6 @@
         "6 套全新 2D 手绘风格战场上线",
         "战场精灵、血条与顶部按钮清晰度大幅提升",
         "重写大白话正式版「玩法说明」与新手提示"
-      ]
-    },
-    {
-      "version": "2.0.154",
-      "build": 154,
-      "date": "2026.12.08",
-      "title": "全新玩法「转运军团」上线 · 图鉴翻页音效修复",
-      "notes": [
-        "展示架全新肉鸽玩法「转运军团」现已正式开放！同步修复卡牌图鉴翻页音效偶发无声的问题，进一步打磨视听触控体验。",
-        "展示架新开「转运军团」星穹拉霸肉鸽",
-        "修复卡牌图鉴活页翻页音效无声问题"
       ]
     }
   ],
