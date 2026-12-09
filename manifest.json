@@ -1,25 +1,24 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.174",
-  "build": 174,
-  "shellVersion": "20261210v174",
+  "version": "2.0.175",
+  "build": 175,
+  "shellVersion": "20261210v175",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "50套2D宝可梦展示架·BD2无白圈修复·契约4K实景·拍卖行1~3天提速",
+  "title": "展示架3D伴灵防卡死·触控丝滑与切页自愈升级",
   "notes": [
-    "新增50套纯2D宝可梦生态微动展示架背景（商店总计78套）",
-    "全面无损修复111套《棕尘2》眼嘴白圈并锁正技能演出镜头",
-    "高赌注契约升级直通主页4K实时动态看板",
-    "拍卖行自动寄售周期全面提速至1~3天"
+    "彻底修复关闭羁绊/纪行等弹层后3D伴灵定格卡死",
+    "升级3D伴灵单指轻触、防中断与双指缩放手感",
+    "主页展示架切换保留黄金视角+3D舞台上下文瞬时自愈"
   ],
-  "sizeBytes": 19901719,
-  "sha256": "e4ea5cf8d5574dd1799c12b2783e751ff973c6be51a3fb22eae6161606d59e9c",
+  "sizeBytes": 19916960,
+  "sha256": "b1528bd252c87b0025a7e63d3cc8deb2e7c7c868e25554b9b81fec48dfb41781",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-hot-2.0.174.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.174/packages/mo-hot-2.0.174.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.174.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-hot-2.0.174.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-hot-2.0.175.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-hot-2.0.175.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.175.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.175/mo-hot-2.0.175.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -901,9 +900,34 @@
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_7-47627885.zip"
       ]
+    },
+    {
+      "id": "orbit_controls_v175",
+      "title": "3D伴灵触控防中断核心修复",
+      "addedInBuild": 175,
+      "sizeBytes": 28038,
+      "sha256": "c147df32d160fbbf85f6b867efc549e5ea45b9e78ffd1e8fd6b1e39cae5e9cc1",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-asset-orbit_controls_v175-c147df32.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-asset-orbit_controls_v175-c147df32.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-orbit_controls_v175-c147df32.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.175/mo-asset-orbit_controls_v175-c147df32.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.175",
+      "build": 175,
+      "date": "2026.12.10",
+      "title": "展示架 3D 伴灵防卡死与触控流畅度全面升级",
+      "notes": [
+        "彻底修复展示架 3D 伴灵偶发定格卡住、点触与旋转无响应的顽疾，同步优化 3D 视角保持与切页恢复速度。",
+        "修复关闭羁绊/纪行等弹层后 3D 伴灵定格卡死问题",
+        "升级 3D 伴灵单指轻触与双指缩放手感",
+        "切页返回自动保持视角 + 3D 舞台瞬时自愈"
+      ]
+    },
     {
       "version": "2.0.174",
       "build": 174,
@@ -1032,18 +1056,6 @@
         "全 50 套非宝可梦扩展包实装专属「✨ 闪光金卡」",
         "24K 鎏金微雕卡框、360° 黄金全息与图鉴专属筛选",
         "四档阶梯天价估值 & 伴灵顶阶共鸣全站平权"
-      ]
-    },
-    {
-      "version": "2.0.163",
-      "build": 163,
-      "date": "2026.12.09",
-      "title": "异色闪光典藏价值跃升 · 经典扩展包品阶分布均衡优化",
-      "notes": [
-        "全面提升全系异色闪光宝可梦的殿堂级收藏价值与交易地位；同步理顺部分经典扩展包的卡池品阶阶梯与全站显示一致性，让拆包惊喜与图鉴收藏体验更顺滑均衡。",
-        "异色闪光宝可梦独立殿堂估值升级",
-        "5 大经典主题扩展包品阶分布优化",
-        "图鉴排序、伴灵徽章与出金演出统一同步"
       ]
     }
   ],

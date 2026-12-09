@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T19:02:49.454Z",
-  "lastVersion": "2.0.174",
-  "lastBuild": 174,
+  "updatedAt": "2026-12-09T19:33:48.118Z",
+  "lastVersion": "2.0.175",
+  "lastBuild": 175,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -1971,6 +1971,24 @@
       "sha256": "47627885ed7b0c3a8fb023e67d334e413344fb9df64e3759f0e0b2500b1600ec",
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.174/mo-asset-bd2_pma_fix_v174_7-47627885.zip"
+      ]
+    },
+    {
+      "id": "orbit_controls_v175",
+      "title": "3D伴灵触控防中断核心修复",
+      "addedInBuild": 175,
+      "paths": [
+        "vendor/OrbitControls.js"
+      ],
+      "fileName": "mo-asset-orbit_controls_v175-c147df32.zip",
+      "tag": "v2.0.175",
+      "sizeBytes": 28038,
+      "sha256": "c147df32d160fbbf85f6b867efc549e5ea45b9e78ffd1e8fd6b1e39cae5e9cc1",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-asset-orbit_controls_v175-c147df32.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.175/packages/mo-asset-orbit_controls_v175-c147df32.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-orbit_controls_v175-c147df32.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.175/mo-asset-orbit_controls_v175-c147df32.zip"
       ]
     }
   ]
