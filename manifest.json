@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.166",
-  "build": 166,
-  "shellVersion": "20261209v166",
+  "version": "2.0.167",
+  "build": 167,
+  "shellVersion": "20261209v167",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "27 套热番大神卡包 × 300 套动态主页主题焕新",
+  "title": "「转运军团」纯公平单局肉鸽重构 · 命运之门与精英词缀上线",
   "notes": [
-    "全新上线 27 套高人气动漫实卡扩展包与 300 套精选可交互动态主页主题，全面净化商店主题库并优化看板随机切换体验。",
-    "新增 27 套动漫热番典藏实卡包",
-    "新增 300 套高精可交互/动态主页主题",
-    "全面清理异常主题与商店真随机修复"
+    "「转运军团」全面焕新为纯公平单局肉鸽模式，实装 Boss 战后「命运之门 · 三选一」、多特性精英词缀与全天两场开放时段；同步优化开包工坊选包记忆、商店直达与全站 L2D 界面文案。",
+    "「转运军团」纯公平单局肉鸽 × 命运之门 & 精英词缀",
+    "开包工坊智能记住上次卡包 & 商店一键直达",
+    "商店主页背景典藏横幅与全站 L2D 标识统一"
   ],
-  "sizeBytes": 19707748,
-  "sha256": "5b4a679ade12447411f84c7ec4f5e00ed5d1fdd79a4dbf6c3907a112869665e5",
+  "sizeBytes": 19719579,
+  "sha256": "aa792113e9f70db6b68543155e58e8e29b1a1de258399e2e8c151f2c517938e1",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.166/packages/mo-hot-2.0.166.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.166/packages/mo-hot-2.0.166.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.166.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-hot-2.0.166.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.167/packages/mo-hot-2.0.167.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.167/packages/mo-hot-2.0.167.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.167.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.167/mo-hot-2.0.167.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -411,6 +411,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.167",
+      "build": 167,
+      "date": "2026.12.09",
+      "title": "「转运军团」纯公平单局肉鸽重构 · 命运之门与精英词缀上线",
+      "notes": [
+        "「转运军团」全面焕新为纯公平单局肉鸽模式，实装 Boss 战后「命运之门 · 三选一」、多特性精英词缀与全天两场开放时段；同步优化开包工坊选包记忆、商店直达与全站 L2D 界面文案。",
+        "「转运军团」纯公平单局肉鸽 × 命运之门 & 精英词缀",
+        "开包工坊智能记住上次卡包 & 商店一键直达",
+        "商店主页背景典藏横幅与全站 L2D 标识统一"
+      ]
+    },
+    {
       "version": "2.0.166",
       "build": 166,
       "date": "2026.12.09",
@@ -538,18 +550,6 @@
         "彻底修复编队超载时宝可梦重叠与无法选中问题",
         "重校全属性攻击、暴击、击破与受击战斗音效",
         "全选择弹窗补齐「普通 / 稀有 / 史诗 / 传说 / 神话」醒目品阶标注"
-      ]
-    },
-    {
-      "version": "2.0.155",
-      "build": 155,
-      "date": "2026.12.08",
-      "title": "「转运军团」手绘实景战场与清晰度升级",
-      "notes": [
-        "全面升级「转运军团」上半屏战斗清晰度、替换 6 套正统 2D 手绘实景战场，并重写清爽直观的官方玩法说明。",
-        "6 套全新 2D 手绘风格战场上线",
-        "战场精灵、血条与顶部按钮清晰度大幅提升",
-        "重写大白话正式版「玩法说明」与新手提示"
       ]
     }
   ],
