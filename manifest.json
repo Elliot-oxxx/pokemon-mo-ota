@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.167",
-  "build": 167,
-  "shellVersion": "20261209v167",
+  "version": "2.0.168",
+  "build": 168,
+  "shellVersion": "20261209v168",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "「转运军团」纯公平单局肉鸽重构 · 命运之门与精英词缀上线",
+  "title": "「转运军团」闪光锁定上线 · 每日 6 场开放与难度曲线精调",
   "notes": [
-    "「转运军团」全面焕新为纯公平单局肉鸽模式，实装 Boss 战后「命运之门 · 三选一」、多特性精英词缀与全天两场开放时段；同步优化开包工坊选包记忆、商店直达与全站 L2D 界面文案。",
-    "「转运军团」纯公平单局肉鸽 × 命运之门 & 精英词缀",
-    "开包工坊智能记住上次卡包 & 商店一键直达",
-    "商店主页背景典藏横幅与全站 L2D 标识统一"
+    "「转运军团」新增盘面闪光点击上锁功能、每波拨轮扩容与每日 6 场开放时段；同步优化前中期关卡节奏、重盾协防手感与新手速通指引。",
+    "盘面「★闪光」一键上金锁 · 下杆不再被转走",
+    "关卡难度梯度精调 & 防线规则更公平",
+    "每日开放扩充至 6 场（上午 3 次 + 午晚 3 次）"
   ],
-  "sizeBytes": 19719579,
-  "sha256": "aa792113e9f70db6b68543155e58e8e29b1a1de258399e2e8c151f2c517938e1",
+  "sizeBytes": 19727386,
+  "sha256": "e7e2169c082d4f707d4624a8e2f24e7cb80fef0d3eef0d6a13822a4c077d8a85",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.167/packages/mo-hot-2.0.167.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.167/packages/mo-hot-2.0.167.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.167.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.167/mo-hot-2.0.167.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.168/packages/mo-hot-2.0.168.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.168/packages/mo-hot-2.0.168.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.168.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.168/mo-hot-2.0.168.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -411,6 +411,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.168",
+      "build": 168,
+      "date": "2026.12.09",
+      "title": "「转运军团」闪光锁定上线 · 每日 6 场开放与难度曲线精调",
+      "notes": [
+        "「转运军团」新增盘面闪光点击上锁功能、每波拨轮扩容与每日 6 场开放时段；同步优化前中期关卡节奏、重盾协防手感与新手速通指引。",
+        "盘面「★闪光」一键上金锁 · 下杆不再被转走",
+        "关卡难度梯度精调 & 防线规则更公平",
+        "每日开放扩充至 6 场（上午 3 次 + 午晚 3 次）"
+      ]
+    },
+    {
       "version": "2.0.167",
       "build": 167,
       "date": "2026.12.09",
@@ -538,18 +550,6 @@
         "「转运军团」全新拨轮硬核无尽与首领撤离抉择",
         "卡牌重铸放开任意同品质合成 + 永久图鉴账本保护",
         "训练家金币收支账本 & 午夜 00:00「今日足迹」回顾"
-      ]
-    },
-    {
-      "version": "2.0.156",
-      "build": 156,
-      "date": "2026.12.08",
-      "title": "「转运军团」防重叠布阵、攻击音效与品阶清晰化升级",
-      "notes": [
-        "根治超载站位重叠、全面修复战斗打击音效并补齐各选择界面品阶标签，同步优化多项对局细节。",
-        "彻底修复编队超载时宝可梦重叠与无法选中问题",
-        "重校全属性攻击、暴击、击破与受击战斗音效",
-        "全选择弹窗补齐「普通 / 稀有 / 史诗 / 传说 / 神话」醒目品阶标注"
       ]
     }
   ],
