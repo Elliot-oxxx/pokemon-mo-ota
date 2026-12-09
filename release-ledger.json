@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T15:46:45.774Z",
-  "lastVersion": "2.0.172",
-  "lastBuild": 172,
+  "updatedAt": "2026-12-09T17:56:07.512Z",
+  "lastVersion": "2.0.173",
+  "lastBuild": 173,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -82,6 +82,7 @@
     "data/sprites_ani_index.js",
     "data/themes_azur_250.js",
     "data/themes_lo_250.js",
+    "data/themes_uhd_v173.js",
     "data/themes_v172_repl.js",
     "data/trainer_avatars_manifest.js",
     "src/achievements-vault.js",
@@ -1648,6 +1649,204 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_3-bb8eb4c9.zip"
+      ]
+    },
+    {
+      "id": "v173_spine_runtime",
+      "title": "Spine低显存引擎补丁",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/spine_rt.txt"
+      ],
+      "fileName": "mo-asset-v173_spine_runtime-c274e674.zip",
+      "tag": "v2.0.173",
+      "sizeBytes": 1382967,
+      "sha256": "c274e6748bb3a19612c5a472a39b8aa84370e868ee57fafeffafd739af858a67",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-asset-v173_spine_runtime-c274e674.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-asset-v173_spine_runtime-c274e674.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v173_spine_runtime-c274e674.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-v173_spine_runtime-c274e674.zip"
+      ]
+    },
+    {
+      "id": "v173_nikke_pma_fix",
+      "title": "NIKKE无损去噪贴图净化包",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/nikke_pma.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 40671316,
+      "sha256": "234b4725fb2b20a9d769902c64b07dcaa05bc509856bd58eb515b754f3cd228c",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-v173_nikke_pma_fix-234b4725.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_1",
+      "title": "4K零噪点L2D典藏包 (1/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_1.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80390858,
+      "sha256": "470ebcf511f2a7e97dd0092ed10e67360c3082449cd02214d88e425eff155bdc",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_1-470ebcf5.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_2",
+      "title": "4K零噪点L2D典藏包 (2/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_2.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80689290,
+      "sha256": "6bb1c70baee6a94b0ed68bdebf57f871e81e17f5c745a0b5202334b7329bf466",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_2-6bb1c70b.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_3",
+      "title": "4K零噪点L2D典藏包 (3/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_3.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80603454,
+      "sha256": "d3763930c74e670b57b00e6095208f211208ff4df38268477ad50e63e0f10d39",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_3-d3763930.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_4",
+      "title": "4K零噪点L2D典藏包 (4/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_4.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 78921493,
+      "sha256": "1f9263443ef10ce48005622701d213995ef2b3c9241f990baec38dfc84c483cc",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_4-1f926344.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_5",
+      "title": "4K零噪点L2D典藏包 (5/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_5.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80525211,
+      "sha256": "a49a868d60126290d49e0d8c8834b56b1e8d63636fe956f472c2988ce705a17d",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_5-a49a868d.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_6",
+      "title": "4K零噪点L2D典藏包 (6/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_6.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80436512,
+      "sha256": "da38ae95e99d9d781a06eca817b7862b38e4f2352e9289d0d2769e149b119a1f",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_6-da38ae95.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_7",
+      "title": "4K零噪点L2D典藏包 (7/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_7.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80209694,
+      "sha256": "83688cfe0fae0e44ad01c02cac344caeb0ca1038b562fe3c47190c7ea6eeb3b7",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_7-83688cfe.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_8",
+      "title": "4K零噪点L2D典藏包 (8/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_8.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80558497,
+      "sha256": "ba50ff17bb36e2f5c23926efb7b780262e9fc7824ee42965172a6bfdeb7a9f9b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_8-ba50ff17.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_9",
+      "title": "4K零噪点L2D典藏包 (9/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_9.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80148955,
+      "sha256": "e009c5e11a7f4f986273284d06a3741cb30c1e08fa555fc0f47915f7af1270c1",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_9-e009c5e1.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_10",
+      "title": "4K零噪点L2D典藏包 (10/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_10.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 80686467,
+      "sha256": "eac9a8676ad7233c36e2129fe550540309fdfe8928e1e0a65a2a436a52405255",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_10-eac9a867.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_11",
+      "title": "4K零噪点L2D典藏包 (11/11)",
+      "addedInBuild": 173,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/dbbe72675ca3185d/.gemini/antigravity-cli/brain/bc9bab57-0508-4b84-915c-281899913750/scratch/v173_lists/uhd_11.txt"
+      ],
+      "fileName": "",
+      "tag": "v2.0.173",
+      "sizeBytes": 78938775,
+      "sha256": "13d31c468facecd33945a71ff0a488fcb408911be5ba000da2fbc2963d61118b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_11-13d31c46.zip"
       ]
     }
   ]

@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.172",
-  "build": 172,
-  "shellVersion": "20261209v172",
+  "version": "2.0.173",
+  "build": 173,
+  "shellVersion": "20261210v173",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-09",
-  "title": "「转运军团」肉鸽大改版 · 主页高赌注契约与 20 套二次元弹珠台 · 238 套超清典藏焕新",
+  "date": "2026-12-10",
+  "title": "新增 204 套 4K 无损真动态主题 · 契约画报焕新 · 稳定防退与全局拖拽全面升级",
   "notes": [
-    "「转运军团」重做为凭入场券随时畅玩的星穹肉鸽，新增开局流派三选一、全世代动态精灵池、九宫格附魔与随机分岔奇遇",
-    "主页右侧新增「高赌注契约挑战」与 20 套不重样精美二次元物理弹珠台",
-    "全站主题 1:1 焕新 238 套纯竖屏超清典藏并优化 Live2D 防飞屏",
-    "商店「开包沙漏 ×4」升级为每日 3 次限购"
+    "重磅上新 204 套超清无损真动态 L2D 典藏并彻底清除白噪点；主页「高赌注契约」换装看板联动全屏画报与鎏金印章入口；全面根治开包与切主题偶发闪退回主页、展示架 3D 偶发消失及「转运军团」全屏拖拽手感问题。",
+    "新增 204 套 4K 无损零噪点真动态 L2D 典藏",
+    "「高赌注契约」入口与全屏二次元画报面板全面升级",
+    "根治开包/逛商店闪退回主页与展示架 3D 模型消失问题"
   ],
-  "sizeBytes": 19870459,
-  "sha256": "57d9df5926a9ccf9407ca8d70d450de1930d384b330910489281369dcfa55fc6",
+  "sizeBytes": 19892373,
+  "sha256": "aef4577bf781eba3cbdb9e844369f07abc92b0fede09b7f8397f004b2c018467",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-hot-2.0.172.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-hot-2.0.172.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.172.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-hot-2.0.172.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-hot-2.0.173.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-hot-2.0.173.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.173.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-hot-2.0.173.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -685,9 +685,154 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_3-bb8eb4c9.zip"
       ]
+    },
+    {
+      "id": "v173_spine_runtime",
+      "title": "Spine低显存引擎补丁",
+      "addedInBuild": 173,
+      "sizeBytes": 1382967,
+      "sha256": "c274e6748bb3a19612c5a472a39b8aa84370e868ee57fafeffafd739af858a67",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-asset-v173_spine_runtime-c274e674.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.173/packages/mo-asset-v173_spine_runtime-c274e674.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v173_spine_runtime-c274e674.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-v173_spine_runtime-c274e674.zip"
+      ]
+    },
+    {
+      "id": "v173_nikke_pma_fix",
+      "title": "NIKKE无损去噪贴图净化包",
+      "addedInBuild": 173,
+      "sizeBytes": 40671316,
+      "sha256": "234b4725fb2b20a9d769902c64b07dcaa05bc509856bd58eb515b754f3cd228c",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-v173_nikke_pma_fix-234b4725.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_1",
+      "title": "4K零噪点L2D典藏包 (1/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80390858,
+      "sha256": "470ebcf511f2a7e97dd0092ed10e67360c3082449cd02214d88e425eff155bdc",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_1-470ebcf5.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_2",
+      "title": "4K零噪点L2D典藏包 (2/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80689290,
+      "sha256": "6bb1c70baee6a94b0ed68bdebf57f871e81e17f5c745a0b5202334b7329bf466",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_2-6bb1c70b.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_3",
+      "title": "4K零噪点L2D典藏包 (3/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80603454,
+      "sha256": "d3763930c74e670b57b00e6095208f211208ff4df38268477ad50e63e0f10d39",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_3-d3763930.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_4",
+      "title": "4K零噪点L2D典藏包 (4/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 78921493,
+      "sha256": "1f9263443ef10ce48005622701d213995ef2b3c9241f990baec38dfc84c483cc",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_4-1f926344.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_5",
+      "title": "4K零噪点L2D典藏包 (5/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80525211,
+      "sha256": "a49a868d60126290d49e0d8c8834b56b1e8d63636fe956f472c2988ce705a17d",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_5-a49a868d.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_6",
+      "title": "4K零噪点L2D典藏包 (6/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80436512,
+      "sha256": "da38ae95e99d9d781a06eca817b7862b38e4f2352e9289d0d2769e149b119a1f",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_6-da38ae95.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_7",
+      "title": "4K零噪点L2D典藏包 (7/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80209694,
+      "sha256": "83688cfe0fae0e44ad01c02cac344caeb0ca1038b562fe3c47190c7ea6eeb3b7",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_7-83688cfe.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_8",
+      "title": "4K零噪点L2D典藏包 (8/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80558497,
+      "sha256": "ba50ff17bb36e2f5c23926efb7b780262e9fc7824ee42965172a6bfdeb7a9f9b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_8-ba50ff17.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_9",
+      "title": "4K零噪点L2D典藏包 (9/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80148955,
+      "sha256": "e009c5e11a7f4f986273284d06a3741cb30c1e08fa555fc0f47915f7af1270c1",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_9-e009c5e1.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_10",
+      "title": "4K零噪点L2D典藏包 (10/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 80686467,
+      "sha256": "eac9a8676ad7233c36e2129fe550540309fdfe8928e1e0a65a2a436a52405255",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_10-eac9a867.zip"
+      ]
+    },
+    {
+      "id": "uhd_l2d_v173_11",
+      "title": "4K零噪点L2D典藏包 (11/11)",
+      "addedInBuild": 173,
+      "sizeBytes": 78938775,
+      "sha256": "13d31c468facecd33945a71ff0a488fcb408911be5ba000da2fbc2963d61118b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.173/mo-asset-uhd_l2d_v173_11-13d31c46.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.173",
+      "build": 173,
+      "date": "2026.12.10",
+      "title": "新增 204 套 4K 无损真动态主题 · 契约画报焕新 · 稳定防退与全局拖拽全面升级",
+      "notes": [
+        "重磅上新 204 套超清无损真动态 L2D 典藏并彻底清除白噪点；主页「高赌注契约」换装看板联动全屏画报与鎏金印章入口；全面根治开包与切主题偶发闪退回主页、展示架 3D 偶发消失及「转运军团」全屏拖拽手感问题。",
+        "新增 204 套 4K 无损零噪点真动态 L2D 典藏",
+        "「高赌注契约」入口与全屏二次元画报面板全面升级",
+        "根治开包/逛商店闪退回主页与展示架 3D 模型消失问题"
+      ]
+    },
     {
       "version": "2.0.172",
       "build": 172,
@@ -816,18 +961,6 @@
         "抓球屋新增「十连豪华包免费券」& 资产明细升级",
         "卡牌图鉴默认「已拥有」+ 全新鎏金估值条与检视行情卡",
         "开包工坊防误触简化 & UR 保底券正式启用"
-      ]
-    },
-    {
-      "version": "2.0.161",
-      "build": 161,
-      "date": "2026.12.08",
-      "title": "翻页原声重制 &「转运军团」降温稳帧与自律限时升级",
-      "notes": [
-        "全新重制图鉴与星牌收藏的干净翻页原声；全面优化「转运军团」手机端发热掉帧问题，同步升级每日自律限时开放与策略挑战体验。",
-        "图鉴与星牌收藏翻页原声全面重制",
-        "「转运军团」底层渲染与帧率调度深度减负",
-        "「转运军团」新增每日早晚限时开放与转盘操作引导"
       ]
     }
   ],
