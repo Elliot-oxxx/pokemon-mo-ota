@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.169",
-  "build": 169,
-  "shellVersion": "20261209v169",
+  "version": "2.0.170",
+  "build": 170,
+  "shellVersion": "20261209v170",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "「转运军团」闪光神话真身重塑 · 专属光阵与属性全面升级",
+  "title": "「碧蓝航线 × Last Origin」重磅动态典藏扩充 · 直接拖拽吞噬与商店收藏夹上线",
   "notes": [
-    "修复「转运军团」锁定闪光连线后品阶偶发降级及初始伙伴误显金环的问题；全面升级「★闪光神话」战场视觉光阵、炫彩弹道与多维实战属性，一眼辨识、手感更爽。",
-    "锁闪连线直出「★闪光神话」真身 · 清除普通单位假金环",
-    "闪光专属头顶金冠、虹金光阵与炫彩星芒弹道",
-    "闪光神话多维战力拉开差距 & 关卡平衡同步校准"
+    "全新收录《碧蓝航线》与《Last Origin》海量可交互动态角色并同步接入主页、惩罚与专注三大舞台；「转运军团」支持直接拖拽吞噬；同步上线商店星标收藏夹、已拥有置顶排序与主页主题自动交互。",
+    "《碧蓝航线》×《Last Origin》近 500 套可交互动态主题同步登台",
+    "「转运军团」全新直接拖拽吞噬（含满格候补席直拖）",
+    "商店看板星标收藏夹 & 全站已拥有主题置顶展示"
   ],
-  "sizeBytes": 19733471,
-  "sha256": "72edb10de8a19b8bdba32500a475cfaba4baa87d3059a9d4c7c4d68a99974fa6",
+  "sizeBytes": 19839559,
+  "sha256": "cbdb48660d53b04a6669c0797ad730b401ba542ff6e390934f225083dcce406e",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.169/packages/mo-hot-2.0.169.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.169/packages/mo-hot-2.0.169.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.169.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.169/mo-hot-2.0.169.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.170/packages/mo-hot-2.0.170.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.170/packages/mo-hot-2.0.170.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.170.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-hot-2.0.170.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -407,9 +407,234 @@
       "urls": [
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.166/mo-asset-anime27_cards_v166_9-ff529575.zip"
       ]
+    },
+    {
+      "id": "v170_engines_runtime",
+      "title": "Spine4.2与Live2D核心引擎及舞台底图",
+      "addedInBuild": 170,
+      "sizeBytes": 1488459,
+      "sha256": "2b67bef97e49bfbdcdc1ff89860dd6a922b18e80a51746002cacbd1ef9663a80",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.170/packages/mo-asset-v170_engines_runtime-2b67bef9.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.170/packages/mo-asset-v170_engines_runtime-2b67bef9.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v170_engines_runtime-2b67bef9.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-v170_engines_runtime-2b67bef9.zip"
+      ]
+    },
+    {
+      "id": "lo_l2d_v170_1",
+      "title": "Last Origin 动态主题卷 1/4",
+      "addedInBuild": 170,
+      "sizeBytes": 70350365,
+      "sha256": "4630520f9c03e322f398974610206b39c14d8e7d0c9a969ad5c1648ed44e6312",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-lo_l2d_v170_1-4630520f.zip"
+      ]
+    },
+    {
+      "id": "lo_l2d_v170_2",
+      "title": "Last Origin 动态主题卷 2/4",
+      "addedInBuild": 170,
+      "sizeBytes": 70093669,
+      "sha256": "b9a8b16450ca364de54117fb27340f64965dff6e25b9cc3df826e8b32ed45705",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-lo_l2d_v170_2-b9a8b164.zip"
+      ]
+    },
+    {
+      "id": "lo_l2d_v170_3",
+      "title": "Last Origin 动态主题卷 3/4",
+      "addedInBuild": 170,
+      "sizeBytes": 70108094,
+      "sha256": "9165c9a8b16f96a4d2a6c370bb321ad5dfe9cea7c1fba15edf4f38433b3bf41a",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-lo_l2d_v170_3-9165c9a8.zip"
+      ]
+    },
+    {
+      "id": "lo_l2d_v170_4",
+      "title": "Last Origin 动态主题卷 4/4",
+      "addedInBuild": 170,
+      "sizeBytes": 70125856,
+      "sha256": "042e46901b74a6dfa3fa50ac2e0fbd92c4d3168d06de272bb6a340def76bda31",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-lo_l2d_v170_4-042e4690.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_1",
+      "title": "碧蓝航线 Live2D 卷 1/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88483706,
+      "sha256": "65d249be6811507ea8584dee85e2f97608d76d55da7ee170eb8d40fe7112de67",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_1-65d249be.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_2",
+      "title": "碧蓝航线 Live2D 卷 2/16",
+      "addedInBuild": 170,
+      "sizeBytes": 87327162,
+      "sha256": "ac128a6bd65025d8eabecc0c3b601d5dafdcd0585eaf8dca919f06e9b79965f5",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_2-ac128a6b.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_3",
+      "title": "碧蓝航线 Live2D 卷 3/16",
+      "addedInBuild": 170,
+      "sizeBytes": 87335641,
+      "sha256": "20fe73548a00847d871bee76817017ab0984b377244f7a5d0bd1e5392115027d",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_3-20fe7354.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_4",
+      "title": "碧蓝航线 Live2D 卷 4/16",
+      "addedInBuild": 170,
+      "sizeBytes": 87981705,
+      "sha256": "df6acbaa5e7ffc021310b18ec14d95a1dd31ec987f41a5f2c6cb2018c13c0623",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_4-df6acbaa.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_5",
+      "title": "碧蓝航线 Live2D 卷 5/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88469778,
+      "sha256": "2e9670f35ae3ac2b17f9d11a01edbcc45923a5165ac136f127cd8db25d461073",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_5-2e9670f3.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_6",
+      "title": "碧蓝航线 Live2D 卷 6/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88516061,
+      "sha256": "de54e0e207801450a61e043484946531f674bd50a8e37a5c90fa2c51f069ddd7",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_6-de54e0e2.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_7",
+      "title": "碧蓝航线 Live2D 卷 7/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88586972,
+      "sha256": "7cea64c87fc1dd2097c161f592537cf01476a9bb143dbaf8048e8ab5c98a93d8",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_7-7cea64c8.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_8",
+      "title": "碧蓝航线 Live2D 卷 8/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88588420,
+      "sha256": "f119df66f23c9fe45abcf5c5d6f69abbb63cbe3956ef16b8ca83117e6f09ba29",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_8-f119df66.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_9",
+      "title": "碧蓝航线 Live2D 卷 9/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88603919,
+      "sha256": "5f9d611ba5e6eee83309e76cc9cee592b69728e7a99a9af3004bfa7368d03f1b",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_9-5f9d611b.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_10",
+      "title": "碧蓝航线 Live2D 卷 10/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88605218,
+      "sha256": "dc5e15369e0c2e69908e22ceae83724a5083b914bff671da4ba7826c729ee36f",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_10-dc5e1536.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_11",
+      "title": "碧蓝航线 Live2D 卷 11/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88622705,
+      "sha256": "9691ac34c64c01af792af5ae6d81c6ac84a38a29dfadd9addaf06314c418207d",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_11-9691ac34.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_12",
+      "title": "碧蓝航线 Live2D 卷 12/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88623223,
+      "sha256": "eb0218cdd7be65982ef27b9e19f4cceafa24242520c957a11918bec556f13009",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_12-eb0218cd.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_13",
+      "title": "碧蓝航线 Live2D 卷 13/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88664503,
+      "sha256": "747b541d21b92d07a6a79de925b2963a2bb2a4a2792f7afb2ea2f21f86795cd5",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_13-747b541d.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_14",
+      "title": "碧蓝航线 Live2D 卷 14/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88672790,
+      "sha256": "33f6877153281ff60121f7af98f9302a1523f4286bb3cb965e0cbc518f7382d1",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_14-33f68771.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_15",
+      "title": "碧蓝航线 Live2D 卷 15/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88672840,
+      "sha256": "c99e1e824043e6937cf2358089c9a7431a6f5e996b7de609f78f426f60c11952",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_15-c99e1e82.zip"
+      ]
+    },
+    {
+      "id": "azur_l2d_v170_16",
+      "title": "碧蓝航线 Live2D 卷 16/16",
+      "addedInBuild": 170,
+      "sizeBytes": 88689091,
+      "sha256": "212cb8b81c0873ae4f0847045f1823d9edfdf975fa7cdacf35679d8e84bc2a27",
+      "urls": [
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.170/mo-asset-azur_l2d_v170_16-212cb8b8.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.170",
+      "build": 170,
+      "date": "2026.12.09",
+      "title": "「碧蓝航线 × Last Origin」重磅动态典藏扩充 · 直接拖拽吞噬与商店收藏夹上线",
+      "notes": [
+        "全新收录《碧蓝航线》与《Last Origin》海量可交互动态角色并同步接入主页、惩罚与专注三大舞台；「转运军团」支持直接拖拽吞噬；同步上线商店星标收藏夹、已拥有置顶排序与主页主题自动交互。",
+        "《碧蓝航线》×《Last Origin》近 500 套可交互动态主题同步登台",
+        "「转运军团」全新直接拖拽吞噬（含满格候补席直拖）",
+        "商店看板星标收藏夹 & 全站已拥有主题置顶展示"
+      ]
+    },
     {
       "version": "2.0.169",
       "build": 169,
@@ -538,18 +763,6 @@
         "星牌收藏换卡抽屉重构为高清三列大图，彻底解决堆叠遮挡",
         "星牌收藏与名片展柜帧率深度减负，滑动更丝滑省电",
         "体能补练分流升级：俯卧撑/深蹲/引体改为自由分次计次模式"
-      ]
-    },
-    {
-      "version": "2.0.158",
-      "build": 158,
-      "date": "2026.12.08",
-      "title": "全新「星牌收藏」黑曜星穹册与名片圣域外显上线",
-      "notes": [
-        "展示架槽位 ③「星牌收藏」正式开放！摆入心仪同品质同系藏卡点亮满页圣域特效，并实时同步至训练家名片展示。",
-        "展示架开放「星牌收藏 · 黑曜星穹册」",
-        "全属性与跨界阵营满页羁绊特效登场",
-        "训练家名片新增「星牌收藏展柜」实时外显"
       ]
     }
   ],
