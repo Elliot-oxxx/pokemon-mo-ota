@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T13:52:13.182Z",
-  "lastVersion": "2.0.171",
-  "lastBuild": 171,
+  "updatedAt": "2026-12-09T15:46:45.774Z",
+  "lastVersion": "2.0.172",
+  "lastBuild": 172,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -48,6 +48,7 @@
     "css/slotbound-mode.css",
     "css/star-album.css",
     "css/v85-systems.css",
+    "css/wager-challenge.css",
     "css/weekly-settlement-v2.css",
     "data/anime_3d_manifest.js",
     "data/auction_bidders_manifest.js",
@@ -81,6 +82,7 @@
     "data/sprites_ani_index.js",
     "data/themes_azur_250.js",
     "data/themes_lo_250.js",
+    "data/themes_v172_repl.js",
     "data/trainer_avatars_manifest.js",
     "src/achievements-vault.js",
     "src/app.js",
@@ -127,6 +129,7 @@
     "src/state.js",
     "src/theme-vfx-engine.js",
     "src/vfx-arsenal-engine.js",
+    "src/wager-challenge.js",
     "src/weekly-settlement-v2.js"
   ],
   "deletedHistory": [],
@@ -1591,6 +1594,60 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-asset-v171_reframed_thumbs-7479d3d4.zip"
+      ]
+    },
+    {
+      "id": "themes_v172_repl_1",
+      "title": "238套超清竖屏典藏焕新(卷1/3)",
+      "addedInBuild": 172,
+      "paths": [
+        "@C:\\Users\\kkk\\.local\\state\\magpie-agy-bridge\\accounts\\dbbe72675ca3185d\\.gemini\\antigravity-cli\\brain\\965c0e9a-224e-4e01-a1ab-d7fa24137cbf\\scratch\\v172_repl_part1.txt"
+      ],
+      "fileName": "mo-asset-themes_v172_repl_1-4c56e236.zip",
+      "tag": "v2.0.172",
+      "sizeBytes": 15067458,
+      "sha256": "4c56e23669c57da9d3e4cc6cd6e463a7658d4459d9959242e4814dc4e55830c9",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_1-4c56e236.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_1-4c56e236.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_1-4c56e236.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_1-4c56e236.zip"
+      ]
+    },
+    {
+      "id": "themes_v172_repl_2",
+      "title": "238套超清竖屏典藏焕新(卷2/3)",
+      "addedInBuild": 172,
+      "paths": [
+        "@C:\\Users\\kkk\\.local\\state\\magpie-agy-bridge\\accounts\\dbbe72675ca3185d\\.gemini\\antigravity-cli\\brain\\965c0e9a-224e-4e01-a1ab-d7fa24137cbf\\scratch\\v172_repl_part2.txt"
+      ],
+      "fileName": "mo-asset-themes_v172_repl_2-390671ed.zip",
+      "tag": "v2.0.172",
+      "sizeBytes": 15036400,
+      "sha256": "390671ed7fc03fa8485e8096ea718c338e5406acf9d768afa4eb5c8005b38f1c",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_2-390671ed.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_2-390671ed.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_2-390671ed.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_2-390671ed.zip"
+      ]
+    },
+    {
+      "id": "themes_v172_repl_3",
+      "title": "238套超清竖屏典藏焕新(卷3/3)",
+      "addedInBuild": 172,
+      "paths": [
+        "@C:\\Users\\kkk\\.local\\state\\magpie-agy-bridge\\accounts\\dbbe72675ca3185d\\.gemini\\antigravity-cli\\brain\\965c0e9a-224e-4e01-a1ab-d7fa24137cbf\\scratch\\v172_repl_part3.txt"
+      ],
+      "fileName": "mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
+      "tag": "v2.0.172",
+      "sizeBytes": 15074114,
+      "sha256": "bb8eb4c9193734b67e341e49b16d0f8562e9532309e25b1fb2623cd36f7fa9fa",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_3-bb8eb4c9.zip"
       ]
     }
   ]

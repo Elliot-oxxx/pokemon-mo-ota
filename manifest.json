@@ -1,25 +1,25 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.171",
-  "build": 171,
-  "shellVersion": "20261209v171",
+  "version": "2.0.172",
+  "build": 172,
+  "shellVersion": "20261209v172",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-09",
-  "title": "全站动态主题超清画质升级 · 构图精校与加载流畅度全面修复",
+  "title": "「转运军团」肉鸽大改版 · 主页高赌注契约与 20 套二次元弹珠台 · 238 套超清典藏焕新",
   "notes": [
-    "全面升级主页、商店与倒计时三大动态舞台的高清渲染锐度；彻底修复此前部分《Last Origin》与经典动态主题模糊、卡顿、空白或切镜裁偏问题，每一套立绘都清透居中、丝滑互动。",
-    "全站动态立绘与静态壁纸超高清锐度升级",
-    "修复《Last Origin》动态引擎缺失与快速切换卡顿问题",
-    "千套动态主题实机巡检：重调偏心构图并清理异常切镜动作"
+    "「转运军团」重做为凭入场券随时畅玩的星穹肉鸽，新增开局流派三选一、全世代动态精灵池、九宫格附魔与随机分岔奇遇",
+    "主页右侧新增「高赌注契约挑战」与 20 套不重样精美二次元物理弹珠台",
+    "全站主题 1:1 焕新 238 套纯竖屏超清典藏并优化 Live2D 防飞屏",
+    "商店「开包沙漏 ×4」升级为每日 3 次限购"
   ],
-  "sizeBytes": 19835129,
-  "sha256": "361554722c391bf59ec74efcfca2a5fc190dc32e19a3927647089ac5cfd308a4",
+  "sizeBytes": 19870459,
+  "sha256": "57d9df5926a9ccf9407ca8d70d450de1930d384b330910489281369dcfa55fc6",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-hot-2.0.171.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.171/packages/mo-hot-2.0.171.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.171.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-hot-2.0.171.zip"
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-hot-2.0.172.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-hot-2.0.172.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.172.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-hot-2.0.172.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -646,9 +646,60 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v171_reframed_thumbs-7479d3d4.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.171/mo-asset-v171_reframed_thumbs-7479d3d4.zip"
       ]
+    },
+    {
+      "id": "themes_v172_repl_1",
+      "title": "238套超清竖屏典藏焕新(卷1/3)",
+      "addedInBuild": 172,
+      "sizeBytes": 15067458,
+      "sha256": "4c56e23669c57da9d3e4cc6cd6e463a7658d4459d9959242e4814dc4e55830c9",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_1-4c56e236.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_1-4c56e236.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_1-4c56e236.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_1-4c56e236.zip"
+      ]
+    },
+    {
+      "id": "themes_v172_repl_2",
+      "title": "238套超清竖屏典藏焕新(卷2/3)",
+      "addedInBuild": 172,
+      "sizeBytes": 15036400,
+      "sha256": "390671ed7fc03fa8485e8096ea718c338e5406acf9d768afa4eb5c8005b38f1c",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_2-390671ed.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_2-390671ed.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_2-390671ed.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_2-390671ed.zip"
+      ]
+    },
+    {
+      "id": "themes_v172_repl_3",
+      "title": "238套超清竖屏典藏焕新(卷3/3)",
+      "addedInBuild": 172,
+      "sizeBytes": 15074114,
+      "sha256": "bb8eb4c9193734b67e341e49b16d0f8562e9532309e25b1fb2623cd36f7fa9fa",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.172/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-themes_v172_repl_3-bb8eb4c9.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.172/mo-asset-themes_v172_repl_3-bb8eb4c9.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.172",
+      "build": 172,
+      "date": "2026.12.09",
+      "title": "「转运军团」肉鸽大改版 · 主页高赌注契约与 20 套二次元弹珠台 · 238 套超清典藏焕新",
+      "notes": [
+        "「转运军团」全面升级为凭券畅玩的星穹肉鸽：全世代宝可梦随机池、6 大流派、格位附魔与随机分岔奇遇上线；主页右侧新增高赌注「契约挑战」与 20 套不重样精美物理弹珠台；同步焕新 238 套超清竖屏主题，商店沙漏升级为每日限购。",
+        "「转运军团」星穹肉鸽大改版 · 凭入场券随时畅玩",
+        "主页新增「高赌注契约挑战」与 20 套精美二次元物理弹珠台",
+        "全站主题大清洗：1:1 焕新 238 套纯竖屏超清典藏立绘"
+      ]
+    },
     {
       "version": "2.0.171",
       "build": 171,
@@ -777,18 +828,6 @@
         "图鉴与星牌收藏翻页原声全面重制",
         "「转运军团」底层渲染与帧率调度深度减负",
         "「转运军团」新增每日早晚限时开放与转盘操作引导"
-      ]
-    },
-    {
-      "version": "2.0.160",
-      "build": 160,
-      "date": "2026.12.08",
-      "title": "卡牌重铸四阶觉醒演出焕新 & 移动端稳定性深度加固",
-      "notes": [
-        "全新升级卡牌重铸的炼金/星穹合成演出与 3D 翻牌揭晓，同步修复合成确认异常关闭问题，并全面优化高刷机型长时间游玩的内存稳态。",
-        "卡牌重铸全新四阶合成特效与 3D 翻牌揭晓上线",
-        "修复重铸确认后弹窗异常关闭与界面遮挡问题",
-        "全面升级全屏页面与动态角色的显存调度回收机制"
       ]
     }
   ],
