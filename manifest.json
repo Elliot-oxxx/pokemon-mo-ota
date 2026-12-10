@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.184",
-  "build": 184,
-  "shellVersion": "20261210v184",
+  "version": "2.0.185",
+  "build": 185,
+  "shellVersion": "20261210v185",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "卡牌重铸选卡与拖拽修复 · 展示架背景持久化修复",
+  "title": "星牌留言墙焕新 · 全站卡牌获得来源标注",
   "notes": [
-    "修复卡牌重铸托盘叠层与截断、支持点选与长按拖入；修复展示架背景读档覆盖与抓球屋防重"
+    "星牌留言墙多元社区名册与情景留言升级、移除人设标签；新增全站卡牌获得来源与获取途径标注"
   ],
-  "sizeBytes": 20052283,
-  "sha256": "0510ee58997884bf94c3b4a91f51390fa8cebd659626061d4e1c9df8342a6cee",
+  "sizeBytes": 20066667,
+  "sha256": "4f0e77ed2f1aeab5be21731d26cb23bb044b7a43bb9df16a3505bae517522467",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.184.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.184/mo-hot-2.0.184.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.185.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.185/mo-hot-2.0.185.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -913,6 +913,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.185",
+      "build": 185,
+      "date": "2026.12.10",
+      "title": "星牌留言墙焕新 · 全站卡牌获得来源标注",
+      "notes": [
+        "全面焕新星牌藏馆访客社区名册与情景留言，移除生硬人设标签；同步上线全站卡牌获得方式与所属卡包标注，检视任意卡牌即可一眼看清来历。",
+        "访客社区多元昵称与真实情景留言升级",
+        "新增全站卡牌获得方式与出处记录"
+      ]
+    },
+    {
       "version": "2.0.184",
       "build": 184,
       "date": "2026.12.10",
@@ -1036,18 +1047,6 @@
         "50 套纯 2D 宝可梦生态 / 神兽微动展示架背景全部入库",
         "彻底修复部分动态立绘眼部、眉部与唇边白圈异常",
         "「高赌注契约」背景升级为主页 4K 实时动态原画舞台"
-      ]
-    },
-    {
-      "version": "2.0.173",
-      "build": 173,
-      "date": "2026.12.10",
-      "title": "新增 204 套 4K 无损真动态主题 · 契约画报焕新 · 稳定防退与全局拖拽全面升级",
-      "notes": [
-        "重磅上新 204 套超清无损真动态 L2D 典藏并彻底清除白噪点；主页「高赌注契约」换装看板联动全屏画报与鎏金印章入口；全面根治开包与切主题偶发闪退回主页、展示架 3D 偶发消失及「转运军团」全屏拖拽手感问题。",
-        "新增 204 套 4K 无损零噪点真动态 L2D 典藏",
-        "「高赌注契约」入口与全屏二次元画报面板全面升级",
-        "根治开包/逛商店闪退回主页与展示架 3D 模型消失问题"
       ]
     }
   ],
