@@ -1,22 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.179",
-  "build": 179,
-  "shellVersion": "20261210v179",
+  "version": "2.0.180",
+  "build": 180,
+  "shellVersion": "20261210v180",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "培育孵蛋统一整合与平衡优化",
+  "title": "星牌 24H 真实游园留言墙 · 卡牌重铸 2.0 全面焕新",
   "notes": [
-    "培育孵蛋正式合并为单一全系 3D 亲育模式，同步调优蛋壳升阶、破壳候选质量与三选一展示体验。",
-    "孵蛋模式合并为单一全系 3D 亲育池",
-    "破壳候选质量与里程碑体验调优"
+    "星牌私人藏馆迎来 24 小时真实随机进客与毒舌红黑留言墙；卡牌重铸全面重构为跨包目标定轨、一键连铸，并放开重铸卡拍卖行自由流通！",
+    "星牌私人藏馆 2.0：24 小时真实游园 + 进门付钱 + 红黑留言墙",
+    "常驻目标定轨槽 + 分类选包器 + 低阶一键连铸",
+    "全面放开重铸卡牌拍卖行上架与体验优化"
   ],
-  "sizeBytes": 20003941,
-  "sha256": "e59a4c4b9cec8ea400eef9c68769ccb872b003a37a4fa885f01187e8c8a4bfca",
+  "sizeBytes": 20037895,
+  "sha256": "93cfc749c3c78d6e6d0994fb1a4802a0d4744341eb3730c04a8c99471267e115",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.179.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.179/mo-hot-2.0.179.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.180.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.180/mo-hot-2.0.180.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -915,6 +916,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.180",
+      "build": 180,
+      "date": "2026.12.10",
+      "title": "星牌 24H 真实游园留言墙 · 卡牌重铸 2.0 全面焕新",
+      "notes": [
+        "星牌私人藏馆迎来 24 小时真实随机进客与毒舌红黑留言墙；卡牌重铸全面重构为跨包目标定轨、一键连铸，并放开重铸卡拍卖行自由流通！",
+        "星牌私人藏馆 2.0：24 小时真实游园 + 进门付钱 + 红黑留言墙",
+        "常驻目标定轨槽 + 分类选包器 + 低阶一键连铸",
+        "全面放开重铸卡牌拍卖行上架与体验优化"
+      ]
+    },
+    {
       "version": "2.0.179",
       "build": 179,
       "date": "2026.12.10",
@@ -1042,18 +1055,6 @@
         "锁闪连线直出「★闪光神话」真身 · 清除普通单位假金环",
         "闪光专属头顶金冠、虹金光阵与炫彩星芒弹道",
         "闪光神话多维战力拉开差距 & 关卡平衡同步校准"
-      ]
-    },
-    {
-      "version": "2.0.168",
-      "build": 168,
-      "date": "2026.12.09",
-      "title": "「转运军团」闪光锁定上线 · 每日 6 场开放与难度曲线精调",
-      "notes": [
-        "「转运军团」新增盘面闪光点击上锁功能、每波拨轮扩容与每日 6 场开放时段；同步优化前中期关卡节奏、重盾协防手感与新手速通指引。",
-        "盘面「★闪光」一键上金锁 · 下杆不再被转走",
-        "关卡难度梯度精调 & 防线规则更公平",
-        "每日开放扩充至 6 场（上午 3 次 + 午晚 3 次）"
       ]
     }
   ],
