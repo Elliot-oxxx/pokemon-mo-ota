@@ -1,23 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.180",
-  "build": 180,
-  "shellVersion": "20261210v180",
+  "version": "2.0.181",
+  "build": 181,
+  "shellVersion": "20261210v181",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "星牌 24H 真实游园留言墙 · 卡牌重铸 2.0 全面焕新",
+  "title": "星牌收藏跨页防重修复与界面精简",
   "notes": [
-    "星牌私人藏馆迎来 24 小时真实随机进客与毒舌红黑留言墙；卡牌重铸全面重构为跨包目标定轨、一键连铸，并放开重铸卡拍卖行自由流通！",
-    "星牌私人藏馆 2.0：24 小时真实游园 + 进门付钱 + 红黑留言墙",
-    "常驻目标定轨槽 + 分类选包器 + 低阶一键连铸",
-    "全面放开重铸卡牌拍卖行上架与体验优化"
+    "修复星牌收藏册跨页重复摆放同一张卡牌的问题，并全面精简展页与星穹藏馆界面的冗余说明文字，画面更干净利落。",
+    "星牌收藏全册跨页唯一摆放校验",
+    "精简星牌收藏与星穹藏馆冗余说明"
   ],
-  "sizeBytes": 20037895,
-  "sha256": "93cfc749c3c78d6e6d0994fb1a4802a0d4744341eb3730c04a8c99471267e115",
+  "sizeBytes": 20031482,
+  "sha256": "6bee01abe0cc7c7515a5f29adbde8eb055c3a84cc397145ca3895ea0909a7198",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.180.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.180/mo-hot-2.0.180.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.181.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.181/mo-hot-2.0.181.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -916,6 +915,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.181",
+      "build": 181,
+      "date": "2026.12.10",
+      "title": "星牌收藏跨页防重修复与界面精简",
+      "notes": [
+        "修复星牌收藏册跨页重复摆放同一张卡牌的问题，并全面精简展页与星穹藏馆界面的冗余说明文字，画面更干净利落。",
+        "星牌收藏全册跨页唯一摆放校验",
+        "精简星牌收藏与星穹藏馆冗余说明"
+      ]
+    },
+    {
       "version": "2.0.180",
       "build": 180,
       "date": "2026.12.10",
@@ -1043,18 +1053,6 @@
         "《碧蓝航线》×《Last Origin》近 500 套可交互动态主题同步登台",
         "「转运军团」全新直接拖拽吞噬（含满格候补席直拖）",
         "商店看板星标收藏夹 & 全站已拥有主题置顶展示"
-      ]
-    },
-    {
-      "version": "2.0.169",
-      "build": 169,
-      "date": "2026.12.09",
-      "title": "「转运军团」闪光神话真身重塑 · 专属光阵与属性全面升级",
-      "notes": [
-        "修复「转运军团」锁定闪光连线后品阶偶发降级及初始伙伴误显金环的问题；全面升级「★闪光神话」战场视觉光阵、炫彩弹道与多维实战属性，一眼辨识、手感更爽。",
-        "锁闪连线直出「★闪光神话」真身 · 清除普通单位假金环",
-        "闪光专属头顶金冠、虹金光阵与炫彩星芒弹道",
-        "闪光神话多维战力拉开差距 & 关卡平衡同步校准"
       ]
     }
   ],
