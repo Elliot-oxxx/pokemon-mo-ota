@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.181",
-  "build": 181,
-  "shellVersion": "20261210v181",
+  "version": "2.0.182",
+  "build": 182,
+  "shellVersion": "20261210v182",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "星牌收藏跨页防重修复与界面精简",
+  "title": "星牌收藏卡册比例修复与全面体检优化",
   "notes": [
-    "修复星牌收藏册跨页重复摆放同一张卡牌的问题，并全面精简展页与星穹藏馆界面的冗余说明文字，画面更干净利落。",
-    "星牌收藏全册跨页唯一摆放校验",
-    "精简星牌收藏与星穹藏馆冗余说明"
+    "修复星牌收藏在真机上活页卡册与横幅被异常挤窄的问题，还原满宽大气比例，并同步修正高模宝可梦属性识别、进度点显示与翻页交互细节。",
+    "修复星牌收藏活页卡册比例异常缩窄",
+    "修正高模宝可梦羁绊属性与进度点显示"
   ],
-  "sizeBytes": 20031482,
-  "sha256": "6bee01abe0cc7c7515a5f29adbde8eb055c3a84cc397145ca3895ea0909a7198",
+  "sizeBytes": 20033973,
+  "sha256": "58ff088d5ef517101ca261dc49ed9bced652737bc94259f1d2104df58c798024",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.181.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.181/mo-hot-2.0.181.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.182.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.182/mo-hot-2.0.182.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -915,6 +915,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.182",
+      "build": 182,
+      "date": "2026.12.10",
+      "title": "星牌收藏卡册比例修复与全面体检优化",
+      "notes": [
+        "修复星牌收藏在真机上活页卡册与横幅被异常挤窄的问题，还原满宽大气比例，并同步修正高模宝可梦属性识别、进度点显示与翻页交互细节。",
+        "修复星牌收藏活页卡册比例异常缩窄",
+        "修正高模宝可梦羁绊属性与进度点显示"
+      ]
+    },
+    {
       "version": "2.0.181",
       "build": 181,
       "date": "2026.12.10",
@@ -1041,18 +1052,6 @@
         "全站动态立绘与静态壁纸超高清锐度升级",
         "修复《Last Origin》动态引擎缺失与快速切换卡顿问题",
         "千套动态主题实机巡检：重调偏心构图并清理异常切镜动作"
-      ]
-    },
-    {
-      "version": "2.0.170",
-      "build": 170,
-      "date": "2026.12.09",
-      "title": "「碧蓝航线 × Last Origin」重磅动态典藏扩充 · 直接拖拽吞噬与商店收藏夹上线",
-      "notes": [
-        "全新收录《碧蓝航线》与《Last Origin》海量可交互动态角色并同步接入主页、惩罚与专注三大舞台；「转运军团」支持直接拖拽吞噬；同步上线商店星标收藏夹、已拥有置顶排序与主页主题自动交互。",
-        "《碧蓝航线》×《Last Origin》近 500 套可交互动态主题同步登台",
-        "「转运军团」全新直接拖拽吞噬（含满格候补席直拖）",
-        "商店看板星标收藏夹 & 全站已拥有主题置顶展示"
       ]
     }
   ],
