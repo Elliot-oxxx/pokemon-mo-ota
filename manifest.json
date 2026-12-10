@@ -1,23 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.177",
-  "build": 177,
-  "shellVersion": "20261210v177",
+  "version": "2.0.178",
+  "build": 178,
+  "shellVersion": "20261210v178",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "培育孵蛋升阶三选一 · 转运军团高爆金库 · 星牌私人藏馆开门迎客",
+  "title": "培育孵蛋专项补偿更新与体验优化",
   "notes": [
-    "三大核心玩法全面焕新！孵蛋新增蛋壳升阶养成与严格同属性 3D 三选一，转运军团迎来高爆金库收益升级，星牌收藏正式开业二次元游客私人藏馆！",
-    "蛋壳三阶升阶养成 + 破壳严格同属性 3D 三选一",
-    "转运军团高爆金库升级与多重战利加码",
-    "星牌收藏「星穹私人藏馆」正式开门迎客"
+    "针对孵蛋系统改版前夕完成孵化的受影响训练家发放专项补偿，并进一步优化孵蛋进度保存与切换体验。",
+    "受孵蛋改版前夕影响的训练家专项虹彩传说蛋补偿",
+    "孵蛋品阶状态同步与任务撤销保护"
   ],
-  "sizeBytes": 19991032,
-  "sha256": "982cc2cc309cf82141fa0a89c5cabbf27a1dd3bec3a36f8a50fa78a6e4ceaf68",
+  "sizeBytes": 20005115,
+  "sha256": "b57c8c26cdbde5ea77312c41c6d12415e6916b1ee7acc48911d174dda272703f",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.177.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.177/mo-hot-2.0.177.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.178.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.178/mo-hot-2.0.178.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -916,6 +915,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.178",
+      "build": 178,
+      "date": "2026.12.10",
+      "title": "培育孵蛋专项补偿更新与体验优化",
+      "notes": [
+        "针对孵蛋系统改版前夕完成孵化的受影响训练家发放专项补偿，并进一步优化孵蛋进度保存与切换体验。",
+        "受孵蛋改版前夕影响的训练家专项虹彩传说蛋补偿",
+        "孵蛋品阶状态同步与任务撤销保护"
+      ]
+    },
+    {
       "version": "2.0.177",
       "build": 177,
       "date": "2026.12.10",
@@ -1045,18 +1055,6 @@
         "「转运军团」纯公平单局肉鸽 × 命运之门 & 精英词缀",
         "开包工坊智能记住上次卡包 & 商店一键直达",
         "商店主页背景典藏横幅与全站 L2D 标识统一"
-      ]
-    },
-    {
-      "version": "2.0.166",
-      "build": 166,
-      "date": "2026.12.09",
-      "title": "27 套热番大神卡包 × 300 套动态主页主题焕新",
-      "notes": [
-        "全新上线 27 套高人气动漫实卡扩展包与 300 套精选可交互动态主页主题，全面净化商店主题库并优化看板随机切换体验。",
-        "新增 27 套动漫热番典藏实卡包",
-        "新增 300 套高精可交互/动态主页主题",
-        "全面清理异常主题与商店真随机修复"
       ]
     }
   ],
