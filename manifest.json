@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.185",
-  "build": 185,
-  "shellVersion": "20261210v185",
+  "version": "2.0.186",
+  "build": 186,
+  "shellVersion": "20261211v186",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-10",
-  "title": "星牌留言墙焕新 · 全站卡牌获得来源标注",
+  "date": "2026-12-11",
+  "title": "拍卖行全新「玩家卡市」开业 · 入口动线与暗影 Boss 优化",
   "notes": [
-    "星牌留言墙多元社区名册与情景留言升级、移除人设标签；新增全站卡牌获得来源与获取途径标注"
+    "v2.0.186 拍卖行全新玩家卡市、底栏星牌入口互换、卡牌全渠道可获途径、星牌留言墙生态调优与暗影Boss二阶段形态及新周期血量优化"
   ],
-  "sizeBytes": 20066667,
-  "sha256": "4f0e77ed2f1aeab5be21731d26cb23bb044b7a43bb9df16a3505bae517522467",
+  "sizeBytes": 20102371,
+  "sha256": "bf70102d496652f4b91835d4461e310ce7da1d41ceee4f4d348ee1c35f70ddfb",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.185.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.185/mo-hot-2.0.185.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.186.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.186/mo-hot-2.0.186.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -913,6 +913,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.186",
+      "build": 186,
+      "date": "2026.12.11",
+      "title": "拍卖行全新「玩家卡市」开业 · 入口动线与暗影 Boss 优化",
+      "notes": [
+        "拍卖行新增每日轮换的「玩家卡市」自由摊位，支持直购、砍价拉扯与多余同阶卡换卡；同步调整底栏星牌入口、升级卡牌多渠道出处说明，并修复暗影 Boss 形态展示异常。",
+        "拍卖行新增「卡市」自由交易摊位",
+        "「星牌」入驻主底栏 · 卡牌可获途径全明细升级",
+        "暗影 Boss 二阶段形态修复与新周期战斗调优"
+      ]
+    },
+    {
       "version": "2.0.185",
       "build": 185,
       "date": "2026.12.10",
@@ -1035,18 +1047,6 @@
         "修复关闭羁绊/纪行等弹层后 3D 伴灵定格卡死问题",
         "升级 3D 伴灵单指轻触与双指缩放手感",
         "切页返回自动保持视角 + 3D 舞台瞬时自愈"
-      ]
-    },
-    {
-      "version": "2.0.174",
-      "build": 174,
-      "date": "2026.12.10",
-      "title": "50 套纯 2D 宝可梦展示架背景全量入库 · 契约实景原画 · 眼嘴白圈修复 · 拍卖行极速成交",
-      "notes": [
-        "全新上架 50 套纯 2D 宝可梦高精微动展示架背景；彻底修复部分《棕色尘埃2》动态立绘眼部与唇边白圈异常；「高赌注契约」升级直通主页原画动态舞台；拍卖行全面提速至 1~3 天极速撮合。",
-        "50 套纯 2D 宝可梦生态 / 神兽微动展示架背景全部入库",
-        "彻底修复部分动态立绘眼部、眉部与唇边白圈异常",
-        "「高赌注契约」背景升级为主页 4K 实时动态原画舞台"
       ]
     }
   ],

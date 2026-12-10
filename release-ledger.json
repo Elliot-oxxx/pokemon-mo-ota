@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T15:49:36.606Z",
-  "lastVersion": "2.0.185",
-  "lastBuild": 185,
+  "updatedAt": "2026-12-10T17:26:37.324Z",
+  "lastVersion": "2.0.186",
+  "lastBuild": 186,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -88,6 +88,7 @@
     "data/trainer_avatars_manifest.js",
     "src/achievements-vault.js",
     "src/app.js",
+    "src/auction-market.js",
     "src/audio.js",
     "src/boutique-mall.js",
     "src/cardbacks-catalog.js",
