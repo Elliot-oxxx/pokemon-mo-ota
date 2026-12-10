@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.178",
-  "build": 178,
-  "shellVersion": "20261210v178",
+  "version": "2.0.179",
+  "build": 179,
+  "shellVersion": "20261210v179",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "培育孵蛋专项补偿更新与体验优化",
+  "title": "培育孵蛋统一整合与平衡优化",
   "notes": [
-    "针对孵蛋系统改版前夕完成孵化的受影响训练家发放专项补偿，并进一步优化孵蛋进度保存与切换体验。",
-    "受孵蛋改版前夕影响的训练家专项虹彩传说蛋补偿",
-    "孵蛋品阶状态同步与任务撤销保护"
+    "培育孵蛋正式合并为单一全系 3D 亲育模式，同步调优蛋壳升阶、破壳候选质量与三选一展示体验。",
+    "孵蛋模式合并为单一全系 3D 亲育池",
+    "破壳候选质量与里程碑体验调优"
   ],
-  "sizeBytes": 20005115,
-  "sha256": "b57c8c26cdbde5ea77312c41c6d12415e6916b1ee7acc48911d174dda272703f",
+  "sizeBytes": 20003941,
+  "sha256": "e59a4c4b9cec8ea400eef9c68769ccb872b003a37a4fa885f01187e8c8a4bfca",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.178.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.178/mo-hot-2.0.178.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.179.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.179/mo-hot-2.0.179.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -915,6 +915,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.179",
+      "build": 179,
+      "date": "2026.12.10",
+      "title": "培育孵蛋统一整合与平衡优化",
+      "notes": [
+        "培育孵蛋正式合并为单一全系 3D 亲育模式，同步调优蛋壳升阶、破壳候选质量与三选一展示体验。",
+        "孵蛋模式合并为单一全系 3D 亲育池",
+        "破壳候选质量与里程碑体验调优"
+      ]
+    },
+    {
       "version": "2.0.178",
       "build": 178,
       "date": "2026.12.10",
@@ -1043,18 +1054,6 @@
         "盘面「★闪光」一键上金锁 · 下杆不再被转走",
         "关卡难度梯度精调 & 防线规则更公平",
         "每日开放扩充至 6 场（上午 3 次 + 午晚 3 次）"
-      ]
-    },
-    {
-      "version": "2.0.167",
-      "build": 167,
-      "date": "2026.12.09",
-      "title": "「转运军团」纯公平单局肉鸽重构 · 命运之门与精英词缀上线",
-      "notes": [
-        "「转运军团」全面焕新为纯公平单局肉鸽模式，实装 Boss 战后「命运之门 · 三选一」、多特性精英词缀与全天两场开放时段；同步优化开包工坊选包记忆、商店直达与全站 L2D 界面文案。",
-        "「转运军团」纯公平单局肉鸽 × 命运之门 & 精英词缀",
-        "开包工坊智能记住上次卡包 & 商店一键直达",
-        "商店主页背景典藏横幅与全站 L2D 标识统一"
       ]
     }
   ],
