@@ -1,20 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.187",
-  "build": 187,
-  "shellVersion": "20261211v187",
+  "version": "2.0.188",
+  "build": 188,
+  "shellVersion": "20261211v188",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-11",
-  "title": "全站单手手势与滑切升级 · 360° 检视台双态重构 · 星牌一键上下架",
+  "title": "《元气女神游行》双系列全画幅重制焕新 · 典藏收藏体验升级",
   "notes": [
-    "v2.0.187 全站单手左缘右滑返回与多页签左右滑切、360度检视台方案B双态重构、星牌一键智能上架下架、全站去重与红点总修"
+    "《元气女神游行 Vol.3 & Vol.4》399 张藏卡全画幅高清重制",
+    "收藏进度、羁绊养成与星牌展页 100% 完整继承",
+    "已解锁老玩家自动发放焕新答谢礼"
   ],
-  "sizeBytes": 20135597,
-  "sha256": "de1a9f618d16c47a4a2687e70f8a763a3e3aefd84839d7d6b5b9535f2d085432",
+  "sizeBytes": 20131335,
+  "sha256": "8769016f7e9a8250a3c7611382a1b1adb1e981463222ff9c2723442389043b4f",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.187.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.187/mo-hot-2.0.187.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.188.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.188/mo-hot-2.0.188.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -909,9 +911,60 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-orbit_controls_v175-c147df32.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.175/mo-asset-orbit_controls_v175-c147df32.zip"
       ]
+    },
+    {
+      "id": "genki_hd_v188_1",
+      "title": "元气女神游行全画幅重制卷1",
+      "addedInBuild": 188,
+      "sizeBytes": 13123662,
+      "sha256": "7967c57257ef50c1cb751c7a729ea76d2ea2210c25323f16c99bc1f985bb602a",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.188/packages/mo-asset-genki_hd_v188_1-7967c572.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.188/packages/mo-asset-genki_hd_v188_1-7967c572.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-genki_hd_v188_1-7967c572.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.188/mo-asset-genki_hd_v188_1-7967c572.zip"
+      ]
+    },
+    {
+      "id": "genki_hd_v188_2",
+      "title": "元气女神游行全画幅重制卷2",
+      "addedInBuild": 188,
+      "sizeBytes": 13105090,
+      "sha256": "97c07465c3ad757388861a7c8935867a381df3358d557acb442094489e53acb1",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.188/packages/mo-asset-genki_hd_v188_2-97c07465.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.188/packages/mo-asset-genki_hd_v188_2-97c07465.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-genki_hd_v188_2-97c07465.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.188/mo-asset-genki_hd_v188_2-97c07465.zip"
+      ]
+    },
+    {
+      "id": "genki_hd_v188_3",
+      "title": "元气女神游行全画幅重制卷3",
+      "addedInBuild": 188,
+      "sizeBytes": 6981824,
+      "sha256": "5ff7ed8af5ac7499954f3330b1dff5213e10a126f65de82705fdb237e72c21f1",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.188/packages/mo-asset-genki_hd_v188_3-5ff7ed8a.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.188/packages/mo-asset-genki_hd_v188_3-5ff7ed8a.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-genki_hd_v188_3-5ff7ed8a.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.188/mo-asset-genki_hd_v188_3-5ff7ed8a.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.188",
+      "build": 188,
+      "date": "2026.12.11",
+      "title": "《元气女神游行》双系列全画幅重制焕新 · 典藏收藏体验升级",
+      "notes": [
+        "《元气女神游行 · 绯红契约 Vol.3》与《元气女神游行 · 异世群芳 Vol.4》两套私密典藏卡包迎来全套全画幅高清重制；已解锁与已收藏卡牌均无缝原地焕新，并向已解锁收藏家送上专属答谢礼。",
+        "《元气女神游行 Vol.3 & Vol.4》399 张藏卡全画幅焕新",
+        "收藏进度、羁绊养成与星牌展页 100% 完整继承",
+        "已解锁老玩家自动发放焕新答谢礼"
+      ]
+    },
     {
       "version": "2.0.187",
       "build": 187,
@@ -1035,18 +1088,6 @@
         "蛋壳三阶升阶养成 + 破壳严格同属性 3D 三选一",
         "转运军团高爆金库升级与多重战利加码",
         "星牌收藏「星穹私人藏馆」正式开门迎客"
-      ]
-    },
-    {
-      "version": "2.0.176",
-      "build": 176,
-      "date": "2026.12.10",
-      "title": "展示架 3D 进场秒开顺滑 · 彻底根治闪回主页与卡死问题",
-      "notes": [
-        "紧急修复手机端进入展示架卡住并闪回主页的问题，重做主页与展示架的显存交替释放顺序，让 3D 伴灵进场秒开、稳帧畅玩。",
-        "彻底修复进入展示架卡死与闪回主页异常",
-        "主页与展示架动态画布严格错峰切换",
-        "大幅精简全局页面监测开销"
       ]
     }
   ],
