@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.186",
-  "build": 186,
-  "shellVersion": "20261211v186",
+  "version": "2.0.187",
+  "build": 187,
+  "shellVersion": "20261211v187",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-11",
-  "title": "拍卖行全新「玩家卡市」开业 · 入口动线与暗影 Boss 优化",
+  "title": "全站单手手势与滑切升级 · 360° 检视台双态重构 · 星牌一键上下架",
   "notes": [
-    "v2.0.186 拍卖行全新玩家卡市、底栏星牌入口互换、卡牌全渠道可获途径、星牌留言墙生态调优与暗影Boss二阶段形态及新周期血量优化"
+    "v2.0.187 全站单手左缘右滑返回与多页签左右滑切、360度检视台方案B双态重构、星牌一键智能上架下架、全站去重与红点总修"
   ],
-  "sizeBytes": 20102371,
-  "sha256": "bf70102d496652f4b91835d4461e310ce7da1d41ceee4f4d348ee1c35f70ddfb",
+  "sizeBytes": 20135597,
+  "sha256": "de1a9f618d16c47a4a2687e70f8a763a3e3aefd84839d7d6b5b9535f2d085432",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.186.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.186/mo-hot-2.0.186.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.187.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.187/mo-hot-2.0.187.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -913,6 +913,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.187",
+      "build": 187,
+      "date": "2026.12.11",
+      "title": "全站单手手势与滑切升级 · 360° 检视台双态重构 · 星牌一键上下架",
+      "notes": [
+        "全面升级单手操作手感：新增全站左缘右滑返回、抽屉下拉关闭与多页签左右滑切；360° 检视台重塑为纯净鉴赏与养成出处双态布局；同步上线星牌一键智能上架/下架，并彻底精简全站重复入口与完善红点提示。",
+        "全站左缘右滑返回 · 多页签左右滑切与 44px 舒适热区",
+        "360° 检视台升级「鉴赏 / 养成与出处」双态滑切",
+        "星牌收藏新增「一键智能上架」与「一键下架」"
+      ]
+    },
+    {
       "version": "2.0.186",
       "build": 186,
       "date": "2026.12.11",
@@ -1035,18 +1047,6 @@
         "彻底修复进入展示架卡死与闪回主页异常",
         "主页与展示架动态画布严格错峰切换",
         "大幅精简全局页面监测开销"
-      ]
-    },
-    {
-      "version": "2.0.175",
-      "build": 175,
-      "date": "2026.12.10",
-      "title": "展示架 3D 伴灵防卡死与触控流畅度全面升级",
-      "notes": [
-        "彻底修复展示架 3D 伴灵偶发定格卡住、点触与旋转无响应的顽疾，同步优化 3D 视角保持与切页恢复速度。",
-        "修复关闭羁绊/纪行等弹层后 3D 伴灵定格卡死问题",
-        "升级 3D 伴灵单指轻触与双指缩放手感",
-        "切页返回自动保持视角 + 3D 舞台瞬时自愈"
       ]
     }
   ],
