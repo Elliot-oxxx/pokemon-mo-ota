@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.182",
-  "build": 182,
-  "shellVersion": "20261210v182",
+  "version": "2.0.183",
+  "build": 183,
+  "shellVersion": "20261210v183",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-10",
-  "title": "星牌收藏卡册比例修复与全面体检优化",
+  "title": "卡牌重铸全卡包支持 · 星牌留言墙精简",
   "notes": [
-    "修复星牌收藏在真机上活页卡册与横幅被异常挤窄的问题，还原满宽大气比例，并同步修正高模宝可梦属性识别、进度点显示与翻页交互细节。",
-    "修复星牌收藏活页卡册比例异常缩窄",
-    "修正高模宝可梦羁绊属性与进度点显示"
+    "卡牌重铸目标选包器现已全面开放全站卡包定轨（未解锁卡包需消耗定向重铸券），同时移除星牌留言墙的多余情绪标签文字，整体更清爽耐看。",
+    "卡牌重铸全面支持全站所有卡包定轨",
+    "移除星牌藏馆留言墙冗余情绪标签"
   ],
-  "sizeBytes": 20033973,
-  "sha256": "58ff088d5ef517101ca261dc49ed9bced652737bc94259f1d2104df58c798024",
+  "sizeBytes": 20038500,
+  "sha256": "d5be2a1b8591f6e814280d2411464320d14b67f395641656c463d79b926b1e43",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.182.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.182/mo-hot-2.0.182.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.183.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.183/mo-hot-2.0.183.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -915,6 +915,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.183",
+      "build": 183,
+      "date": "2026.12.10",
+      "title": "卡牌重铸全卡包支持 · 星牌留言墙精简",
+      "notes": [
+        "卡牌重铸目标选包器现已全面开放全站卡包定轨（未解锁卡包需消耗定向重铸券），同时移除星牌留言墙的多余情绪标签文字，整体更清爽耐看。",
+        "卡牌重铸全面支持全站所有卡包定轨",
+        "移除星牌藏馆留言墙冗余情绪标签"
+      ]
+    },
+    {
       "version": "2.0.182",
       "build": 182,
       "date": "2026.12.10",
@@ -1040,18 +1051,6 @@
         "「转运军团」星穹肉鸽大改版 · 凭入场券随时畅玩",
         "主页新增「高赌注契约挑战」与 20 套精美二次元物理弹珠台",
         "全站主题大清洗：1:1 焕新 238 套纯竖屏超清典藏立绘"
-      ]
-    },
-    {
-      "version": "2.0.171",
-      "build": 171,
-      "date": "2026.12.09",
-      "title": "全站动态主题超清画质升级 · 构图精校与加载流畅度全面修复",
-      "notes": [
-        "全面升级主页、商店与倒计时三大动态舞台的高清渲染锐度；彻底修复此前部分《Last Origin》与经典动态主题模糊、卡顿、空白或切镜裁偏问题，每一套立绘都清透居中、丝滑互动。",
-        "全站动态立绘与静态壁纸超高清锐度升级",
-        "修复《Last Origin》动态引擎缺失与快速切换卡顿问题",
-        "千套动态主题实机巡检：重调偏心构图并清理异常切镜动作"
       ]
     }
   ],
