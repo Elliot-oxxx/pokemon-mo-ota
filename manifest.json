@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.189",
-  "build": 189,
-  "shellVersion": "20261211v189",
+  "version": "2.0.190",
+  "build": 190,
+  "shellVersion": "20261211v190",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-11",
-  "title": "全新常驻玩法「关都道馆大冒险」上线 · 名片八徽章墙与原声 BGM 实装",
+  "title": "关都大冒险「真新镇启程仪式」与「专属双人联机大厅」上线",
   "notes": [
-    "展示架槽位 ② 开放「关都道馆大冒险」，收录关都 151 逐帧像素动图、叫声与三首场景原声 BGM",
-    "开放关都八大道馆、每日闪光团战、每周对战塔、培育屋与玉虹游戏厅，右上角新增图文玩法说明书",
-    "个人名片新增「关都八徽章收藏盒」，并接通日常专注、健身打卡与主钱包回馈",
-    "补齐全站音效缺失并接入单手左缘右滑返回与显存自适应保护"
+    "新增大木博士真新镇启程：6 位关都经典免费训练师与妙蛙种子/小火龙/杰尼龟三选一",
+    "开放专属双人联机大厅：支持精灵交换、缺图鉴提示与经典 GBA 通信进化演出",
+    "新增双人协作每日闪光团战、6v6 实景友谊切磋、搭档档案互看与每日互送小礼",
+    "关都冒险统一公平重启回真新镇起点，主游戏全部卡牌金币收藏 100% 完好保留"
   ],
-  "sizeBytes": 20327491,
-  "sha256": "78070783cf213e8bdd7d0793d89b289b4323afc004d614c5cd32fe7edcb0ec86",
+  "sizeBytes": 20367696,
+  "sha256": "4d2bbc4554b1a505ded626600ee4d359674c2527a8a88c1ae7fc83f860220466",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.189.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-hot-2.0.189.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.190.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.190/mo-hot-2.0.190.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -977,9 +977,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v189_world-2e29768f.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-asset-kanto_v189_world-2e29768f.zip"
       ]
+    },
+    {
+      "id": "kanto_v190_oak",
+      "title": "真新镇大木博士像素形象",
+      "addedInBuild": 190,
+      "sizeBytes": 1970,
+      "sha256": "5f17ad7926b2302ed763d01b2124cad415ca081acc9a6cc18cd28d6916f19f79",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.190/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.190/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.190/mo-asset-kanto_v190_oak-5f17ad79.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.190",
+      "build": 190,
+      "date": "2026.12.11",
+      "title": "关都大冒险「真新镇启程仪式」与「专属双人联机大厅」全面上线",
+      "notes": [
+        "关都道馆大冒险迎来重磅升级：全新加入大木博士真新镇启程仪式（选训练师 + 御三家三选一），并正式开放专属双人联机大厅，支持好友互看进度、精灵交换与通信进化、双人协作每日闪光团战及 6v6 实景切磋！",
+        "大木博士开局：6 位关都经典训练师 + 御三家三选一",
+        "专属双人联机大厅：精灵交换 × 经典通信进化",
+        "双人协作每日闪光团战、6v6 实景友谊赛与每日互礼"
+      ]
+    },
     {
       "version": "2.0.189",
       "build": 189,
@@ -1104,17 +1129,6 @@
         "培育孵蛋正式合并为单一全系 3D 亲育模式，同步调优蛋壳升阶、破壳候选质量与三选一展示体验。",
         "孵蛋模式合并为单一全系 3D 亲育池",
         "破壳候选质量与里程碑体验调优"
-      ]
-    },
-    {
-      "version": "2.0.178",
-      "build": 178,
-      "date": "2026.12.10",
-      "title": "培育孵蛋专项补偿更新与体验优化",
-      "notes": [
-        "针对孵蛋系统改版前夕完成孵化的受影响训练家发放专项补偿，并进一步优化孵蛋进度保存与切换体验。",
-        "受孵蛋改版前夕影响的训练家专项虹彩传说蛋补偿",
-        "孵蛋品阶状态同步与任务撤销保护"
       ]
     }
   ],

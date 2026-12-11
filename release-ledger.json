@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T10:03:42.700Z",
-  "lastVersion": "2.0.189",
-  "lastBuild": 189,
+  "updatedAt": "2026-12-11T10:47:19.637Z",
+  "lastVersion": "2.0.190",
+  "lastBuild": 190,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -39,6 +39,7 @@
     "css/ios-native-pro.css",
     "css/ios-portrait.css",
     "css/kanto-adventure.css",
+    "css/kanto-coop.css",
     "css/lobby-styles-lab.css",
     "css/mall-styles-lab.css",
     "css/patch-notes.css",
@@ -119,6 +120,8 @@
     "src/kanto-adventure-engine.js",
     "src/kanto-adventure-sfx.js",
     "src/kanto-adventure-vfx.js",
+    "src/kanto-coop-net.js",
+    "src/kanto-coop-ui.js",
     "src/live2d-stage-adapter.js",
     "src/lo-gamma-adapter.js",
     "src/lobby-style-switcher.js",
@@ -2097,6 +2100,24 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_world-2e29768f.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v189_world-2e29768f.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-asset-kanto_v189_world-2e29768f.zip"
+      ]
+    },
+    {
+      "id": "kanto_v190_oak",
+      "title": "真新镇大木博士像素形象",
+      "addedInBuild": 190,
+      "paths": [
+        "img/kanto_px/trainers/oak.png"
+      ],
+      "fileName": "mo-asset-kanto_v190_oak-5f17ad79.zip",
+      "tag": "v2.0.190",
+      "sizeBytes": 1970,
+      "sha256": "5f17ad7926b2302ed763d01b2124cad415ca081acc9a6cc18cd28d6916f19f79",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.190/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.190/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.190/mo-asset-kanto_v190_oak-5f17ad79.zip"
       ]
     }
   ]
