@@ -1016,6 +1016,19 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.192/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip"
       ]
+    },
+    {
+      "id": "kanto_v194_items",
+      "title": "关都五味香果与树果图标",
+      "addedInBuild": 194,
+      "sizeBytes": 5117,
+      "sha256": "8dcf057e77bfb6e11a956f37958172ac26929c2cd8b3e45b8f5ec378a712b339",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.194/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.194/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.194/mo-asset-kanto_v194_items-8dcf057e.zip"
+      ]
     }
   ],
   "recentReleases": [

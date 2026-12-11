@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:52:01.310Z",
+  "updatedAt": "2026-12-11T15:54:59.441Z",
   "lastVersion": "2.0.194",
   "lastBuild": 194,
   "lastCodeFiles": [
@@ -2163,6 +2163,24 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.192/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.192/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip"
+      ]
+    },
+    {
+      "id": "kanto_v194_items",
+      "title": "关都五味香果与树果图标",
+      "addedInBuild": 194,
+      "paths": [
+        "@C:/Users/kkk/.local/state/magpie-agy-bridge/accounts/1b0493ddaaa2337a/.gemini/antigravity-cli/brain/b026133d-1154-4d81-8acb-c2503b83b158/scratch/kanto_v194_items_list.txt"
+      ],
+      "fileName": "mo-asset-kanto_v194_items-8dcf057e.zip",
+      "tag": "v2.0.194",
+      "sizeBytes": 5117,
+      "sha256": "8dcf057e77bfb6e11a956f37958172ac26929c2cd8b3e45b8f5ec378a712b339",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.194/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.194/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.194/mo-asset-kanto_v194_items-8dcf057e.zip"
       ]
     }
   ]
