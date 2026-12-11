@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.192",
-  "build": 192,
-  "shellVersion": "20261211v192",
+  "version": "2.0.193",
+  "build": 193,
+  "shellVersion": "20261211v193",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-11",
-  "title": "关都 5 大隐藏传说秘境「高清视频 CG 影院」重磅实装",
+  "title": "关都大冒险「真机画面适配与传说登场体验优化」",
   "notes": [
-    "无人发电厂、双子岛冰窟、炽热洞窟、华蓝洞窟与遥远孤岛 5 大传说秘境全面实装离线原声高清登场视频 CG！道馆秘境卡片同步升级为 CG 封面横幅，并开放「典藏 → 过场」传说影院随时重温，竖屏与横屏掌机双模式均已做好自适应适配。",
-    "5 大传说秘境专属离线原声高清登场 CG 实装",
-    "道馆秘境卡片升级高清 CG 横幅 + 典藏视频影院随时点播"
+    "全面修复 iPhone 灵动岛遮挡与竖屏异常压缩裁切问题，并精简道馆与典藏界面，让传说登场演出回归最纯正的实战遭遇瞬间。",
+    "iPhone 灵动岛安全区与满屏竖屏自适应修复",
+    "传说登场 CG 回归实战触发 + 界面回归清爽"
   ],
-  "sizeBytes": 20465476,
-  "sha256": "bcfae77cbe9a50d3a4fd78a8e437d4e81ea880ec9c21972ce0d4aaff3700b406",
+  "sizeBytes": 20463626,
+  "sha256": "069db8de54227da0d06caffa1347c45866b3e2cd128108b97e8dcc31a63c8124",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.192.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.192/mo-hot-2.0.192.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.193.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.193/mo-hot-2.0.193.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -1019,6 +1019,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.193",
+      "build": 193,
+      "date": "2026.12.11",
+      "title": "关都大冒险「真机画面适配与传说登场体验优化」",
+      "notes": [
+        "全面修复 iPhone 灵动岛遮挡与竖屏异常压缩裁切问题，并精简道馆与典藏界面，让传说登场演出回归最纯正的实战遭遇瞬间。",
+        "iPhone 灵动岛安全区与满屏竖屏自适应修复",
+        "传说登场 CG 回归实战触发 + 界面回归清爽"
+      ]
+    },
+    {
       "version": "2.0.192",
       "build": 192,
       "date": "2026.12.11",
@@ -1143,17 +1154,6 @@
         "修复星牌收藏在真机上活页卡册与横幅被异常挤窄的问题，还原满宽大气比例，并同步修正高模宝可梦属性识别、进度点显示与翻页交互细节。",
         "修复星牌收藏活页卡册比例异常缩窄",
         "修正高模宝可梦羁绊属性与进度点显示"
-      ]
-    },
-    {
-      "version": "2.0.181",
-      "build": 181,
-      "date": "2026.12.10",
-      "title": "星牌收藏跨页防重修复与界面精简",
-      "notes": [
-        "修复星牌收藏册跨页重复摆放同一张卡牌的问题，并全面精简展页与星穹藏馆界面的冗余说明文字，画面更干净利落。",
-        "星牌收藏全册跨页唯一摆放校验",
-        "精简星牌收藏与星穹藏馆冗余说明"
       ]
     }
   ],
