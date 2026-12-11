@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T20:08:47.203Z",
-  "lastVersion": "2.0.188",
-  "lastBuild": 188,
+  "updatedAt": "2026-12-11T10:03:42.700Z",
+  "lastVersion": "2.0.189",
+  "lastBuild": 189,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -30,6 +30,7 @@
     "css/cards/v-regular.css",
     "css/cards/v-star.css",
     "css/coin-ledger-recap.css",
+    "css/fonts/jersey10.woff2",
     "css/global.css",
     "css/hall-base.css",
     "css/holo-pack-engine.css",
@@ -37,6 +38,7 @@
     "css/incubator-reforge-pro.css",
     "css/ios-native-pro.css",
     "css/ios-portrait.css",
+    "css/kanto-adventure.css",
     "css/lobby-styles-lab.css",
     "css/mall-styles-lab.css",
     "css/patch-notes.css",
@@ -62,6 +64,8 @@
     "data/hardcore_medals_108.js",
     "data/home_themes_200.js",
     "data/imported_test_3d_manifest.js",
+    "data/kanto_dex_151.js",
+    "data/kanto_world.js",
     "data/mod_packs_30.js",
     "data/mod_packs_adult_10.js",
     "data/mod_packs_anime_27_c1.js",
@@ -112,6 +116,9 @@
     "src/hud-routine.js",
     "src/incubator-reforge-pro.js",
     "src/ios-native-bridge.js",
+    "src/kanto-adventure-engine.js",
+    "src/kanto-adventure-sfx.js",
+    "src/kanto-adventure-vfx.js",
     "src/live2d-stage-adapter.js",
     "src/lo-gamma-adapter.js",
     "src/lobby-style-switcher.js",
@@ -2046,6 +2053,50 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.188/packages/mo-asset-genki_hd_v188_3-5ff7ed8a.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-genki_hd_v188_3-5ff7ed8a.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.188/mo-asset-genki_hd_v188_3-5ff7ed8a.zip"
+      ]
+    },
+    {
+      "id": "kanto_v189_sprites",
+      "title": "关都151像素动图(普通+闪光)",
+      "addedInBuild": 189,
+      "paths": [
+        "img/kanto_px/sprites",
+        "img/kanto_px/sprites_shiny"
+      ],
+      "fileName": "mo-asset-kanto_v189_sprites-8f6c2bb4.zip",
+      "tag": "v2.0.189",
+      "sizeBytes": 9626639,
+      "sha256": "8f6c2bb4cb7d80768d438a792e801013449d0e367247baa8bb7140c6f80cd3cc",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_sprites-8f6c2bb4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_sprites-8f6c2bb4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v189_sprites-8f6c2bb4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-asset-kanto_v189_sprites-8f6c2bb4.zip"
+      ]
+    },
+    {
+      "id": "kanto_v189_world",
+      "title": "关都场景BGM叫声训练家与徽章",
+      "addedInBuild": 189,
+      "paths": [
+        "img/kanto_px/scenes",
+        "img/kanto_px/trainers",
+        "img/kanto_px/items",
+        "img/kanto_px/badges",
+        "audio/kanto_bgm",
+        "audio/kanto_cries",
+        "css/fonts",
+        "img/ui_pro/icon_gym_tower_3d.png"
+      ],
+      "fileName": "mo-asset-kanto_v189_world-2e29768f.zip",
+      "tag": "v2.0.189",
+      "sizeBytes": 4946009,
+      "sha256": "2e29768f43a92b37caa5b3a34b2733c3a17002d43e7248ae8992a43d7f5045f8",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_world-2e29768f.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_world-2e29768f.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v189_world-2e29768f.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-asset-kanto_v189_world-2e29768f.zip"
       ]
     }
   ]

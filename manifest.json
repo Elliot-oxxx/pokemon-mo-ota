@@ -1,22 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.188",
-  "build": 188,
-  "shellVersion": "20261211v188",
+  "version": "2.0.189",
+  "build": 189,
+  "shellVersion": "20261211v189",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-11",
-  "title": "《元气女神游行》双系列全画幅重制焕新 · 典藏收藏体验升级",
+  "title": "全新常驻玩法「关都道馆大冒险」上线 · 名片八徽章墙与原声 BGM 实装",
   "notes": [
-    "《元气女神游行 Vol.3 & Vol.4》399 张藏卡全画幅高清重制",
-    "收藏进度、羁绊养成与星牌展页 100% 完整继承",
-    "已解锁老玩家自动发放焕新答谢礼"
+    "展示架槽位 ② 开放「关都道馆大冒险」，收录关都 151 逐帧像素动图、叫声与三首场景原声 BGM",
+    "开放关都八大道馆、每日闪光团战、每周对战塔、培育屋与玉虹游戏厅，右上角新增图文玩法说明书",
+    "个人名片新增「关都八徽章收藏盒」，并接通日常专注、健身打卡与主钱包回馈",
+    "补齐全站音效缺失并接入单手左缘右滑返回与显存自适应保护"
   ],
-  "sizeBytes": 20131335,
-  "sha256": "8769016f7e9a8250a3c7611382a1b1adb1e981463222ff9c2723442389043b4f",
+  "sizeBytes": 20327491,
+  "sha256": "78070783cf213e8bdd7d0793d89b289b4323afc004d614c5cd32fe7edcb0ec86",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.188.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.188/mo-hot-2.0.188.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.189.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-hot-2.0.189.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -950,9 +951,47 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-genki_hd_v188_3-5ff7ed8a.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.188/mo-asset-genki_hd_v188_3-5ff7ed8a.zip"
       ]
+    },
+    {
+      "id": "kanto_v189_sprites",
+      "title": "关都151像素动图(普通+闪光)",
+      "addedInBuild": 189,
+      "sizeBytes": 9626639,
+      "sha256": "8f6c2bb4cb7d80768d438a792e801013449d0e367247baa8bb7140c6f80cd3cc",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_sprites-8f6c2bb4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_sprites-8f6c2bb4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v189_sprites-8f6c2bb4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-asset-kanto_v189_sprites-8f6c2bb4.zip"
+      ]
+    },
+    {
+      "id": "kanto_v189_world",
+      "title": "关都场景BGM叫声训练家与徽章",
+      "addedInBuild": 189,
+      "sizeBytes": 4946009,
+      "sha256": "2e29768f43a92b37caa5b3a34b2733c3a17002d43e7248ae8992a43d7f5045f8",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_world-2e29768f.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.189/packages/mo-asset-kanto_v189_world-2e29768f.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v189_world-2e29768f.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.189/mo-asset-kanto_v189_world-2e29768f.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.189",
+      "build": 189,
+      "date": "2026.12.11",
+      "title": "全新常驻玩法「关都道馆大冒险」上线 · 名片八徽章墙与原声 BGM 实装",
+      "notes": [
+        "展示架全新常驻玩法「关都道馆大冒险」正式开放！踏上关都 14 章横版像素冒险，集齐关都 151 全图鉴与八大道馆徽章，支持竖屏单手与横屏掌机一键切换，并同步接入名片徽章墙与日常自律联动。",
+        "展示架槽位 ② 开放「关都道馆大冒险」",
+        "道馆挑战、每日闪光团战、对战塔、培育屋与玉虹游戏厅",
+        "个人名片新增「关都八徽章收藏盒」与自律双向联动"
+      ]
+    },
     {
       "version": "2.0.188",
       "build": 188,
@@ -1076,18 +1115,6 @@
         "针对孵蛋系统改版前夕完成孵化的受影响训练家发放专项补偿，并进一步优化孵蛋进度保存与切换体验。",
         "受孵蛋改版前夕影响的训练家专项虹彩传说蛋补偿",
         "孵蛋品阶状态同步与任务撤销保护"
-      ]
-    },
-    {
-      "version": "2.0.177",
-      "build": 177,
-      "date": "2026.12.10",
-      "title": "培育孵蛋升阶三选一 · 转运军团高爆金库 · 星牌私人藏馆开门迎客",
-      "notes": [
-        "三大核心玩法全面焕新！孵蛋新增蛋壳升阶养成与严格同属性 3D 三选一，转运军团迎来高爆金库收益升级，星牌收藏正式开业二次元游客私人藏馆！",
-        "蛋壳三阶升阶养成 + 破壳严格同属性 3D 三选一",
-        "转运军团高爆金库升级与多重战利加码",
-        "星牌收藏「星穹私人藏馆」正式开门迎客"
       ]
     }
   ],
