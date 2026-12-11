@@ -1,23 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.191",
-  "build": 191,
-  "shellVersion": "20261211v191",
+  "version": "2.0.192",
+  "build": 192,
+  "shellVersion": "20261211v192",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-11",
-  "title": "关都大冒险「完全体大升级」与免配置跨网双人直连正式上线",
+  "title": "关都 5 大隐藏传说秘境「高清视频 CG 影院」重磅实装",
   "notes": [
-    "关都道馆大冒险迎来全面进化！重构大视野像素战斗舞台并放大精灵比例，实装经典剧情过场、5 大条件解锁隐藏传说秘境、每小时限时传说事件、培育屋实景牧场、成就头像框与全套功能球，并内置免配置跨网云端联机通道，无损保留你现有的冒险进度！",
-    "舞台比例全面放大 × 6 大异常状态、多段连击与预设小队",
-    "8 段关都经典像素过场 × 5 大隐藏传说秘境 × 每小时限时传说",
-    "实景像素牧场、11 种功能球、商店买卖回收与成就典藏馆"
+    "无人发电厂、双子岛冰窟、炽热洞窟、华蓝洞窟与遥远孤岛 5 大传说秘境全面实装离线原声高清登场视频 CG！道馆秘境卡片同步升级为 CG 封面横幅，并开放「典藏 → 过场」传说影院随时重温，竖屏与横屏掌机双模式均已做好自适应适配。",
+    "5 大传说秘境专属离线原声高清登场 CG 实装",
+    "道馆秘境卡片升级高清 CG 横幅 + 典藏视频影院随时点播"
   ],
-  "sizeBytes": 20453059,
-  "sha256": "d68a230828eee8c2ba894b44de6965f15e71629596a9dd6f939dcd4565402bd2",
+  "sizeBytes": 20465476,
+  "sha256": "bcfae77cbe9a50d3a4fd78a8e437d4e81ea880ec9c21972ce0d4aaff3700b406",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.191.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.191/mo-hot-2.0.191.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.192.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.192/mo-hot-2.0.192.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -1003,9 +1002,33 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v191_items-bf1869c2.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.191/mo-asset-kanto_v191_items-bf1869c2.zip"
       ]
+    },
+    {
+      "id": "kanto_v192_legend_cg",
+      "title": "关都5大传说秘境高清视频CG与封面",
+      "addedInBuild": 192,
+      "sizeBytes": 14009725,
+      "sha256": "d1aa8d204d02bbccba0f6017fdecab1969b9393db3366b4aeabe2d43c8b74e1e",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.192/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.192/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.192/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.192",
+      "build": 192,
+      "date": "2026.12.11",
+      "title": "关都 5 大隐藏传说秘境「高清视频 CG 影院」重磅实装",
+      "notes": [
+        "无人发电厂、双子岛冰窟、炽热洞窟、华蓝洞窟与遥远孤岛 5 大传说秘境全面实装离线原声高清登场视频 CG！道馆秘境卡片同步升级为 CG 封面横幅，并开放「典藏 → 过场」传说影院随时重温，竖屏与横屏掌机双模式均已做好自适应适配。",
+        "5 大传说秘境专属离线原声高清登场 CG 实装",
+        "道馆秘境卡片升级高清 CG 横幅 + 典藏视频影院随时点播"
+      ]
+    },
     {
       "version": "2.0.191",
       "build": 191,
@@ -1131,18 +1154,6 @@
         "修复星牌收藏册跨页重复摆放同一张卡牌的问题，并全面精简展页与星穹藏馆界面的冗余说明文字，画面更干净利落。",
         "星牌收藏全册跨页唯一摆放校验",
         "精简星牌收藏与星穹藏馆冗余说明"
-      ]
-    },
-    {
-      "version": "2.0.180",
-      "build": 180,
-      "date": "2026.12.10",
-      "title": "星牌 24H 真实游园留言墙 · 卡牌重铸 2.0 全面焕新",
-      "notes": [
-        "星牌私人藏馆迎来 24 小时真实随机进客与毒舌红黑留言墙；卡牌重铸全面重构为跨包目标定轨、一键连铸，并放开重铸卡拍卖行自由流通！",
-        "星牌私人藏馆 2.0：24 小时真实游园 + 进门付钱 + 红黑留言墙",
-        "常驻目标定轨槽 + 分类选包器 + 低阶一键连铸",
-        "全面放开重铸卡牌拍卖行上架与体验优化"
       ]
     }
   ],

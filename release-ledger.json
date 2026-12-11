@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T11:58:38.382Z",
-  "lastVersion": "2.0.191",
-  "lastBuild": 191,
+  "updatedAt": "2026-12-11T12:34:00.823Z",
+  "lastVersion": "2.0.192",
+  "lastBuild": 192,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -2143,6 +2143,25 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.191/packages/mo-asset-kanto_v191_items-bf1869c2.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v191_items-bf1869c2.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.191/mo-asset-kanto_v191_items-bf1869c2.zip"
+      ]
+    },
+    {
+      "id": "kanto_v192_legend_cg",
+      "title": "关都5大传说秘境高清视频CG与封面",
+      "addedInBuild": 192,
+      "paths": [
+        "video/kanto_cg",
+        "img/kanto_px/cg_posters"
+      ],
+      "fileName": "mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
+      "tag": "v2.0.192",
+      "sizeBytes": 14009725,
+      "sha256": "d1aa8d204d02bbccba0f6017fdecab1969b9393db3366b4aeabe2d43c8b74e1e",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.192/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.192/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.192/mo-asset-kanto_v192_legend_cg-d1aa8d20.zip"
       ]
     }
   ]
