@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T13:18:27.505Z",
-  "lastVersion": "2.0.193",
-  "lastBuild": 193,
+  "updatedAt": "2026-12-11T15:52:01.310Z",
+  "lastVersion": "2.0.194",
+  "lastBuild": 194,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -123,6 +123,7 @@
     "src/kanto-coop-net.js",
     "src/kanto-coop-ui.js",
     "src/kanto-v191-systems.js",
+    "src/kanto-v194-core.js",
     "src/live2d-stage-adapter.js",
     "src/lo-gamma-adapter.js",
     "src/lobby-style-switcher.js",

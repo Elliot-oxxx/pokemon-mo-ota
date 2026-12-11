@@ -1,22 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.193",
-  "build": 193,
-  "shellVersion": "20261211v193",
+  "version": "2.0.194",
+  "build": 194,
+  "shellVersion": "20261211v194",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-11",
-  "title": "关都大冒险「真机画面适配与传说登场体验优化」",
+  "title": "关都大冒险「深度养成与生态探索」第一弹重磅上线",
   "notes": [
-    "全面修复 iPhone 灵动岛遮挡与竖屏异常压缩裁切问题，并精简道馆与典藏界面，让传说登场演出回归最纯正的实战遭遇瞬间。",
-    "iPhone 灵动岛安全区与满屏竖屏自适应修复",
-    "传说登场 CG 回归实战触发 + 界面回归清爽"
+    "全面实装性格与五味定向培养、闪光图鉴共鸣光环、离线计时全系树果、牧场离线自动产糖以及野外 2v2 双打遭遇，并同步预留跨地区扩展架构，老存档全部无损继承。",
+    "正统性格系统 × 五味定向培养与神秘洗性格",
+    "闪光实战强化与关都闪光图鉴共鸣",
+    "全系离线树果、牧场自动产同族糖与靛蓝果催闪"
   ],
-  "sizeBytes": 20463626,
-  "sha256": "069db8de54227da0d06caffa1347c45866b3e2cd128108b97e8dcc31a63c8124",
+  "sizeBytes": 20502403,
+  "sha256": "679f4afb361b6d8f93e64ef9a2ea3d76238bb5c017e6dc10758976f502c806b7",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.193.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.193/mo-hot-2.0.193.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.194.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.194/mo-hot-2.0.194.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -1019,6 +1020,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.194",
+      "build": 194,
+      "date": "2026.12.11",
+      "title": "关都大冒险「深度养成与生态探索」第一弹重磅上线",
+      "notes": [
+        "全面实装性格与五味定向培养、闪光图鉴共鸣光环、离线计时全系树果、牧场离线自动产糖以及野外 2v2 双打遭遇，并同步预留跨地区扩展架构，老存档全部无损继承。",
+        "正统性格系统 × 五味定向培养与神秘洗性格",
+        "闪光实战强化与关都闪光图鉴共鸣",
+        "全系离线树果、牧场自动产同族糖与靛蓝果催闪"
+      ]
+    },
+    {
       "version": "2.0.193",
       "build": 193,
       "date": "2026.12.11",
@@ -1143,17 +1156,6 @@
         "卡牌重铸目标选包器现已全面开放全站卡包定轨（未解锁卡包需消耗定向重铸券），同时移除星牌留言墙的多余情绪标签文字，整体更清爽耐看。",
         "卡牌重铸全面支持全站所有卡包定轨",
         "移除星牌藏馆留言墙冗余情绪标签"
-      ]
-    },
-    {
-      "version": "2.0.182",
-      "build": 182,
-      "date": "2026.12.10",
-      "title": "星牌收藏卡册比例修复与全面体检优化",
-      "notes": [
-        "修复星牌收藏在真机上活页卡册与横幅被异常挤窄的问题，还原满宽大气比例，并同步修正高模宝可梦属性识别、进度点显示与翻页交互细节。",
-        "修复星牌收藏活页卡册比例异常缩窄",
-        "修正高模宝可梦羁绊属性与进度点显示"
       ]
     }
   ],
