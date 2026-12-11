@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T10:47:19.637Z",
-  "lastVersion": "2.0.190",
-  "lastBuild": 190,
+  "updatedAt": "2026-12-11T11:58:38.382Z",
+  "lastVersion": "2.0.191",
+  "lastBuild": 191,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -122,6 +122,7 @@
     "src/kanto-adventure-vfx.js",
     "src/kanto-coop-net.js",
     "src/kanto-coop-ui.js",
+    "src/kanto-v191-systems.js",
     "src/live2d-stage-adapter.js",
     "src/lo-gamma-adapter.js",
     "src/lobby-style-switcher.js",
@@ -2118,6 +2119,30 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.190/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v190_oak-5f17ad79.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.190/mo-asset-kanto_v190_oak-5f17ad79.zip"
+      ]
+    },
+    {
+      "id": "kanto_v191_items",
+      "title": "关都v191功能球与经验糖果图标",
+      "addedInBuild": 191,
+      "paths": [
+        "img/kanto_px/items/exp-candy-big.png",
+        "img/kanto_px/items/exp-candy-m.png",
+        "img/kanto_px/items/exp-candy-s.png",
+        "img/kanto_px/items/exp-candy-xl.png",
+        "img/kanto_px/items/nest-ball.png",
+        "img/kanto_px/items/net-ball.png",
+        "img/kanto_px/items/repeat-ball.png"
+      ],
+      "fileName": "mo-asset-kanto_v191_items-bf1869c2.zip",
+      "tag": "v2.0.191",
+      "sizeBytes": 5316,
+      "sha256": "bf1869c25a92792f8df5cf3c73019f07eb2895f5c2c036a8bec02695c7142654",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.191/packages/mo-asset-kanto_v191_items-bf1869c2.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.191/packages/mo-asset-kanto_v191_items-bf1869c2.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v191_items-bf1869c2.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.191/mo-asset-kanto_v191_items-bf1869c2.zip"
       ]
     }
   ]
