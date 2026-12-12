@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T12:27:46.383Z",
-  "lastVersion": "2.0.195",
-  "lastBuild": 195,
+  "updatedAt": "2026-12-12T14:29:15.906Z",
+  "lastVersion": "2.0.196",
+  "lastBuild": 196,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -2181,6 +2181,24 @@
         "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.194/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.194/mo-asset-kanto_v194_items-8dcf057e.zip"
+      ]
+    },
+    {
+      "id": "kanto_v196_scenes",
+      "title": "关都42张原版高清像素地标与道馆场景",
+      "addedInBuild": 196,
+      "paths": [
+        "img/kanto_px/scenes_hd"
+      ],
+      "fileName": "mo-asset-kanto_v196_scenes-b53fea57.zip",
+      "tag": "v2.0.196",
+      "sizeBytes": 1655786,
+      "sha256": "b53fea571c88ca99d6cd65487671176eb441c0d548355985e2b71294d57af6a0",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.196/packages/mo-asset-kanto_v196_scenes-b53fea57.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.196/packages/mo-asset-kanto_v196_scenes-b53fea57.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v196_scenes-b53fea57.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.196/mo-asset-kanto_v196_scenes-b53fea57.zip"
       ]
     }
   ]

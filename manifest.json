@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.195",
-  "build": 195,
-  "shellVersion": "20261212v195",
+  "version": "2.0.196",
+  "build": 196,
+  "shellVersion": "20261212v196",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-12",
-  "title": "关都大冒险「全站稳定性修复、玉虹物理重构与新赛季启程」",
+  "title": "关都大冒险「正统像素视觉重构 × 42 地标实景 × 名人堂」重磅焕新",
   "notes": [
-    "全面修复 iPhone 精灵反光、玉虹推币卡顿、背景接缝与界面占空等体验问题，同步校准前期冒险节奏；本次更新将开启关都道馆大冒险全新赛季（仅重置道馆冒险进度，主游戏所有藏卡、金币、主题与星牌均 100% 完整保留）。",
-    "精灵受击渲染与场景卷轴全面升级",
-    "玉虹推币机物理手感与弹珠台重制",
-    "新赛季开荒节奏校准与牧场选怪升级"
+    "全面换装经典深炭蓝像素极简美学，实装关都全套 42 张专属地标与道馆室内像素场景，并新增正反双面「训练家名片」与联盟通关「名人堂」登殿仪式，老存档 100% 无损保留。",
+    "深炭蓝暗纹像素极简界面 & 左侧 6 队活体竖排",
+    "关都全路线、八大道馆与四天王专属高清像素场景",
+    "新增双面翻转「训练家名片」与关都「名人堂」"
   ],
-  "sizeBytes": 20522569,
-  "sha256": "0f94da728f60904b758ce7b54fd247d9409ec9691a0cc7768f25c150de0b2d47",
+  "sizeBytes": 20540601,
+  "sha256": "064e4f66e595603c5a02a9a11eaa2f88a8c4c7dad8e2b27a5aedd5957b46ad35",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.195.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.195/mo-hot-2.0.195.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.196.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.196/mo-hot-2.0.196.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -1029,9 +1029,34 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v194_items-8dcf057e.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.194/mo-asset-kanto_v194_items-8dcf057e.zip"
       ]
+    },
+    {
+      "id": "kanto_v196_scenes",
+      "title": "关都42张原版高清像素地标与道馆场景",
+      "addedInBuild": 196,
+      "sizeBytes": 1655786,
+      "sha256": "b53fea571c88ca99d6cd65487671176eb441c0d548355985e2b71294d57af6a0",
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.196/packages/mo-asset-kanto_v196_scenes-b53fea57.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.196/packages/mo-asset-kanto_v196_scenes-b53fea57.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-kanto_v196_scenes-b53fea57.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.196/mo-asset-kanto_v196_scenes-b53fea57.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.196",
+      "build": 196,
+      "date": "2026.12.12",
+      "title": "关都大冒险「正统像素视觉重构 × 42 地标实景 × 名人堂」重磅焕新",
+      "notes": [
+        "全面换装经典深炭蓝像素极简美学，实装关都全套 42 张专属地标与道馆室内像素场景，并新增正反双面「训练家名片」与联盟通关「名人堂」登殿仪式，老存档 100% 无损保留。",
+        "深炭蓝暗纹像素极简界面 & 左侧 6 队活体竖排",
+        "关都全路线、八大道馆与四天王专属高清像素场景",
+        "新增双面翻转「训练家名片」与关都「名人堂」"
+      ]
+    },
     {
       "version": "2.0.195",
       "build": 195,
@@ -1159,17 +1184,6 @@
         "全面焕新星牌藏馆访客社区名册与情景留言，移除生硬人设标签；同步上线全站卡牌获得方式与所属卡包标注，检视任意卡牌即可一眼看清来历。",
         "访客社区多元昵称与真实情景留言升级",
         "新增全站卡牌获得方式与出处记录"
-      ]
-    },
-    {
-      "version": "2.0.184",
-      "build": 184,
-      "date": "2026.12.10",
-      "title": "卡牌重铸选卡与拖拽修复 · 展示架背景持久化修复",
-      "notes": [
-        "修复卡牌重铸多余卡托盘叠层遮挡与数量截断问题，新增顺滑点选与拖拽入阵；同步修复精灵球屋抽中展示架背景后存档异常与切回丢失的问题。",
-        "修复卡牌重铸多余卡托盘叠层错位与显示不全",
-        "修复展示架背景解锁存档异常与抽屉排序优化"
       ]
     }
   ],
