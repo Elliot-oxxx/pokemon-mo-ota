@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.200",
-  "build": 200,
-  "shellVersion": "20261214v200",
+  "version": "2.0.201",
+  "build": 201,
+  "shellVersion": "20261215v201",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-14",
-  "title": "商城精灵蛋「我的蛋篮」修复与经济平衡升级",
+  "date": "2026-12-15",
+  "title": "修复孵蛋舱重复进出 3D 画面消失与蛋篮常驻显示",
   "notes": [
-    "彻底修复商城购入精灵蛋后覆盖日常进度、看似消失的问题，新增孵蛋舱「我的蛋篮」满蓄直孵体验并校准商城蛋定价，本周曾购入过精灵蛋的训练家已自动找回补入蛋篮。",
-    "新增独立「3D 精灵蛋篮」· 购入不再消失或覆盖进度",
-    "商城蛋升级为「鎏金满蓄蛋」并校准全站定价"
+    "彻底修复 iPhone 端退出并重进孵蛋舱（或从商城跳转孵蛋舱）时 3D 蛋与破壳 3D 宝可梦不显示、底栏卡死的问题，并将「我的商城蛋篮」入口常驻可见。",
+    "彻底修复孵蛋舱重进后 3D 蛋与 3D 宝可梦消失问题",
+    "「我的商城蛋篮」常驻可见 + 商城平滑直跳"
   ],
-  "sizeBytes": 20689527,
-  "sha256": "30b6d539fa27efc245962f843eb109b88a17c3319d3ade421b59517012e91769",
+  "sizeBytes": 20697868,
+  "sha256": "078ad500c858463fda4d22abdaff6fdac04b420dcffad8f3903f5218da3adbff",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.200.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.200/mo-hot-2.0.200.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.201.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.201/mo-hot-2.0.201.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -1045,6 +1045,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.201",
+      "build": 201,
+      "date": "2026.12.15",
+      "title": "修复孵蛋舱重复进出 3D 画面消失与蛋篮常驻显示",
+      "notes": [
+        "彻底修复 iPhone 端退出并重进孵蛋舱（或从商城跳转孵蛋舱）时 3D 蛋与破壳 3D 宝可梦不显示、底栏卡死的问题，并将「我的商城蛋篮」入口常驻可见。",
+        "彻底修复孵蛋舱重进后 3D 蛋与 3D 宝可梦消失问题",
+        "「我的商城蛋篮」常驻可见 + 商城平滑直跳"
+      ]
+    },
+    {
       "version": "2.0.200",
       "build": 200,
       "date": "2026.12.14",
@@ -1171,18 +1182,6 @@
         "大木博士开局：6 位关都经典训练师 + 御三家三选一",
         "专属双人联机大厅：精灵交换 × 经典通信进化",
         "双人协作每日闪光团战、6v6 实景友谊赛与每日互礼"
-      ]
-    },
-    {
-      "version": "2.0.189",
-      "build": 189,
-      "date": "2026.12.11",
-      "title": "全新常驻玩法「关都道馆大冒险」上线 · 名片八徽章墙与原声 BGM 实装",
-      "notes": [
-        "展示架全新常驻玩法「关都道馆大冒险」正式开放！踏上关都 14 章横版像素冒险，集齐关都 151 全图鉴与八大道馆徽章，支持竖屏单手与横屏掌机一键切换，并同步接入名片徽章墙与日常自律联动。",
-        "展示架槽位 ② 开放「关都道馆大冒险」",
-        "道馆挑战、每日闪光团战、对战塔、培育屋与玉虹游戏厅",
-        "个人名片新增「关都八徽章收藏盒」与自律双向联动"
       ]
     }
   ],
