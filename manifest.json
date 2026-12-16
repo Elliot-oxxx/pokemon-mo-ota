@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.203",
-  "build": 203,
-  "shellVersion": "20261217v203",
+  "version": "2.0.204",
+  "build": 204,
+  "shellVersion": "20261217v204",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-17",
-  "title": "「关都道馆」更名「道馆挑战」· 官方原版 PokéCatch 1:1 完整重构",
+  "title": "全新「道馆挑战」登场 · 六大地区 721 全图鉴冒险开启",
   "notes": [
-    "彻底重写原「关都道馆」模块并正式更名为「道馆挑战」，1:1 对齐官方原版 PokéCatch 的像素界面风格、深浅双主题与六大地区 721 全图鉴养成循环，并剥离旧版强制自律锁定与联机杂项。",
-    "六大地区 721 全图鉴 × 官方像素视觉与深浅双主题",
-    "零付费精灵球自动捕获 · 同族经验 · 培育屋/游戏城/地下通道/活动全实装"
+    "「道馆挑战」全新开启！踏上关都、城都、丰缘、神奥、合众与卡洛斯六大地区旅程，体验完整回合制像素自动对战、野生收服、同族经验养成、培育屋孵蛋、游戏城与联盟巅峰挑战。",
+    "六大地区 48 枚道馆徽章与 721 只全国图鉴",
+    "丝滑分步回合战斗、深浅双主题与全套休闲养成"
   ],
-  "sizeBytes": 21139204,
-  "sha256": "785747720157a0362d6e6686769d15756e5efac48f556e20093847ff0851cf10",
+  "sizeBytes": 21145517,
+  "sha256": "da88bccbb2efee1f3a22803c48d0d7c6a2e8ca9a5ab99b588bbf43710fd4fb7c",
   "urls": [
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.203.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.203/mo-hot-2.0.203.zip"
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.204.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.204/mo-hot-2.0.204.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -1045,14 +1045,14 @@
   ],
   "recentReleases": [
     {
-      "version": "2.0.203",
-      "build": 203,
+      "version": "2.0.204",
+      "build": 204,
       "date": "2026.12.17",
-      "title": "「关都道馆」更名「道馆挑战」· 官方原版 PokéCatch 1:1 完整重构",
+      "title": "全新「道馆挑战」登场 · 六大地区 721 全图鉴冒险开启",
       "notes": [
-        "彻底重写原「关都道馆」模块并正式更名为「道馆挑战」，1:1 对齐官方原版 PokéCatch 的像素界面风格、深浅双主题与六大地区 721 全图鉴养成循环，并剥离旧版强制自律锁定与联机杂项。",
-        "六大地区 721 全图鉴 × 官方像素视觉与深浅双主题",
-        "零付费精灵球自动捕获 · 同族经验 · 培育屋/游戏城/地下通道/活动全实装"
+        "「道馆挑战」全新开启！踏上关都、城都、丰缘、神奥、合众与卡洛斯六大地区旅程，体验完整回合制像素自动对战、野生收服、同族经验养成、培育屋孵蛋、游戏城与联盟巅峰挑战。",
+        "六大地区 48 枚道馆徽章与 721 只全国图鉴",
+        "丝滑分步回合战斗、深浅双主题与全套休闲养成"
       ]
     },
     {
