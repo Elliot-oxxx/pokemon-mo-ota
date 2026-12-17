@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T11:37:39.337Z",
-  "lastVersion": "2.0.208",
-  "lastBuild": 208,
+  "updatedAt": "2026-12-17T18:52:49.965Z",
+  "lastVersion": "2.0.209",
+  "lastBuild": 209,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -93,6 +93,7 @@
     "data/slotbound_data.js",
     "data/sprites_ani_index.js",
     "data/themes_azur_250.js",
+    "data/themes_glam_v209.js",
     "data/themes_lo_250.js",
     "data/themes_uhd_v173.js",
     "data/themes_v172_repl.js",
@@ -2811,6 +2812,622 @@
         "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_th",
+      "title": "197套典藏主题高清预览图",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/th_v209"
+      ],
+      "fileName": "mo-asset-glam_v209_th-5752d948.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 12588462,
+      "sha256": "5752d948b8db097795c81d8648fe8662cd8154a25f20c434425ce094f65d6dc0",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_th-5752d948.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_th-5752d948.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_th-5752d948.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_th-5752d948.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_th-5752d948.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_th-5752d948.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_th-5752d948.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_th-5752d948.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_th-5752d948.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_al_p1",
+      "title": "碧蓝航线典藏L2D主题包 (1/7)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/al_v209_p1"
+      ],
+      "fileName": "",
+      "tag": "v2.0.209",
+      "sizeBytes": 19068919,
+      "sha256": "3c9830fa1cd4eb543d70d71a0750f944a00b5ac98e8cbba5f30ca50e55ff80f0",
+      "urls": [
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p1-3c9830fa.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p1-3c9830fa.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p1-3c9830fa.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p1-3c9830fa.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_al_p2",
+      "title": "碧蓝航线典藏L2D主题包 (2/7)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/al_v209_p2"
+      ],
+      "fileName": "mo-asset-glam_v209_al_p2-55b4cd84.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 16409194,
+      "sha256": "55b4cd84e68c749be7e279881d5ffa9a2480f8dab1aeaa3eaaaa82593ef67aec",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_al_p2-55b4cd84.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p2-55b4cd84.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_al_p3",
+      "title": "碧蓝航线典藏L2D主题包 (3/7)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/al_v209_p3"
+      ],
+      "fileName": "mo-asset-glam_v209_al_p3-3b3dd720.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15869258,
+      "sha256": "3b3dd720596a9e75010c319309f092a6b2f9723363ab870fc62f155df2f87bf8",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_al_p3-3b3dd720.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p3-3b3dd720.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_al_p4",
+      "title": "碧蓝航线典藏L2D主题包 (4/7)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/al_v209_p4"
+      ],
+      "fileName": "mo-asset-glam_v209_al_p4-26bb43e1.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15311752,
+      "sha256": "26bb43e152e32ce841ad7342fa4a5cdf0cf8018c3c11b3f086c0dd74c05bfc00",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_al_p4-26bb43e1.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p4-26bb43e1.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_al_p5",
+      "title": "碧蓝航线典藏L2D主题包 (5/7)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/al_v209_p5"
+      ],
+      "fileName": "mo-asset-glam_v209_al_p5-b18417e6.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15310440,
+      "sha256": "b18417e6e2aaff8350101241a6b422c6826ca82bd2c6471bc5b968ad2706830f",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_al_p5-b18417e6.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p5-b18417e6.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_al_p6",
+      "title": "碧蓝航线典藏L2D主题包 (6/7)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/al_v209_p6"
+      ],
+      "fileName": "mo-asset-glam_v209_al_p6-3958f164.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 14067619,
+      "sha256": "3958f1641961b446119b1a5f9da2947a7ae769a514113a4957898c1e66ad67dc",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_al_p6-3958f164.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p6-3958f164.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_al_p7",
+      "title": "碧蓝航线典藏L2D主题包 (7/7)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/al_v209_p7"
+      ],
+      "fileName": "mo-asset-glam_v209_al_p7-844bdaf8.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 2004461,
+      "sha256": "844bdaf823d48b3dcd9b38859d0531e1f3a1affef48bd6f01df85afd2297ef8a",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_al_p7-844bdaf8.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_al_p7-844bdaf8.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p1",
+      "title": "棕色尘埃2典藏L2D主题包 (1/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p1"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p1-c028de83.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15926226,
+      "sha256": "c028de8366aebc0bd40ed182f37c8f8accb65fd800a52687cd0cf37511960944",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p1-c028de83.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p1-c028de83.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p2",
+      "title": "棕色尘埃2典藏L2D主题包 (2/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p2"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15903381,
+      "sha256": "f49ca504b157d93ed43378e292daedaf3a052c283d8316a420fb6d086717542f",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p2-f49ca504.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p2-f49ca504.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p3",
+      "title": "棕色尘埃2典藏L2D主题包 (3/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p3"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15826264,
+      "sha256": "6ae74c060209831d3ce4d43d76b62ec7e6b3772a111559b11fdcd7aeb7068e9c",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p3-6ae74c06.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p3-6ae74c06.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p4",
+      "title": "棕色尘埃2典藏L2D主题包 (4/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p4"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15784108,
+      "sha256": "0c96bf4e5aaa085077428a742dcc10abcabb08b5d968675b16f2cbe5673bf5ac",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p4-0c96bf4e.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p5",
+      "title": "棕色尘埃2典藏L2D主题包 (5/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p5"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p5-369de543.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15904619,
+      "sha256": "369de54353f81fdd068fff926f4eb737f3e6628fed5759676a90dd8a0b6ce209",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p5-369de543.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p5-369de543.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p6",
+      "title": "棕色尘埃2典藏L2D主题包 (6/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p6"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15932464,
+      "sha256": "4e67d9e89c64eb7e01b9d867ef3c06e83266ad72425aef874dfae14e9b210e82",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p6-4e67d9e8.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p7",
+      "title": "棕色尘埃2典藏L2D主题包 (7/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p7"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15940052,
+      "sha256": "0e09f9634ae019c82213ce5f7cb091658be271ca37f311bf47fbd26f3c8c42c7",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p7-0e09f963.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p7-0e09f963.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p8",
+      "title": "棕色尘埃2典藏L2D主题包 (8/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p8"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15880179,
+      "sha256": "5e94c2919755b92fbe8c2a15efd0e7a178772eec5f58f1dbd47c765eba82c766",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p8-5e94c291.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p8-5e94c291.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p9",
+      "title": "棕色尘埃2典藏L2D主题包 (9/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p9"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15777796,
+      "sha256": "48fe992cadd2ad9dd2d0aa1e4182db56af1b68513aa30a29eea7cbdc5184098c",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p9-48fe992c.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p9-48fe992c.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p10",
+      "title": "棕色尘埃2典藏L2D主题包 (10/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p10"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p10-055328a5.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15812587,
+      "sha256": "055328a5176a8ea3c8a0e8feea3063d036a6c294b994f52e0779b5e351ad1cfb",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p10-055328a5.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p10-055328a5.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_bd2_p11",
+      "title": "棕色尘埃2典藏L2D主题包 (11/11)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/bd2_v209_p11"
+      ],
+      "fileName": "mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 14188633,
+      "sha256": "16262e4b80290ee6063d1bdae0fb1aa82c40bf084cf40e664631f8a076a880bb",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_bd2_p11-16262e4b.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_bd2_p11-16262e4b.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p1",
+      "title": "妮姬典藏L2D主题包 (1/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p1"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15867072,
+      "sha256": "43f78cb1293a96669c4e8e2dea44962622fb86b2b04420f652a8adada2e8f352",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p1-43f78cb1.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p1-43f78cb1.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p2",
+      "title": "妮姬典藏L2D主题包 (2/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p2"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15640604,
+      "sha256": "a48e45bb9505f72f40393935e9263b0b7472d2e67c0e8ee4d8dd49a8fb1f148d",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p2-a48e45bb.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p2-a48e45bb.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p3",
+      "title": "妮姬典藏L2D主题包 (3/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p3"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p3-6b58f317.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15873991,
+      "sha256": "6b58f3177f7f2d7ef27cb646faa8a040bdd4ec77d03b68d87e62ae520bfc0576",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p3-6b58f317.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p3-6b58f317.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p4",
+      "title": "妮姬典藏L2D主题包 (4/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p4"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p4-2cba9968.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15302415,
+      "sha256": "2cba99680c4ea3849e44cd61bfa386c6e5f81e60ebd2d0c90edcb86ad5876599",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p4-2cba9968.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p4-2cba9968.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p5",
+      "title": "妮姬典藏L2D主题包 (5/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p5"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p5-8935e675.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15915421,
+      "sha256": "8935e67500647ae60af88b1d5f8b71f45af8e7cde7cd709663052f24811430d7",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p5-8935e675.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p5-8935e675.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p6",
+      "title": "妮姬典藏L2D主题包 (6/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p6"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p6-b393fd60.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15783000,
+      "sha256": "b393fd60d6ef9482eef1ed2c6dc5ee0be141557c094c66206c12af6e146a24aa",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p6-b393fd60.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p6-b393fd60.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p7",
+      "title": "妮姬典藏L2D主题包 (7/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p7"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p7-32b523e9.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 15871474,
+      "sha256": "32b523e9b3ff5c7d227f78c36b622a43bee9c8bf779dc380cedc038113cc30c8",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p7-32b523e9.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p7-32b523e9.zip"
+      ]
+    },
+    {
+      "id": "glam_v209_nk_p8",
+      "title": "妮姬典藏L2D主题包 (8/8)",
+      "addedInBuild": 209,
+      "paths": [
+        "assets/themes_v209/nk_v209_p8"
+      ],
+      "fileName": "mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+      "tag": "v2.0.209",
+      "sizeBytes": 11744709,
+      "sha256": "ecd5ba8c63bbfeca049462a8f0be7cd88a5a2ecb53de16e7a3ebebf94415ddbf",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip"
       ]
     }
   ]
