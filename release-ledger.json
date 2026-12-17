@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T20:21:15.961Z",
-  "lastVersion": "2.0.206",
-  "lastBuild": 206,
+  "updatedAt": "2026-12-17T10:14:57.074Z",
+  "lastVersion": "2.0.207",
+  "lastBuild": 207,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -63,6 +63,7 @@
     "data/desk_themes_50.js",
     "data/disabled_3d_models.json",
     "data/diverse_3d_manifest.js",
+    "data/full_pokedex_3d_manifest.js",
     "data/hardcore_medals_108.js",
     "data/home_themes_200.js",
     "data/imported_test_3d_manifest.js",
@@ -80,6 +81,7 @@
     "data/music_boxes_manifest.js",
     "data/pending_100_3d_manifest.js",
     "data/pokecatch_dex_2to6.js",
+    "data/pokecatch_metrics_721.js",
     "data/pokecatch_regions.js",
     "data/pokemon/available_models.json",
     "data/pokemon/cards_bundle.js",
@@ -2602,6 +2604,213 @@
         "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.206/packages/mo-asset-static_data_p2-844c7463.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-static_data_p2-844c7463.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.206/mo-asset-static_data_p2-844c7463.zip"
+      ]
+    },
+    {
+      "id": "pc_2d_v207_p1",
+      "title": "道馆挑战六地区全套动图与像素素材 (1/5)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pc_2d_v207_p1.json"
+      ],
+      "fileName": "mo-asset-pc_2d_v207_p1-13c963d0.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 14692322,
+      "sha256": "13c963d052c64221cadb0f8d4e4bb3d86e1196df78cfee10fb3d3570ce4825c2",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pc_2d_v207_p1-13c963d0.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p1-13c963d0.zip"
+      ]
+    },
+    {
+      "id": "pc_2d_v207_p2",
+      "title": "道馆挑战六地区全套动图与像素素材 (2/5)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pc_2d_v207_p2.json"
+      ],
+      "fileName": "mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 14695768,
+      "sha256": "b7bb45c2d2ec1bd9c1fb2dd60ea4f0e214f088fd910d0ee60ada7eca5c31d9e4",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pc_2d_v207_p2-b7bb45c2.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p2-b7bb45c2.zip"
+      ]
+    },
+    {
+      "id": "pc_2d_v207_p3",
+      "title": "道馆挑战六地区全套动图与像素素材 (3/5)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pc_2d_v207_p3.json"
+      ],
+      "fileName": "mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 14703580,
+      "sha256": "29c1be8bcf83bb5bf1224378106f7570e48623a3b2e9579df420a0953ca1e430",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pc_2d_v207_p3-29c1be8b.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p3-29c1be8b.zip"
+      ]
+    },
+    {
+      "id": "pc_2d_v207_p4",
+      "title": "道馆挑战六地区全套动图与像素素材 (4/5)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pc_2d_v207_p4.json"
+      ],
+      "fileName": "mo-asset-pc_2d_v207_p4-82465582.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 14717292,
+      "sha256": "8246558271fd398d817c4f83dde3308aea59d375b9987e5e6bd9de1347959776",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pc_2d_v207_p4-82465582.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p4-82465582.zip"
+      ]
+    },
+    {
+      "id": "pc_2d_v207_p5",
+      "title": "道馆挑战六地区全套动图与像素素材 (5/5)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pc_2d_v207_p5.json"
+      ],
+      "fileName": "mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 5251196,
+      "sha256": "7d0512efaa22c24b07d76b07de454793050ffc02dafec5f5282a9affc7462c0c",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pc_2d_v207_p5-7d0512ef.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_2d_v207_p5-7d0512ef.zip"
+      ]
+    },
+    {
+      "id": "pc_cries_v207",
+      "title": "道馆挑战第2至6世代宝可梦叫声音效",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pc_cries_v207.json"
+      ],
+      "fileName": "mo-asset-pc_cries_v207-379ff639.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 2713552,
+      "sha256": "379ff63964d4f5e8c956ccf998385e906739567bd70fd89fe613ce883e16d49c",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pc_cries_v207-379ff639.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pc_cries_v207-379ff639.zip"
+      ]
+    },
+    {
+      "id": "pkm_3d_gen2to9_v207_p1",
+      "title": "全国图鉴Gen2-9高清3D模型包 (1/3)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pkm_3d_gen2to9_v207_p1.json"
+      ],
+      "fileName": "mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 14673006,
+      "sha256": "bb4758bf014761a050dc400ed62ab54a4af24095c7de8c678127521a59bf6636",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p1-bb4758bf.zip"
+      ]
+    },
+    {
+      "id": "pkm_3d_gen2to9_v207_p2",
+      "title": "全国图鉴Gen2-9高清3D模型包 (2/3)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pkm_3d_gen2to9_v207_p2.json"
+      ],
+      "fileName": "mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 14702650,
+      "sha256": "6db7b4c0c1e9573d8ec1a723caad810346c3d78ed975f9adea2f8b9076bc4c41",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p2-6db7b4c0.zip"
+      ]
+    },
+    {
+      "id": "pkm_3d_gen2to9_v207_p3",
+      "title": "全国图鉴Gen2-9高清3D模型包 (3/3)",
+      "addedInBuild": 207,
+      "paths": [
+        "@_ota_channel/pack-manifests/pkm_3d_gen2to9_v207_p3.json"
+      ],
+      "fileName": "mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+      "tag": "v2.0.207",
+      "sizeBytes": 13319878,
+      "sha256": "a94636e4b89c30a1bad987916d53fa0f95a0d7be6fe3ee83b19001f68f264c4d",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-asset-pkm_3d_gen2to9_v207_p3-a94636e4.zip"
       ]
     }
   ]
