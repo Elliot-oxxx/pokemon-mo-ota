@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.209",
-  "build": 209,
-  "shellVersion": "20261218v209",
+  "version": "2.0.210",
+  "build": 210,
+  "shellVersion": "20261218v210",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-18",
-  "title": "主页主题商店上新 197 套超高清可交互典藏主题",
+  "title": "再上新 100 套全新动态主题 + 卡牌裂图与商店展示修复",
   "notes": [
-    "商店全新入驻 197 套不重复的超高清可交互动态主页主题，覆盖《碧蓝航线》57 套、《棕色尘埃2》93 套与《胜利女神：妮姬》47 套，全部精调竖屏全屏构图与清晰度！",
-    "197 套全新超高清动态主题上线：碧蓝航线 / 棕色尘埃2 / 妮姬",
-    "妮姬边缘白边彻底净化 + 全屏竖屏构图优化"
+    "商店全新上新 100 套不重复动态主题（绯色回响81/棕尘2 11/妮姬6/碧蓝2），全库突破 2,000 套",
+    "修复「能代 · Noshiro」等 32 张典藏卡牌开包与出金演出裂图问题",
+    "彻底修复跨动态主题切换及商店看板偶发空白问题，补齐「埃米尔·贝尔汀」动态资源与部分动作索引"
   ],
-  "sizeBytes": 6794477,
-  "sha256": "5ccf002b6966da5c6ed7dd11d5b669da19b8af384cb59d0b931d8cc40fbb4217",
+  "sizeBytes": 6804993,
+  "sha256": "ba3e7a08ff103f5e2fcd7048e5f524961cf2d1c95e7b3cf0a1a7eaa9900d4fa9",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-hot-2.0.209.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-hot-2.0.209.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-hot-2.0.209.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-hot-2.0.209.zip",
-    "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-hot-2.0.209.zip",
-    "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-hot-2.0.209.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.209/packages/mo-hot-2.0.209.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.209.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-hot-2.0.209.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-hot-2.0.210.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-hot-2.0.210.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-hot-2.0.210.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-hot-2.0.210.zip",
+    "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-hot-2.0.210.zip",
+    "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-hot-2.0.210.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-hot-2.0.210.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.210.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-hot-2.0.210.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -2071,9 +2071,345 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.209/mo-asset-glam_v209_nk_p8-ecd5ba8c.zip"
       ]
+    },
+    {
+      "id": "vendor_spine38",
+      "title": "动态主题运行库",
+      "addedInBuild": 210,
+      "sizeBytes": 487246,
+      "sha256": "bc24ec5af93f807b3bb8a1055317bfc9eb3197b9f1187c6333807f6833adaaba",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-vendor_spine38-bc24ec5a.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-vendor_spine38-bc24ec5a.zip"
+      ]
+    },
+    {
+      "id": "fix_v210_assets",
+      "title": "资源与动作修复包",
+      "addedInBuild": 210,
+      "sizeBytes": 3226135,
+      "sha256": "fc5dcbc692a1fd4cfe66cf01ede3bd71fbecad9ceeb9398e8103e3f098e0ec9e",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-fix_v210_assets-fc5dcbc6.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-fix_v210_assets-fc5dcbc6.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_th",
+      "title": "主题扩充包 · 封面缩略图",
+      "addedInBuild": 210,
+      "sizeBytes": 5292598,
+      "sha256": "fbe57698d7b1a8818dbe7db8da33c523722d00425103cdcd7222e8a9017fb84f",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_th-fbe57698.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_th-fbe57698.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p1",
+      "title": "主题扩充包 · 绯色回响 1/10",
+      "addedInBuild": 210,
+      "sizeBytes": 14665504,
+      "sha256": "d7e6bcdec91ca83c25d8abb3949115569fdc56a75f2b971a0335d311547ed843",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p1-d7e6bcde.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p1-d7e6bcde.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p2",
+      "title": "主题扩充包 · 绯色回响 2/10",
+      "addedInBuild": 210,
+      "sizeBytes": 13682952,
+      "sha256": "29636d61702aa0bad4d7f627db7768cf6896b84f3a066377d8d348c89c1aa142",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p2-29636d61.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p2-29636d61.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p3",
+      "title": "主题扩充包 · 绯色回响 3/10",
+      "addedInBuild": 210,
+      "sizeBytes": 14611311,
+      "sha256": "d9a347fc9a09eec4fcbe8458cb0b046f37b3ca78c1dedeee28d2ac843edfa282",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p3-d9a347fc.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p3-d9a347fc.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p4",
+      "title": "主题扩充包 · 绯色回响 4/10",
+      "addedInBuild": 210,
+      "sizeBytes": 14452720,
+      "sha256": "2e8d68044a48c79fb7e10b290be00106a6005658ea4291a8b4966572b3f169f3",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p4-2e8d6804.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p4-2e8d6804.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p5",
+      "title": "主题扩充包 · 绯色回响 5/10",
+      "addedInBuild": 210,
+      "sizeBytes": 14538864,
+      "sha256": "47fc8aaec0b4a2d4976d8d0f0ab15955a21c43e0a1bfbea8b1b3ee4b9afbe27c",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p5-47fc8aae.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p5-47fc8aae.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p6",
+      "title": "主题扩充包 · 绯色回响 6/10",
+      "addedInBuild": 210,
+      "sizeBytes": 14134696,
+      "sha256": "c574912d4aca8321bfb387a4c5b933293785eaaa29bacdc579b89e5d98cd3109",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p6-c574912d.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p6-c574912d.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p7",
+      "title": "主题扩充包 · 绯色回响 7/10",
+      "addedInBuild": 210,
+      "sizeBytes": 15433873,
+      "sha256": "7490a53fe209e12a2164c5b4e90e74c0a740d34f580f6ba767a6dbd1e0e788bb",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p7-7490a53f.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p7-7490a53f.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p8",
+      "title": "主题扩充包 · 绯色回响 8/10",
+      "addedInBuild": 210,
+      "sizeBytes": 15516477,
+      "sha256": "a664c7490b101e68fdd4006b1130889fa48fffef1b9b638972a3eca10d306d78",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p8-a664c749.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p8-a664c749.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p9",
+      "title": "主题扩充包 · 绯色回响 9/10",
+      "addedInBuild": 210,
+      "sizeBytes": 15011050,
+      "sha256": "2d0cf2d15d05f17577693e6d37f94ba1bcded370b212020477a7f1bdeae11bd1",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p9-2d0cf2d1.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_echo_p10",
+      "title": "主题扩充包 · 绯色回响 10/10",
+      "addedInBuild": 210,
+      "sizeBytes": 1066163,
+      "sha256": "0d9d57914586104237ecb27933af6733d3934b25435d0ff2c774760949b948ab",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_echo_p10-0d9d5791.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_echo_p10-0d9d5791.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_bd2_p1",
+      "title": "主题扩充包 · 棕色尘埃2 1/2",
+      "addedInBuild": 210,
+      "sizeBytes": 15325936,
+      "sha256": "258557813b969c24f1a080e26b867b353174b4786658f3e41476279574968a25",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_bd2_p1-25855781.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p1-25855781.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_bd2_p2",
+      "title": "主题扩充包 · 棕色尘埃2 2/2",
+      "addedInBuild": 210,
+      "sizeBytes": 1830990,
+      "sha256": "86fb3a42ba7faf64a7487dd6bd9b2733c295f2ef5e8bd6d935339f7fe75a714d",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_bd2_p2-86fb3a42.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_bd2_p2-86fb3a42.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_nikke_p1",
+      "title": "主题扩充包 · 妮姬典藏 1/2",
+      "addedInBuild": 210,
+      "sizeBytes": 13361237,
+      "sha256": "9223405c9b11cabd69cf8839c3eb28abd82ad709bf5139d4c5a7ca2c83004602",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_nikke_p1-9223405c.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p1-9223405c.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_nikke_p2",
+      "title": "主题扩充包 · 妮姬典藏 2/2",
+      "addedInBuild": 210,
+      "sizeBytes": 3800734,
+      "sha256": "b867b53eb88c894b10b06ce77fb142df9d229643417323ae7648a65e71ea4de0",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_nikke_p2-b867b53e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_nikke_p2-b867b53e.zip"
+      ]
+    },
+    {
+      "id": "extra_v210_azur_p1",
+      "title": "主题扩充包 · 碧蓝航线 1/1",
+      "addedInBuild": 210,
+      "sizeBytes": 5219433,
+      "sha256": "9b8aba12723a13d8531892709d297be98414563af2f574afcdca2e9382eb1767",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.210/packages/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-extra_v210_azur_p1-9b8aba12.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.210/mo-asset-extra_v210_azur_p1-9b8aba12.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.210",
+      "build": 210,
+      "date": "2026.12.18",
+      "title": "再上新 100 套全新动态主题 + 卡牌裂图与商店展示全面修复",
+      "notes": [
+        "商店全新入驻 100 套不重复的超高清可交互动态主题，覆盖《绯色回响》81 套、《棕色尘埃2》11 套、《胜利女神：妮姬》6 套与《碧蓝航线》2 套；同时修复开包卡面裂图及商店立绘偶发空白显示问题！",
+        "100 套全新超高清动态主题上线（全库突破 2,000+ 套）",
+        "修复「能代 · Noshiro」等 32 张典藏卡牌开包裂图问题",
+        "修复商店看板偶发空白与部分动态主题资源缺失/动作异常"
+      ]
+    },
     {
       "version": "2.0.209",
       "build": 209,
@@ -2198,18 +2534,6 @@
         "开卡、得卡挑战与商店全链路稳定性加固",
         "新增开卡与得卡即时入库回执",
         "转运军团无损稳帧、断点续打与换位吞噬分离"
-      ]
-    },
-    {
-      "version": "2.0.197",
-      "build": 197,
-      "date": "2026.12.12",
-      "title": "关都大冒险「玉虹游戏厅与全界面交互深度修复」",
-      "notes": [
-        "彻底修复玉虹游戏厅三款小游戏无法正常游玩与按钮被裁切的问题，同步优化小队、道馆、典藏成就、名人堂及双人联机的排版与触控体验，存档 100% 无损。",
-        "玉虹游戏厅三款小游戏恢复畅玩与触控升级",
-        "全 6 页签细节打磨与成就进度实时同步",
-        "真新镇启程仪式、双人联机大厅视觉统一与防误触"
       ]
     }
   ],
