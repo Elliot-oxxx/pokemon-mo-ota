@@ -1,30 +1,30 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.207",
-  "build": 207,
-  "shellVersion": "20261217v207",
+  "version": "2.0.208",
+  "build": 208,
+  "shellVersion": "20261217v208",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-17",
-  "title": "「道馆挑战」六大地区完全体大版本 + 全国图鉴 971 只 3D 模型全面补齐",
+  "title": "「道馆挑战」训练家名片与全页面交互手感精修 + 主页档案弹窗层级修复",
   "notes": [
-    "「道馆挑战」迎来迄今最重磅升级：六大地区 100 章节完整剧情、游戏城老虎机/弹珠台/推币机/暗门黑市、地下通道 1,000 层属性宝石合成与化石复活、好友狩猎区、双面训练家名片与全 721 只离线异色/超级进化动图与叫声全量实装；同时主游全国图鉴一次性新增 610 只高清 3D 模型（现已覆盖 971 只，Gen 1–7 达 100% 满编）！",
-    "游戏城三大玩法全实装：复古像素老虎机、五地区弹珠台、推币机与暗门黑市",
-    "100 章节完整剧情、48 枚真像素徽章、131 位训练家形象与 721 只离线叫声动图",
-    "地下通道 1,000 层地底实战、18 属性宝石合成、17 块石板、好友狩猎区与超级团体战"
+    "全面排查并逐一修复了训练家名片按钮跳转、外观/边框穿戴卡死、超级石图标缺失、背包树果点击无响应、底部抽屉点外不收起等全部交互细节，同时全新精修双面训练家卡与「我的训练家」编辑器！",
+    "全新双面训练家卡 & 「我的训练家」外观/边框/改名编辑弹窗全联动",
+    "修复 48 枚超级石裂图、背包树果失灵、培育屋孵蛋树果与底部抽屉防误触",
+    "设置新增三档性能预设、护眼待机暗幕、音量滑杆与主页头像弹窗层级修复"
   ],
-  "sizeBytes": 6750937,
-  "sha256": "28df4dc5531d7769f48d87198736978104aebd2d3fdd2e38aae3a6164f2de1e8",
+  "sizeBytes": 6779042,
+  "sha256": "82207f65a6f23770ee6cb5ec369ab4b21c576a4ff5ab8f8ea18bd2a18f14f380",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-hot-2.0.207.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-hot-2.0.207.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-hot-2.0.207.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-hot-2.0.207.zip",
-    "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-hot-2.0.207.zip",
-    "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-hot-2.0.207.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.207/packages/mo-hot-2.0.207.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.207.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.207/mo-hot-2.0.207.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.208/packages/mo-hot-2.0.208.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.208/packages/mo-hot-2.0.208.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.208/packages/mo-hot-2.0.208.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.208/mo-hot-2.0.208.zip",
+    "https://ghproxy.net/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.208/mo-hot-2.0.208.zip",
+    "https://hk.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.208/mo-hot-2.0.208.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.208/packages/mo-hot-2.0.208.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.208.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.208/mo-hot-2.0.208.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -1595,6 +1595,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.208",
+      "build": 208,
+      "date": "2026.12.17",
+      "title": "「道馆挑战」训练家名片与全页面交互手感精修 + 主页档案弹窗层级修复",
+      "notes": [
+        "全面排查并逐一修复了训练家名片按钮跳转、外观/边框穿戴卡死、超级石图标缺失、背包树果点击无响应、底部抽屉点外不收起等全部交互细节，同时全新精修双面训练家卡与「我的训练家」编辑器！",
+        "全新双面训练家卡 & 「我的训练家」外观/边框/改名编辑弹窗全联动",
+        "修复 48 枚超级石裂图、背包树果失灵、培育屋孵蛋树果与底部抽屉防误触",
+        "设置新增三档性能预设、护眼待机暗幕、音量滑杆与主页头像弹窗层级修复"
+      ]
+    },
+    {
       "version": "2.0.207",
       "build": 207,
       "date": "2026.12.17",
@@ -1719,18 +1731,6 @@
         "深炭蓝暗纹像素极简界面 & 左侧 6 队活体竖排",
         "关都全路线、八大道馆与四天王专属高清像素场景",
         "新增双面翻转「训练家名片」与关都「名人堂」"
-      ]
-    },
-    {
-      "version": "2.0.195",
-      "build": 195,
-      "date": "2026.12.12",
-      "title": "关都大冒险「全站稳定性修复、玉虹物理重构与新赛季启程」",
-      "notes": [
-        "全面修复 iPhone 精灵反光、玉虹推币卡顿、背景接缝与界面占空等体验问题，同步校准前期冒险节奏；本次更新将开启关都道馆大冒险全新赛季（仅重置道馆冒险进度，主游戏所有藏卡、金币、主题与星牌均 100% 完整保留）。",
-        "精灵受击渲染与场景卷轴全面升级",
-        "玉虹推币机物理手感与弹珠台重制",
-        "新赛季开荒节奏校准与牧场选怪升级"
       ]
     }
   ],
