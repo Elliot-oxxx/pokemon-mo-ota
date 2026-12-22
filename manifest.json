@@ -1,34 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.213",
-  "build": 213,
-  "shellVersion": "20261219v213",
+  "version": "2.0.214",
+  "build": 214,
+  "shellVersion": "20261222v214",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-19",
-  "title": "彻底修复热更新循环弹窗 + 全网络免代理直连升级",
+  "date": "2026-12-22",
+  "title": "修复个人资料「自选启动轮播主题」预览挤压看不清 + 新增原比例放大预览",
   "notes": [
-    "修复 v2.0.212 中 static_data_p2 重复提示更新的循环问题，并将 461 套新主题数据直接并入轻量核心包；全面重构国内多运营商直连 CDN 与 6 路有效 SSL 加速节点，自家 Wi-Fi / 4G / 5G 免代理也能稳定更新！",
-    "彻底根治 static_data_p2 重复弹出更新提示",
-    "升级全网络免代理更新通道（支持自家 Wi-Fi / 4G / 5G）"
+    "彻底修复个人资料自选主题抽屉内缩略图被压扁、人物只露头顶与底部标题被裁半的问题；升级为高比例竖版清晰卡片，并新增右下角放大按钮一键查看完整原图。",
+    "修复自选启动轮播主题预览挤压与标题裁切",
+    "新增一键原比例高清放大预览"
   ],
-  "sizeBytes": 7162159,
-  "sha256": "1323edb44db3d597b51fb20893974205ae4e1f0daac1dc48d548e8a9b736dca8",
+  "sizeBytes": 7164964,
+  "sha256": "986f199c9b361b67e419f076b9453cddee571a982022cc8dc6d591a77352c7f8",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.213/packages/mo-hot-2.0.213.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.213/packages/mo-hot-2.0.213.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.213/packages/mo-hot-2.0.213.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.213/packages/mo-hot-2.0.213.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.213/packages/mo-hot-2.0.213.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.213/packages/mo-hot-2.0.213.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.213/mo-hot-2.0.213.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.213/mo-hot-2.0.213.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.213/mo-hot-2.0.213.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.213/mo-hot-2.0.213.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.213/mo-hot-2.0.213.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.213/mo-hot-2.0.213.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.213.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.213/mo-hot-2.0.213.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.214.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3524,6 +3524,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.214",
+      "build": 214,
+      "date": "2026.12.22",
+      "title": "修复个人资料「自选启动轮播主题」预览挤压看不清 + 新增原比例放大预览",
+      "notes": [
+        "彻底修复个人资料自选主题抽屉内缩略图被压扁、人物只露头顶与底部标题被裁半的问题；升级为高比例竖版清晰卡片，并新增右下角放大按钮一键查看完整原图。",
+        "修复自选启动轮播主题预览挤压与标题裁切",
+        "新增一键原比例高清放大预览"
+      ]
+    },
+    {
       "version": "2.0.213",
       "build": 213,
       "date": "2026.12.19",
@@ -3648,17 +3659,6 @@
         "全面升级双端存档冷启动快照保护，修复视口底部黑边裁切、商城 7 折购蛋报错、锁卡保护穿透、04:00 日切与周日 S 级周报加成跨周失效等 20 项问题，玩家现有存档 100% 无损继承。",
         "修复视口黑边偏移、商城 7 折购蛋报错与周日 S 级加成跨周失效",
         "存档自动快照备份 + 星穹藏馆/图鉴/关都对战塔等细节精修"
-      ]
-    },
-    {
-      "version": "2.0.201",
-      "build": 201,
-      "date": "2026.12.15",
-      "title": "修复孵蛋舱重复进出 3D 画面消失与蛋篮常驻显示",
-      "notes": [
-        "彻底修复 iPhone 端退出并重进孵蛋舱（或从商城跳转孵蛋舱）时 3D 蛋与破壳 3D 宝可梦不显示、底栏卡死的问题，并将「我的商城蛋篮」入口常驻可见。",
-        "彻底修复孵蛋舱重进后 3D 蛋与 3D 宝可梦消失问题",
-        "「我的商城蛋篮」常驻可见 + 商城平滑直跳"
       ]
     }
   ],
