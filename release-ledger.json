@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T14:40:21.545Z",
-  "lastVersion": "2.0.214",
-  "lastBuild": 214,
+  "updatedAt": "2026-12-22T15:49:03.928Z",
+  "lastVersion": "2.0.215",
+  "lastBuild": 215,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -71,6 +71,7 @@
     "data/imported_test_3d_manifest.js",
     "data/kanto_dex_151.js",
     "data/kanto_world.js",
+    "data/live_tex_budget.js",
     "data/mod_packs_30.js",
     "data/mod_packs_adult_10.js",
     "data/mod_packs_anime_27_c1.js",
@@ -149,6 +150,7 @@
     "src/lo-gamma-adapter.js",
     "src/lobby-style-switcher.js",
     "src/mall-style-switcher.js",
+    "src/mo-crash-guard.js",
     "src/modals-binder.js",
     "src/modals-companion.js",
     "src/modals-features.js",

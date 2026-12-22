@@ -1,34 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.214",
-  "build": 214,
-  "shellVersion": "20261222v214",
+  "version": "2.0.215",
+  "build": 215,
+  "shellVersion": "20261222v215",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-22",
-  "title": "修复个人资料「自选启动轮播主题」预览挤压看不清 + 新增原比例放大预览",
+  "title": "修复逛商店 / 开包时偶发闪回主页",
   "notes": [
-    "彻底修复个人资料自选主题抽屉内缩略图被压扁、人物只露头顶与底部标题被裁半的问题；升级为高比例竖版清晰卡片，并新增右下角放大按钮一键查看完整原图。",
-    "修复自选启动轮播主题预览挤压与标题裁切",
-    "新增一键原比例高清放大预览"
+    "定位到 iOS 在内存吃紧时会回收游戏网页进程并整页重载回主页：本次大幅降低商店与开包的峰值内存，并新增异常重载自动识别与省内存保护。",
+    "商店看板娘改为只抽显存安全的模型",
+    "卡包特效试玩不再与看板娘叠加占用显存",
+    "新增异常重载识别与省内存模式"
   ],
-  "sizeBytes": 7164964,
-  "sha256": "986f199c9b361b67e419f076b9453cddee571a982022cc8dc6d591a77352c7f8",
+  "sizeBytes": 7175653,
+  "sha256": "d3c03961774ce21a8f87875e39666267b4d2531a10d62c19d0fb7c5cb8111c95",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.214/packages/mo-hot-2.0.214.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.214.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.214/mo-hot-2.0.214.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.215/packages/mo-hot-2.0.215.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.215/packages/mo-hot-2.0.215.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.215/packages/mo-hot-2.0.215.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.215/packages/mo-hot-2.0.215.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.215/packages/mo-hot-2.0.215.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.215/packages/mo-hot-2.0.215.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.215/mo-hot-2.0.215.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.215/mo-hot-2.0.215.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.215/mo-hot-2.0.215.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.215/mo-hot-2.0.215.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.215/mo-hot-2.0.215.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.215/mo-hot-2.0.215.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.215.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.215/mo-hot-2.0.215.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3524,6 +3525,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.215",
+      "build": 215,
+      "date": "2026.12.22",
+      "title": "修复逛商店 / 开包时偶发闪回主页",
+      "notes": [
+        "定位到 iOS 在内存吃紧时会回收游戏网页进程并整页重载回主页：本次大幅降低商店与开包的峰值内存，并新增异常重载自动识别与省内存保护。",
+        "商店看板娘改为只抽显存安全的模型",
+        "卡包特效试玩不再与看板娘叠加占用显存",
+        "新增异常重载识别与省内存模式"
+      ]
+    },
+    {
       "version": "2.0.214",
       "build": 214,
       "date": "2026.12.22",
@@ -3648,17 +3661,6 @@
         "「道馆挑战」全新开启！踏上关都、城都、丰缘、神奥、合众与卡洛斯六大地区旅程，体验完整回合制像素自动对战、野生收服、同族经验养成、培育屋孵蛋、游戏城与联盟巅峰挑战。",
         "六大地区 48 枚道馆徽章与 721 只全国图鉴",
         "丝滑分步回合战斗、深浅双主题与全套休闲养成"
-      ]
-    },
-    {
-      "version": "2.0.202",
-      "build": 202,
-      "date": "2026.12.16",
-      "title": "全站稳态加固、存档多重保护与 20 项体验精修",
-      "notes": [
-        "全面升级双端存档冷启动快照保护，修复视口底部黑边裁切、商城 7 折购蛋报错、锁卡保护穿透、04:00 日切与周日 S 级周报加成跨周失效等 20 项问题，玩家现有存档 100% 无损继承。",
-        "修复视口黑边偏移、商城 7 折购蛋报错与周日 S 级加成跨周失效",
-        "存档自动快照备份 + 星穹藏馆/图鉴/关都对战塔等细节精修"
       ]
     }
   ],
