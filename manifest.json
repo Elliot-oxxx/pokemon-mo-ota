@@ -1,34 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.216",
-  "build": 216,
-  "shellVersion": "20261223v216",
+  "version": "2.0.217",
+  "build": 217,
+  "shellVersion": "20261223v217",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-23",
-  "title": "彻底修复下滑回看列表时误关界面退回主页",
+  "title": "修复转运军团「★闪 / UR / 开局坦克」重复锁死同一只精灵",
   "notes": [
-    "修复各半屏抽屉与弹窗内上滑浏览后下拉回看时误触发关闭、甚至跳过子抽屉直接退回主页的手势问题。",
-    "列表/网格内下滑永远只负责滚动回看",
-    "补齐子抽屉与浮层返回优先级"
+    "修复转运军团因普通角色池缺乏 UR/SHINY 与开局顺序固定，导致一直抽到玩家仅有的一两只原生闪光（如光辉水箭龟）的问题。",
+    "★闪・百搭与 UR 召唤面向本局全池随机",
+    "新开局前排坦克与远程输出随机轮换"
   ],
-  "sizeBytes": 7177676,
-  "sha256": "4380af3e0ed08ad9283a50c1d95772526ca6a36e1c11dcd89556fe3b80455de2",
+  "sizeBytes": 7182413,
+  "sha256": "05930dee694e7e2fd26ae0533d4a9f7ec5fa19bd79ca6b009e5883a30181f4f1",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.216/packages/mo-hot-2.0.216.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.216/packages/mo-hot-2.0.216.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.216/packages/mo-hot-2.0.216.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.216/packages/mo-hot-2.0.216.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.216/packages/mo-hot-2.0.216.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.216/packages/mo-hot-2.0.216.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.216/mo-hot-2.0.216.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.216/mo-hot-2.0.216.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.216/mo-hot-2.0.216.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.216/mo-hot-2.0.216.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.216/mo-hot-2.0.216.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.216/mo-hot-2.0.216.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.216.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.216/mo-hot-2.0.216.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.217.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3524,6 +3524,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.217",
+      "build": 217,
+      "date": "2026.12.23",
+      "title": "修复转运军团「★闪 / UR / 开局坦克」重复锁死同一只精灵",
+      "notes": [
+        "修复转运军团因普通角色池缺乏 UR/SHINY 与开局顺序固定，导致一直抽到玩家仅有的一两只原生闪光（如光辉水箭龟）的问题。",
+        "★闪・百搭与 UR 召唤面向本局全池随机",
+        "新开局前排坦克与远程输出随机轮换"
+      ]
+    },
+    {
       "version": "2.0.216",
       "build": 216,
       "date": "2026.12.23",
@@ -3649,17 +3660,6 @@
         "十连开包、球屋出金与全站高光演出零闪退稳态升级",
         "「道馆挑战」像素视觉精修、拖拽排阵与长按连续喂糖",
         "国内 WiFi 免代理直连高速热更 · 更新包大幅瘦身"
-      ]
-    },
-    {
-      "version": "2.0.205",
-      "build": 205,
-      "date": "2026.12.17",
-      "title": "「道馆挑战」全页面丝滑滚动修复与对战舞台全面升级",
-      "notes": [
-        "彻底修复手机端部分页面无法下拉、底部按钮无法点击的问题，并全面升级竖屏大画幅对战舞台、训练家剩余精灵球提示、队伍卡片、可进化快捷筛选、商店批量购糖与图鉴招式表！",
-        "全站页面与弹窗丝滑下拉，底部按钮与电脑箱 100% 可触达",
-        "竖屏大画幅舞台、训练家精灵球卡片、批量购糖与图鉴招式表"
       ]
     }
   ],
