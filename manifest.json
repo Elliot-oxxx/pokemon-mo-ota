@@ -1,34 +1,33 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.217",
-  "build": 217,
-  "shellVersion": "20261223v217",
+  "version": "2.0.218",
+  "build": 218,
+  "shellVersion": "20261224v218",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-23",
-  "title": "修复转运军团「★闪 / UR / 开局坦克」重复锁死同一只精灵",
+  "date": "2026-12-24",
+  "title": "契约签订调整为每日限签 1 次",
   "notes": [
-    "修复转运军团因普通角色池缺乏 UR/SHINY 与开局顺序固定，导致一直抽到玩家仅有的一两只原生闪光（如光辉水箭龟）的问题。",
-    "★闪・百搭与 UR 召唤面向本局全池随机",
-    "新开局前排坦克与远程输出随机轮换"
+    "将主页「高赌注契约挑战」每日上限由 3 次下调为 1 次（凌晨 04:00 刷新），让每日押注更有仪式感与专注份量。",
+    "高赌注契约每日上限调整为 1/1"
   ],
-  "sizeBytes": 7182413,
-  "sha256": "05930dee694e7e2fd26ae0533d4a9f7ec5fa19bd79ca6b009e5883a30181f4f1",
+  "sizeBytes": 7183114,
+  "sha256": "e3885619e5be38c96dfa398d27a3d7b5051bfc07734257371a02142f4a2fff6f",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.217/packages/mo-hot-2.0.217.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.217.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.217/mo-hot-2.0.217.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.218.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3524,6 +3523,16 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.218",
+      "build": 218,
+      "date": "2026.12.24",
+      "title": "契约签订调整为每日限签 1 次",
+      "notes": [
+        "将主页「高赌注契约挑战」每日上限由 3 次下调为 1 次（凌晨 04:00 刷新），让每日押注更有仪式感与专注份量。",
+        "高赌注契约每日上限调整为 1/1"
+      ]
+    },
+    {
       "version": "2.0.217",
       "build": 217,
       "date": "2026.12.23",
@@ -3648,18 +3657,6 @@
         "游戏城三大玩法全实装：复古像素老虎机、五地区弹珠台、推币机与暗门黑市",
         "100 章节完整剧情、48 枚真像素徽章、131 位训练家形象与 721 只离线叫声动图",
         "地下通道 1,000 层地底实战、18 属性宝石合成、17 块石板、好友狩猎区与超级团体战"
-      ]
-    },
-    {
-      "version": "2.0.206",
-      "build": 206,
-      "date": "2026.12.17",
-      "title": "十连抽卡与球屋出金防闪退专项加固 + 「道馆挑战」像素质感全面焕新",
-      "notes": [
-        "彻底修复十连开包与命运球屋抓获珍稀好卡时偶发闪退回主页的问题，同步排查并加固全站 3D/特效与画布显存回收；「道馆挑战」全面升级像素图标、悬浮底栏、大画幅舞台、长按连喂糖果与拖拽编队体验！",
-        "十连开包、球屋出金与全站高光演出零闪退稳态升级",
-        "「道馆挑战」像素视觉精修、拖拽排阵与长按连续喂糖",
-        "国内 WiFi 免代理直连高速热更 · 更新包大幅瘦身"
       ]
     }
   ],
