@@ -1,35 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.220",
-  "build": 220,
-  "shellVersion": "20261226v220",
+  "version": "2.0.221",
+  "build": 221,
+  "shellVersion": "20261226v221",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-26",
-  "title": "修复道馆挑战图鉴难收全 + 屏蔽看图鉴/逛商店时自动推图弹窗打断",
+  "title": "修复队伍宝可梦点击失灵 + 战斗倍速回调为最高 ×3（带解锁条件）",
   "notes": [
-    "彻底解决第 1 章及各章节因天气互斥、御三家极低概率与离线单天气导致的图鉴收不齐问题；同时禁止后台自动推图在查看图鉴、队伍、商店、进度等界面时弹出遮挡提示与过场动画。",
-    "查看图鉴或其他页面时不再被自动推图弹窗打断",
-    "天气叠加不再顶掉白天/夜晚池 + 已通关章节未收录保底可遇",
-    "离线挂机按实际跨小时天气结算 + 修正章节图鉴计数"
+    "彻底修复队伍与电脑箱宝可梦点击偶尔没反应、需点两三下才弹详情的问题；同时下线过快的 ×4 倍速，将最高倍速调整为 ×3 并加入渐进解锁条件。",
+    "队伍 / 电脑箱 / 冒险左侧队栏改为一点即开，不再吞点击",
+    "战斗倍速调整为 ×1 / ×2 / ×3，按进度逐步解锁"
   ],
-  "sizeBytes": 7262138,
-  "sha256": "cbd5ed6b1b434e7ed59958b9e40a9cd524fab3637bc3b5cf64902dceca43e92b",
+  "sizeBytes": 7268588,
+  "sha256": "e246e1f4a78d97afbaf7575eecf9b7ce8ec8f9704e380c7250d888e80770e5ec",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.220.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.221.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3547,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.221",
+      "build": 221,
+      "date": "2026.12.26",
+      "title": "修复队伍宝可梦点击失灵 + 战斗倍速回调为最高 ×3（带解锁条件）",
+      "notes": [
+        "彻底修复队伍与电脑箱宝可梦点击偶尔没反应、需点两三下才弹详情的问题；同时下线过快的 ×4 倍速，将最高倍速调整为 ×3 并加入渐进解锁条件。",
+        "队伍 / 电脑箱 / 冒险左侧队栏改为一点即开，不再吞点击",
+        "战斗倍速调整为 ×1 / ×2 / ×3，按进度逐步解锁"
+      ]
+    },
+    {
       "version": "2.0.220",
       "build": 220,
       "date": "2026.12.26",
@@ -3671,17 +3681,6 @@
         "100 套全新超高清动态主题上线（全库突破 2,000+ 套）",
         "修复「能代 · Noshiro」等 32 张典藏卡牌开包裂图问题",
         "修复商店看板偶发空白与部分动态主题资源缺失/动作异常"
-      ]
-    },
-    {
-      "version": "2.0.209",
-      "build": 209,
-      "date": "2026.12.18",
-      "title": "主页主题商店上新 197 套超高清可交互典藏主题",
-      "notes": [
-        "商店全新入驻 197 套不重复的超高清可交互动态主页主题，覆盖《碧蓝航线》57 套、《棕色尘埃2》93 套与《胜利女神：妮姬》47 套，全部精调竖屏全屏构图与清晰度！",
-        "197 套全新超高清动态主题上线：碧蓝航线 / 棕色尘埃2 / 妮姬",
-        "妮姬边缘白边彻底净化 + 全屏竖屏构图优化"
       ]
     }
   ],
