@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.219",
-  "build": 219,
-  "shellVersion": "20261226v219",
+  "version": "2.0.220",
+  "build": 220,
+  "shellVersion": "20261226v220",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-26",
-  "title": "道馆挑战官方 1:1 全面对齐：五地区像素实景 + 剧场演出 + 实况首领战",
+  "title": "修复道馆挑战图鉴难收全 + 屏蔽看图鉴/逛商店时自动推图弹窗打断",
   "notes": [
-    "对照官方最新版 Poke\\",
-    "新增 18 张五地区与高难竞技场专属像素实景",
-    "5 大经典演出过场 + 实况首领战舞台 + 阿尔宙斯 3 队编组",
-    "Mega X/Y 双形态、42 种形态切换、狩猎队列与培育升级"
+    "彻底解决第 1 章及各章节因天气互斥、御三家极低概率与离线单天气导致的图鉴收不齐问题；同时禁止后台自动推图在查看图鉴、队伍、商店、进度等界面时弹出遮挡提示与过场动画。",
+    "查看图鉴或其他页面时不再被自动推图弹窗打断",
+    "天气叠加不再顶掉白天/夜晚池 + 已通关章节未收录保底可遇",
+    "离线挂机按实际跨小时天气结算 + 修正章节图鉴计数"
   ],
-  "sizeBytes": 7257126,
-  "sha256": "fcaf497c0b8f9972f179df4de62463bbeeae6ecfa6821261c3aae370da6db27a",
+  "sizeBytes": 7262138,
+  "sha256": "cbd5ed6b1b434e7ed59958b9e40a9cd524fab3637bc3b5cf64902dceca43e92b",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.219.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.220/packages/mo-hot-2.0.220.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.220.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.220/mo-hot-2.0.220.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.220",
+      "build": 220,
+      "date": "2026.12.26",
+      "title": "修复道馆挑战图鉴难收全 + 屏蔽看图鉴/逛商店时自动推图弹窗打断",
+      "notes": [
+        "彻底解决第 1 章及各章节因天气互斥、御三家极低概率与离线单天气导致的图鉴收不齐问题；同时禁止后台自动推图在查看图鉴、队伍、商店、进度等界面时弹出遮挡提示与过场动画。",
+        "查看图鉴或其他页面时不再被自动推图弹窗打断",
+        "天气叠加不再顶掉白天/夜晚池 + 已通关章节未收录保底可遇",
+        "离线挂机按实际跨小时天气结算 + 修正章节图鉴计数"
+      ]
+    },
+    {
       "version": "2.0.219",
       "build": 219,
       "date": "2026.12.26",
@@ -3670,18 +3682,6 @@
         "商店全新入驻 197 套不重复的超高清可交互动态主页主题，覆盖《碧蓝航线》57 套、《棕色尘埃2》93 套与《胜利女神：妮姬》47 套，全部精调竖屏全屏构图与清晰度！",
         "197 套全新超高清动态主题上线：碧蓝航线 / 棕色尘埃2 / 妮姬",
         "妮姬边缘白边彻底净化 + 全屏竖屏构图优化"
-      ]
-    },
-    {
-      "version": "2.0.208",
-      "build": 208,
-      "date": "2026.12.17",
-      "title": "「道馆挑战」训练家名片与全页面交互手感精修 + 主页档案弹窗层级修复",
-      "notes": [
-        "全面排查并逐一修复了训练家名片按钮跳转、外观/边框穿戴卡死、超级石图标缺失、背包树果点击无响应、底部抽屉点外不收起等全部交互细节，同时全新精修双面训练家卡与「我的训练家」编辑器！",
-        "全新双面训练家卡 & 「我的训练家」外观/边框/改名编辑弹窗全联动",
-        "修复 48 枚超级石裂图、背包树果失灵、培育屋孵蛋树果与底部抽屉防误触",
-        "设置新增三档性能预设、护眼待机暗幕、音量滑杆与主页头像弹窗层级修复"
       ]
     }
   ],
