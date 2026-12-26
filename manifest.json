@@ -1,34 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.221",
-  "build": 221,
-  "shellVersion": "20261226v221",
+  "version": "2.0.222",
+  "build": 222,
+  "shellVersion": "20261226v222",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-26",
-  "title": "修复队伍宝可梦点击失灵 + 战斗倍速回调为最高 ×3（带解锁条件）",
+  "title": "重构人物与 Mega 宝可梦体格比例 + 全部关闭/小按钮一点即中 + 对战塔/地下/世界首领全面补全",
   "notes": [
-    "彻底修复队伍与电脑箱宝可梦点击偶尔没反应、需点两三下才弹详情的问题；同时下线过快的 ×4 倍速，将最高倍速调整为 ×3 并加入渐进解锁条件。",
-    "队伍 / 电脑箱 / 冒险左侧队栏改为一点即开，不再吞点击",
-    "战斗倍速调整为 ×1 / ×2 / ×3，按进度逐步解锁"
+    "对照原版画面拉大训练家身高与 Mega 喷火龙 X/Y 等大体型宝可梦比例；全局扩大小按钮与弹窗关闭 ✕ 触控热区并防吞点击；同时新增独立「对战塔」入口，彻底修复地下通道、世界首领与活动副本进去空白或无反馈的问题。",
+    "训练家常驻身侧 + Mega 喷火龙 X/Y 霸气等比放大",
+    "弹窗右上角 ✕ 与全部小图标按钮扩热区 + 防抖一点即中",
+    "独立「对战塔」专页 + 地下通道/世界首领全景重构与无闪烁实况战斗"
   ],
-  "sizeBytes": 7268588,
-  "sha256": "e246e1f4a78d97afbaf7575eecf9b7ce8ec8f9704e380c7250d888e80770e5ec",
+  "sizeBytes": 7290689,
+  "sha256": "ff0d53df413bcd291f53507e8dd856293308c67bb7ad4c531ae9028c3adb130c",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.221/packages/mo-hot-2.0.221.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.221.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.221/mo-hot-2.0.221.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.222/packages/mo-hot-2.0.222.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.222/packages/mo-hot-2.0.222.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.222/packages/mo-hot-2.0.222.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.222/packages/mo-hot-2.0.222.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.222/packages/mo-hot-2.0.222.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.222/packages/mo-hot-2.0.222.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.222/mo-hot-2.0.222.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.222/mo-hot-2.0.222.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.222/mo-hot-2.0.222.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.222/mo-hot-2.0.222.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.222/mo-hot-2.0.222.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.222/mo-hot-2.0.222.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.222.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.222/mo-hot-2.0.222.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3547,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.222",
+      "build": 222,
+      "date": "2026.12.26",
+      "title": "重构人物与 Mega 宝可梦体格比例 + 全部关闭/小按钮一点即中 + 对战塔/地下/世界首领全面补全",
+      "notes": [
+        "对照原版画面拉大训练家身高与 Mega 喷火龙 X/Y 等大体型宝可梦比例；全局扩大小按钮与弹窗关闭 ✕ 触控热区并防吞点击；同时新增独立「对战塔」入口，彻底修复地下通道、世界首领与活动副本进去空白或无反馈的问题。",
+        "训练家常驻身侧 + Mega 喷火龙 X/Y 霸气等比放大",
+        "弹窗右上角 ✕ 与全部小图标按钮扩热区 + 防抖一点即中",
+        "独立「对战塔」专页 + 地下通道/世界首领全景重构与无闪烁实况战斗"
+      ]
+    },
+    {
       "version": "2.0.221",
       "build": 221,
       "date": "2026.12.26",
@@ -3669,18 +3682,6 @@
         "36 套全新实时光影开包特效全面上线 + 商店真包试撕试用",
         "44 套宝可梦高清循环微动展示架上线（全景原比例呈现）",
         "再上新 100 套超高清动态主题 + 角色眼口与发丝边线全面精修"
-      ]
-    },
-    {
-      "version": "2.0.210",
-      "build": 210,
-      "date": "2026.12.18",
-      "title": "再上新 100 套全新动态主题 + 卡牌裂图与商店展示全面修复",
-      "notes": [
-        "商店全新入驻 100 套不重复的超高清可交互动态主题，覆盖《绯色回响》81 套、《棕色尘埃2》11 套、《胜利女神：妮姬》6 套与《碧蓝航线》2 套；同时修复开包卡面裂图及商店立绘偶发空白显示问题！",
-        "100 套全新超高清动态主题上线（全库突破 2,000+ 套）",
-        "修复「能代 · Noshiro」等 32 张典藏卡牌开包裂图问题",
-        "修复商店看板偶发空白与部分动态主题资源缺失/动作异常"
       ]
     }
   ],
