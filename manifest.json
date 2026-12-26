@@ -1,33 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.218",
-  "build": 218,
-  "shellVersion": "20261224v218",
+  "version": "2.0.219",
+  "build": 219,
+  "shellVersion": "20261226v219",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-24",
-  "title": "契约签订调整为每日限签 1 次",
+  "date": "2026-12-26",
+  "title": "道馆挑战官方 1:1 全面对齐：五地区像素实景 + 剧场演出 + 实况首领战",
   "notes": [
-    "将主页「高赌注契约挑战」每日上限由 3 次下调为 1 次（凌晨 04:00 刷新），让每日押注更有仪式感与专注份量。",
-    "高赌注契约每日上限调整为 1/1"
+    "对照官方最新版 Poke\\",
+    "新增 18 张五地区与高难竞技场专属像素实景",
+    "5 大经典演出过场 + 实况首领战舞台 + 阿尔宙斯 3 队编组",
+    "Mega X/Y 双形态、42 种形态切换、狩猎队列与培育升级"
   ],
-  "sizeBytes": 7183114,
-  "sha256": "e3885619e5be38c96dfa398d27a3d7b5051bfc07734257371a02142f4a2fff6f",
+  "sizeBytes": 7257126,
+  "sha256": "fcaf497c0b8f9972f179df4de62463bbeeae6ecfa6821261c3aae370da6db27a",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.218/packages/mo-hot-2.0.218.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.218.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.218/mo-hot-2.0.218.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-hot-2.0.219.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.219.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-hot-2.0.219.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3519,9 +3521,44 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v212_nikke_p1-38982e8d.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.212/mo-asset-v212_nikke_p1-38982e8d.zip"
       ]
+    },
+    {
+      "id": "pokecatch_regions_v219",
+      "title": "五地区专属像素场景与高难竞技场",
+      "addedInBuild": 219,
+      "sizeBytes": 945200,
+      "sha256": "92811c02237059e3051538e440b0781d4beddffc797e81d6d66c67e554fad3d8",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.219",
+      "build": 219,
+      "date": "2026.12.26",
+      "title": "道馆挑战官方 1:1 全面对齐：五地区像素实景 + 剧场演出 + 实况首领战",
+      "notes": [
+        "对照官方最新版 Poke\\",
+        "新增 18 张五地区与高难竞技场专属像素实景",
+        "5 大经典演出过场 + 实况首领战舞台 + 阿尔宙斯 3 队编组",
+        "Mega X/Y 双形态、42 种形态切换、狩猎队列与培育升级"
+      ]
+    },
     {
       "version": "2.0.218",
       "build": 218,
@@ -3645,18 +3682,6 @@
         "全新双面训练家卡 & 「我的训练家」外观/边框/改名编辑弹窗全联动",
         "修复 48 枚超级石裂图、背包树果失灵、培育屋孵蛋树果与底部抽屉防误触",
         "设置新增三档性能预设、护眼待机暗幕、音量滑杆与主页头像弹窗层级修复"
-      ]
-    },
-    {
-      "version": "2.0.207",
-      "build": 207,
-      "date": "2026.12.17",
-      "title": "「道馆挑战」六大地区完全体大版本 + 全国图鉴 971 只 3D 模型全面补齐",
-      "notes": [
-        "「道馆挑战」迎来迄今最重磅升级：六大地区 100 章节完整剧情、游戏城老虎机/弹珠台/推币机/暗门黑市、地下通道 1,000 层属性宝石合成与化石复活、好友狩猎区、双面训练家名片与全 721 只离线异色/超级进化动图与叫声全量实装；同时主游全国图鉴一次性新增 610 只高清 3D 模型（现已覆盖 971 只，Gen 1–7 达 100% 满编）！",
-        "游戏城三大玩法全实装：复古像素老虎机、五地区弹珠台、推币机与暗门黑市",
-        "100 章节完整剧情、48 枚真像素徽章、131 位训练家形象与 721 只离线叫声动图",
-        "地下通道 1,000 层地底实战、18 属性宝石合成、17 块石板、好友狩猎区与超级团体战"
       ]
     }
   ],

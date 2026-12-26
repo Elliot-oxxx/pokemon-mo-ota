@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T04:28:46.954Z",
-  "lastVersion": "2.0.218",
-  "lastBuild": 218,
+  "updatedAt": "2026-12-26T09:33:50.358Z",
+  "lastVersion": "2.0.219",
+  "lastBuild": 219,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -5168,6 +5168,34 @@
         "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.212/mo-asset-v212_nikke_p1-38982e8d.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-v212_nikke_p1-38982e8d.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.212/mo-asset-v212_nikke_p1-38982e8d.zip"
+      ]
+    },
+    {
+      "id": "pokecatch_regions_v219",
+      "title": "五地区专属像素场景与高难竞技场",
+      "addedInBuild": 219,
+      "paths": [
+        "img/kanto_px/scenes_regions"
+      ],
+      "fileName": "mo-asset-pokecatch_regions_v219-92811c02.zip",
+      "tag": "v2.0.219",
+      "sizeBytes": 945200,
+      "sha256": "92811c02237059e3051538e440b0781d4beddffc797e81d6d66c67e554fad3d8",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.219/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip"
       ]
     }
   ]
