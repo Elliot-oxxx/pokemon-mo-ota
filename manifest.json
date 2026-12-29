@@ -1,35 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.231",
-  "build": 231,
-  "shellVersion": "20261230v231",
+  "version": "2.0.232",
+  "build": 232,
+  "shellVersion": "20261230v232",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-30",
-  "title": "六大地区专属「阵容搭配」+ 彩虹游戏城 100% 还原原版 + 地图单章独立循环修复",
+  "title": "电脑箱默认折叠重复（仅显最高等级）+ 性格与口味系统全阶段直显优化",
   "notes": [
-    "针对体验细节再做三项硬核打磨：为关都至卡洛斯六大地区量身打造 24 套本区原生可捕获搭配（告别开荒看到外区宠）、将游戏城 5 处细节完整对齐官方原版、并彻底修复地图循环开关「一点全亮」的交互 Bug！",
-    "六大地区原生定制「🧩 阵容搭配」（24 套本区流派 + 4 套六区终极）",
-    "彩虹/满金/紫堇/帷幕/雷文/密阿雷游戏城 5 项全面对齐官方原版",
-    "修复地图循环开关「一点全亮」：升级为单章精准独立循环"
+    "告别电脑箱满屏重复宝可梦翻找困难！现在电脑箱默认按物种智能折叠重复个体（只展示等级最高那只，点卡片 ×N 角标原地展开/收起，隐藏异色自动标金✦提醒）；同时将官方原版「性格（20种）× 五味宝可方块」面板升级为从第 1 只宝可梦起全程直显，能力条自带正统红↑蓝↓标识！",
+    "电脑箱默认折叠重复宝可梦：只显等级最高那只，一键原地展开",
+    "官方原版 20 种性格 × 五味宝可方块全阶段直显 + 能力条红↑蓝↓"
   ],
-  "sizeBytes": 7582253,
-  "sha256": "e54f3e25cb40a8558458d39f9285ca2ed99cd05bbf5459f4d8f541d5dff14099",
+  "sizeBytes": 7597259,
+  "sha256": "adf2f30a683d65d58e70442f23980d4ea0d5389e747a4a0bef108b8085d7dff0",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.231.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.232/packages/mo-hot-2.0.232.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.232/packages/mo-hot-2.0.232.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.232/packages/mo-hot-2.0.232.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.232/packages/mo-hot-2.0.232.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.232/packages/mo-hot-2.0.232.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.232/packages/mo-hot-2.0.232.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.232/mo-hot-2.0.232.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.232/mo-hot-2.0.232.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.232/mo-hot-2.0.232.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.232/mo-hot-2.0.232.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.232/mo-hot-2.0.232.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.232/mo-hot-2.0.232.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.232.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.232/mo-hot-2.0.232.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3547,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.232",
+      "build": 232,
+      "date": "2026.12.30",
+      "title": "电脑箱默认折叠重复（仅显最高等级）+ 性格与口味系统全阶段直显优化",
+      "notes": [
+        "告别电脑箱满屏重复宝可梦翻找困难！现在电脑箱默认按物种智能折叠重复个体（只展示等级最高那只，点卡片 ×N 角标原地展开/收起，隐藏异色自动标金✦提醒）；同时将官方原版「性格（20种）× 五味宝可方块」面板升级为从第 1 只宝可梦起全程直显，能力条自带正统红↑蓝↓标识！",
+        "电脑箱默认折叠重复宝可梦：只显等级最高那只，一键原地展开",
+        "官方原版 20 种性格 × 五味宝可方块全阶段直显 + 能力条红↑蓝↓"
+      ]
+    },
+    {
       "version": "2.0.231",
       "build": 231,
       "date": "2026.12.30",
@@ -3671,18 +3681,6 @@
         "彻底修复队伍与电脑箱宝可梦点击偶尔没反应、需点两三下才弹详情的问题；同时下线过快的 ×4 倍速，将最高倍速调整为 ×3 并加入渐进解锁条件。",
         "队伍 / 电脑箱 / 冒险左侧队栏改为一点即开，不再吞点击",
         "战斗倍速调整为 ×1 / ×2 / ×3，按进度逐步解锁"
-      ]
-    },
-    {
-      "version": "2.0.220",
-      "build": 220,
-      "date": "2026.12.26",
-      "title": "修复道馆挑战图鉴难收全 + 屏蔽看图鉴/逛商店时自动推图弹窗打断",
-      "notes": [
-        "彻底解决第 1 章及各章节因天气互斥、御三家极低概率与离线单天气导致的图鉴收不齐问题；同时禁止后台自动推图在查看图鉴、队伍、商店、进度等界面时弹出遮挡提示与过场动画。",
-        "查看图鉴或其他页面时不再被自动推图弹窗打断",
-        "天气叠加不再顶掉白天/夜晚池 + 已通关章节未收录保底可遇",
-        "离线挂机按实际跨小时天气结算 + 修正章节图鉴计数"
       ]
     }
   ],
