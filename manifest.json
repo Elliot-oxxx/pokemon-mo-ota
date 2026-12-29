@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.229",
-  "build": 229,
-  "shellVersion": "20261229v229",
+  "version": "2.0.230",
+  "build": 230,
+  "shellVersion": "20261230v230",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-29",
-  "title": "道馆挑战 2.0 重大重制上线（闪光连锁/队伍羁绊/特性与道具/肉鸽爬塔/好友助战 + 重置开荒）",
+  "date": "2026-12-30",
+  "title": "道馆挑战回归纯正原味 + 10 大自走棋羁绊平衡重做 + 全新「阵容搭配」指南",
   "notes": [
-    "围绕「好玩与上瘾爽点」全面重做道馆挑战核心循环，并对全部副玩法完成官方级数值平衡校准！本次重大更新已对道馆挑战执行一次性清档重开（主应用习惯、卡册、金币与主题 100% 完整保留），让两位训练家从同一起跑线开启全新 2.0 旅程！",
-    "狩猎连锁热度条 + 三阶稀缺闪光 + 异色防逃必中演出",
-    "10 大队伍羁绊共鸣 + 24 专属特性 + 14 携带道具 + 军师一键诊断",
-    "训练家「羁绊爆发」主动技 + 每日 3 项黄金悬赏 + 6 小时超级石雷达"
+    "严格回归 Poké\\",
+    "恢复原版 1/4096 刷闪稀缺感与纯净系统结构",
+    "10 大自走棋队伍羁绊重做（双属性搭桥 + 硬性数值封顶）",
+    "全新「🧩 阵容搭配」三栏指南（推荐搭配 / 10 大羁绊 / 克制诊断）"
   ],
-  "sizeBytes": 7625797,
-  "sha256": "d27449a08c2ff1db841a470f1afbcf32614c212c15c648b17e1e9a72c19cc02e",
+  "sizeBytes": 7572652,
+  "sha256": "373f9637ef4bcba36898422d62117bd09ced6e5fc507eea4730beb27a9a16d0e",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.229/packages/mo-hot-2.0.229.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.229/packages/mo-hot-2.0.229.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.229/packages/mo-hot-2.0.229.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.229/packages/mo-hot-2.0.229.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.229/packages/mo-hot-2.0.229.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.229/packages/mo-hot-2.0.229.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.229/mo-hot-2.0.229.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.229/mo-hot-2.0.229.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.229/mo-hot-2.0.229.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.229/mo-hot-2.0.229.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.229/mo-hot-2.0.229.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.229/mo-hot-2.0.229.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.229.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.229/mo-hot-2.0.229.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.230.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.230",
+      "build": 230,
+      "date": "2026.12.30",
+      "title": "道馆挑战回归纯正原味 + 10 大自走棋羁绊平衡重做 + 全新「阵容搭配」指南",
+      "notes": [
+        "严格回归 Poké\\",
+        "恢复原版 1/4096 刷闪稀缺感与纯净系统结构",
+        "10 大自走棋队伍羁绊重做（双属性搭桥 + 硬性数值封顶）",
+        "全新「🧩 阵容搭配」三栏指南（推荐搭配 / 10 大羁绊 / 克制诊断）"
+      ]
+    },
+    {
       "version": "2.0.229",
       "build": 229,
       "date": "2026.12.29",
@@ -3671,16 +3683,6 @@
         "新增 18 张五地区与高难竞技场专属像素实景",
         "5 大经典演出过场 + 实况首领战舞台 + 阿尔宙斯 3 队编组",
         "Mega X/Y 双形态、42 种形态切换、狩猎队列与培育升级"
-      ]
-    },
-    {
-      "version": "2.0.218",
-      "build": 218,
-      "date": "2026.12.24",
-      "title": "契约签订调整为每日限签 1 次",
-      "notes": [
-        "将主页「高赌注契约挑战」每日上限由 3 次下调为 1 次（凌晨 04:00 刷新），让每日押注更有仪式感与专注份量。",
-        "高赌注契约每日上限调整为 1/1"
       ]
     }
   ],
