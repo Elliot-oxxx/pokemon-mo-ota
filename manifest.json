@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.230",
-  "build": 230,
-  "shellVersion": "20261230v230",
+  "version": "2.0.231",
+  "build": 231,
+  "shellVersion": "20261230v231",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-30",
-  "title": "道馆挑战回归纯正原味 + 10 大自走棋羁绊平衡重做 + 全新「阵容搭配」指南",
+  "title": "六大地区专属「阵容搭配」+ 彩虹游戏城 100% 还原原版 + 地图单章独立循环修复",
   "notes": [
-    "严格回归 Poké\\",
-    "恢复原版 1/4096 刷闪稀缺感与纯净系统结构",
-    "10 大自走棋队伍羁绊重做（双属性搭桥 + 硬性数值封顶）",
-    "全新「🧩 阵容搭配」三栏指南（推荐搭配 / 10 大羁绊 / 克制诊断）"
+    "针对体验细节再做三项硬核打磨：为关都至卡洛斯六大地区量身打造 24 套本区原生可捕获搭配（告别开荒看到外区宠）、将游戏城 5 处细节完整对齐官方原版、并彻底修复地图循环开关「一点全亮」的交互 Bug！",
+    "六大地区原生定制「🧩 阵容搭配」（24 套本区流派 + 4 套六区终极）",
+    "彩虹/满金/紫堇/帷幕/雷文/密阿雷游戏城 5 项全面对齐官方原版",
+    "修复地图循环开关「一点全亮」：升级为单章精准独立循环"
   ],
-  "sizeBytes": 7572652,
-  "sha256": "373f9637ef4bcba36898422d62117bd09ced6e5fc507eea4730beb27a9a16d0e",
+  "sizeBytes": 7582253,
+  "sha256": "e54f3e25cb40a8558458d39f9285ca2ed99cd05bbf5459f4d8f541d5dff14099",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.230/packages/mo-hot-2.0.230.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.230.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.230/mo-hot-2.0.230.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.231/packages/mo-hot-2.0.231.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.231.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.231/mo-hot-2.0.231.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.231",
+      "build": 231,
+      "date": "2026.12.30",
+      "title": "六大地区专属「阵容搭配」+ 彩虹游戏城 100% 还原原版 + 地图单章独立循环修复",
+      "notes": [
+        "针对体验细节再做三项硬核打磨：为关都至卡洛斯六大地区量身打造 24 套本区原生可捕获搭配（告别开荒看到外区宠）、将游戏城 5 处细节完整对齐官方原版、并彻底修复地图循环开关「一点全亮」的交互 Bug！",
+        "六大地区原生定制「🧩 阵容搭配」（24 套本区流派 + 4 套六区终极）",
+        "彩虹/满金/紫堇/帷幕/雷文/密阿雷游戏城 5 项全面对齐官方原版",
+        "修复地图循环开关「一点全亮」：升级为单章精准独立循环"
+      ]
+    },
+    {
       "version": "2.0.230",
       "build": 230,
       "date": "2026.12.30",
@@ -3671,18 +3683,6 @@
         "查看图鉴或其他页面时不再被自动推图弹窗打断",
         "天气叠加不再顶掉白天/夜晚池 + 已通关章节未收录保底可遇",
         "离线挂机按实际跨小时天气结算 + 修正章节图鉴计数"
-      ]
-    },
-    {
-      "version": "2.0.219",
-      "build": 219,
-      "date": "2026.12.26",
-      "title": "道馆挑战官方 1:1 全面对齐：五地区像素实景 + 剧场演出 + 实况首领战",
-      "notes": [
-        "对照官方最新版 Poke\\",
-        "新增 18 张五地区与高难竞技场专属像素实景",
-        "5 大经典演出过场 + 实况首领战舞台 + 阿尔宙斯 3 队编组",
-        "Mega X/Y 双形态、42 种形态切换、狩猎队列与培育升级"
       ]
     }
   ],
