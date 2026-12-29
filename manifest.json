@@ -1,34 +1,33 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.226",
-  "build": 226,
-  "shellVersion": "20261229v226",
+  "version": "2.0.227",
+  "build": 227,
+  "shellVersion": "20261229v227",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-29",
-  "title": "对齐官方原版六区独立电脑箱（通关「卡洛斯联盟」前严格分箱）+ 修复热更新旧缓存截胡",
+  "title": "全站手机通知升级为「连续双发提醒」（同一条通知间隔 3 秒连响 2 下）",
   "notes": [
-    "严格对齐官方 Poké\\",
-    "六大地区彻底分箱，通关「卡洛斯联盟」后统一跨区互通",
-    "多节点热更探测增加 1.2s 保鲜择优窗口，杜绝抓到旧版缓存"
+    "以后所有手机锁屏/横幅提醒都会自动连续发送 2 次（间隔 3 秒清脆连响两下），让你一眼听出是宝可梦MO提醒而不是垃圾短信；全覆盖倒计时结束、伴灵敲屏、远征凯旋、免费卡包满格、拍卖成交、每日签到/得卡、自律定时打卡与高赌注契约验收。",
+    "全部本地通知自动双发（间隔 3 秒连响两下）"
   ],
-  "sizeBytes": 7352998,
-  "sha256": "2f74ba31bfcbb31e331da30a87e31eddd0d82de2363a6105b4499d205cec6397",
+  "sizeBytes": 7355271,
+  "sha256": "6126ba988961039aacbb90523805b8cc06b81ed4b156b0948dc0523f9d779010",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.226.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.227.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3547,6 +3546,16 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.227",
+      "build": 227,
+      "date": "2026.12.29",
+      "title": "全站手机通知升级为「连续双发提醒」（同一条通知间隔 3 秒连响 2 下）",
+      "notes": [
+        "以后所有手机锁屏/横幅提醒都会自动连续发送 2 次（间隔 3 秒清脆连响两下），让你一眼听出是宝可梦MO提醒而不是垃圾短信；全覆盖倒计时结束、伴灵敲屏、远征凯旋、免费卡包满格、拍卖成交、每日签到/得卡、自律定时打卡与高赌注契约验收。",
+        "全部本地通知自动双发（间隔 3 秒连响两下）"
+      ]
+    },
+    {
       "version": "2.0.226",
       "build": 226,
       "date": "2026.12.29",
@@ -3668,18 +3677,6 @@
         "修复各半屏抽屉与弹窗内上滑浏览后下拉回看时误触发关闭、甚至跳过子抽屉直接退回主页的手势问题。",
         "列表/网格内下滑永远只负责滚动回看",
         "补齐子抽屉与浮层返回优先级"
-      ]
-    },
-    {
-      "version": "2.0.215",
-      "build": 215,
-      "date": "2026.12.22",
-      "title": "修复逛商店 / 开包时偶发闪回主页",
-      "notes": [
-        "定位到 iOS 在内存吃紧时会回收游戏网页进程并整页重载回主页：本次大幅降低商店与开包的峰值内存，并新增异常重载自动识别与省内存保护。",
-        "商店看板娘改为只抽显存安全的模型",
-        "卡包特效试玩不再与看板娘叠加占用显存",
-        "新增异常重载识别与省内存模式"
       ]
     }
   ],
