@@ -1,33 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.227",
-  "build": 227,
-  "shellVersion": "20261229v227",
+  "version": "2.0.228",
+  "build": 228,
+  "shellVersion": "20261229v228",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-29",
-  "title": "全站手机通知升级为「连续双发提醒」（同一条通知间隔 3 秒连响 2 下）",
+  "title": "道馆挑战手机端原生单手交互大重构 + 人物出场/投球动作 + 全模型朝向修复",
   "notes": [
-    "以后所有手机锁屏/横幅提醒都会自动连续发送 2 次（间隔 3 秒清脆连响两下），让你一眼听出是宝可梦MO提醒而不是垃圾短信；全覆盖倒计时结束、伴灵敲屏、远征凯旋、免费卡包满格、拍卖成交、每日签到/得卡、自律定时打卡与高赌注契约验收。",
-    "全部本地通知自动双发（间隔 3 秒连响两下）"
+    "彻底重写道馆挑战手机端交互体验：废除拥挤的 8 格无文字底栏与难按的桌面浮窗，全面升级为苹果原生 5-Tab 图文底栏、城镇设施大厅、一屏零滚动战场 + 上拉出没/树果抽屉、0.3 秒点击直换电脑箱与全弹窗下滑关闭；同步补齐主角与馆主全套出场/投球/欢呼/退场像素动作，并逐格校对修复全量 813 精灵与 147 位训练家模型朝向！",
+    "道馆挑战手机端全面重构：5 栏图文底栏、城镇大厅与零滚动主战场",
+    "队伍 0.3 秒点击直换 + 零露边吸顶 + 地图/详情统一原生 Bottom Sheet",
+    "补全人物大比例与出场/投球/欢呼/退场动作 + 全量 813 精灵与训练家朝向修复"
   ],
-  "sizeBytes": 7355271,
-  "sha256": "6126ba988961039aacbb90523805b8cc06b81ed4b156b0948dc0523f9d779010",
+  "sizeBytes": 7519570,
+  "sha256": "3c0d32f52061241d1c2bece056c4ba341a29673108aa018348afa9791390dc90",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.227/packages/mo-hot-2.0.227.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.227.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.227/mo-hot-2.0.227.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.228/packages/mo-hot-2.0.228.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.228/packages/mo-hot-2.0.228.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.228/packages/mo-hot-2.0.228.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.228/packages/mo-hot-2.0.228.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.228/packages/mo-hot-2.0.228.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.228/packages/mo-hot-2.0.228.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.228/mo-hot-2.0.228.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.228/mo-hot-2.0.228.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.228/mo-hot-2.0.228.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.228/mo-hot-2.0.228.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.228/mo-hot-2.0.228.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.228/mo-hot-2.0.228.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.228.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.228/mo-hot-2.0.228.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3546,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.228",
+      "build": 228,
+      "date": "2026.12.29",
+      "title": "道馆挑战手机端原生单手交互大重构 + 人物出场/投球动作 + 全模型朝向修复",
+      "notes": [
+        "彻底重写道馆挑战手机端交互体验：废除拥挤的 8 格无文字底栏与难按的桌面浮窗，全面升级为苹果原生 5-Tab 图文底栏、城镇设施大厅、一屏零滚动战场 + 上拉出没/树果抽屉、0.3 秒点击直换电脑箱与全弹窗下滑关闭；同步补齐主角与馆主全套出场/投球/欢呼/退场像素动作，并逐格校对修复全量 813 精灵与 147 位训练家模型朝向！",
+        "道馆挑战手机端全面重构：5 栏图文底栏、城镇大厅与零滚动主战场",
+        "队伍 0.3 秒点击直换 + 零露边吸顶 + 地图/详情统一原生 Bottom Sheet",
+        "补全人物大比例与出场/投球/欢呼/退场动作 + 全量 813 精灵与训练家朝向修复"
+      ]
+    },
+    {
       "version": "2.0.227",
       "build": 227,
       "date": "2026.12.29",
@@ -3666,17 +3680,6 @@
         "修复转运军团因普通角色池缺乏 UR/SHINY 与开局顺序固定，导致一直抽到玩家仅有的一两只原生闪光（如光辉水箭龟）的问题。",
         "★闪・百搭与 UR 召唤面向本局全池随机",
         "新开局前排坦克与远程输出随机轮换"
-      ]
-    },
-    {
-      "version": "2.0.216",
-      "build": 216,
-      "date": "2026.12.23",
-      "title": "彻底修复下滑回看列表时误关界面退回主页",
-      "notes": [
-        "修复各半屏抽屉与弹窗内上滑浏览后下拉回看时误触发关闭、甚至跳过子抽屉直接退回主页的手势问题。",
-        "列表/网格内下滑永远只负责滚动回看",
-        "补齐子抽屉与浮层返回优先级"
       ]
     }
   ],
