@@ -1,34 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.225",
-  "build": 225,
-  "shellVersion": "20261229v225",
+  "version": "2.0.226",
+  "build": 226,
+  "shellVersion": "20261229v226",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-29",
-  "title": "道馆挑战 · 全面修复新地区选御三家跨区串怪，还原官方原版独立开荒隔离",
+  "title": "对齐官方原版六区独立电脑箱（通关「卡洛斯联盟」前严格分箱）+ 修复热更新旧缓存截胡",
   "notes": [
-    "彻底修复进入城都/丰缘/神奥/合众/卡洛斯等新地区挑选御三家时，上个地区旧队伍、全局预设阵容及提前在狩猎区/化石/孵蛋/世界首领囤的宝可梦串入新地区的问题；原有宝可梦全部无损暂存，通关本地区联盟后完整回归。",
-    "切入新地区立即停旧战、清旧队并防误关选御三家弹窗",
-    "队伍页、5 套预设与电脑箱全面接入地区隔离校验"
+    "严格对齐官方 Poké\\",
+    "六大地区彻底分箱，通关「卡洛斯联盟」后统一跨区互通",
+    "多节点热更探测增加 1.2s 保鲜择优窗口，杜绝抓到旧版缓存"
   ],
-  "sizeBytes": 7350683,
-  "sha256": "f4cf98282494d8403408ccb0a07c7ef8f2db896c3d89061534cd79311b9811c0",
+  "sizeBytes": 7352998,
+  "sha256": "2f74ba31bfcbb31e331da30a87e31eddd0d82de2363a6105b4499d205cec6397",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.225/packages/mo-hot-2.0.225.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.225/packages/mo-hot-2.0.225.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.225/packages/mo-hot-2.0.225.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.225/packages/mo-hot-2.0.225.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.225/packages/mo-hot-2.0.225.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.225/packages/mo-hot-2.0.225.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.225/mo-hot-2.0.225.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.225/mo-hot-2.0.225.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.225/mo-hot-2.0.225.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.225/mo-hot-2.0.225.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.225/mo-hot-2.0.225.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.225/mo-hot-2.0.225.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.225.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.225/mo-hot-2.0.225.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.226/packages/mo-hot-2.0.226.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.226.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.226/mo-hot-2.0.226.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3547,6 +3547,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.226",
+      "build": 226,
+      "date": "2026.12.29",
+      "title": "对齐官方原版六区独立电脑箱（通关「卡洛斯联盟」前严格分箱）+ 修复热更新旧缓存截胡",
+      "notes": [
+        "严格对齐官方 Poké\\",
+        "六大地区彻底分箱，通关「卡洛斯联盟」后统一跨区互通",
+        "多节点热更探测增加 1.2s 保鲜择优窗口，杜绝抓到旧版缓存"
+      ]
+    },
+    {
       "version": "2.0.225",
       "build": 225,
       "date": "2026.12.29",
@@ -3669,17 +3680,6 @@
         "商店看板娘改为只抽显存安全的模型",
         "卡包特效试玩不再与看板娘叠加占用显存",
         "新增异常重载识别与省内存模式"
-      ]
-    },
-    {
-      "version": "2.0.214",
-      "build": 214,
-      "date": "2026.12.22",
-      "title": "修复个人资料「自选启动轮播主题」预览挤压看不清 + 新增原比例放大预览",
-      "notes": [
-        "彻底修复个人资料自选主题抽屉内缩略图被压扁、人物只露头顶与底部标题被裁半的问题；升级为高比例竖版清晰卡片，并新增右下角放大按钮一键查看完整原图。",
-        "修复自选启动轮播主题预览挤压与标题裁切",
-        "新增一键原比例高清放大预览"
       ]
     }
   ],
