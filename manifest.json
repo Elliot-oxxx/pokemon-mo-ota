@@ -1,35 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.223",
-  "build": 223,
-  "shellVersion": "20261227v223",
+  "version": "2.0.224",
+  "build": 224,
+  "shellVersion": "20261229v224",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-27",
-  "title": "全量补齐 7 项断链修复 + 5 大官方原版高阶玩法（阿尔宙斯石板与捕捉期 / 地下晶洞与独立队 / 对战塔周榜）",
+  "date": "2026-12-29",
+  "title": "全站日切与周切时间统一调整为凌晨 00:00 整（午夜 12 点准时刷新）",
   "notes": [
-    "一次性打通详情页放生、培育屋第 5 槽、弹珠台头奖领取、待机自动护眼、6 件重要道具发放、战斗形态真实属性/种族值与手机全控件直触防抖；同步补齐阿尔宙斯 24h 捕捉期与 17 块石板装备、地下通道晶洞敲开/独立队/一键合宝石、对战塔守关预告与周榜/BP 高阶商店、周二传说超级战与宝可梦中心回血演出。",
-    "7 项底层断链与手机触控死角一次补齐",
-    "阿尔宙斯 24 小时捕捉窗口 + 17 石板装备 + 地下晶洞/独立队/一键合宝石",
-    "对战塔 F80/150/200 守关预告 + 周榜 + 高阶 BP 商店 + 7 日轮换活动与宝可梦中心演出"
+    "应需求将全站每日与每周刷新时间从凌晨 04:00 彻底改为凌晨 00:00 整，覆盖每日规划、免费补给、商店特惠与沙漏限购、契约挑战、得卡挑战、伴灵探索、卡牌重铸、星牌访客、玩家卡市、每周挑战与周一自律周考；切回 App 前台也会在过零点后立刻刷新。",
+    "全站每日与每周刷新正式切至凌晨 00:00 整",
+    "切回前台零延迟跨日刷新 + 睡前足迹回顾提前至 23:00"
   ],
-  "sizeBytes": 7337305,
-  "sha256": "e43f1a75aac7469b04a80c633611dc815395a66dd92d9c6db3e4a701d5554317",
+  "sizeBytes": 7339432,
+  "sha256": "15a44a1945872557520fdb333376f23ca3032f718f7d5cbc32fdb5e2c68e2d1d",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.223/packages/mo-hot-2.0.223.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.223/packages/mo-hot-2.0.223.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.223/packages/mo-hot-2.0.223.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.223/packages/mo-hot-2.0.223.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.223/packages/mo-hot-2.0.223.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.223/packages/mo-hot-2.0.223.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.223/mo-hot-2.0.223.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.223/mo-hot-2.0.223.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.223/mo-hot-2.0.223.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.223/mo-hot-2.0.223.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.223/mo-hot-2.0.223.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.223/mo-hot-2.0.223.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.223.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.223/mo-hot-2.0.223.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.224/packages/mo-hot-2.0.224.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.224/packages/mo-hot-2.0.224.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.224/packages/mo-hot-2.0.224.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.224/packages/mo-hot-2.0.224.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.224/packages/mo-hot-2.0.224.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.224/packages/mo-hot-2.0.224.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.224/mo-hot-2.0.224.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.224/mo-hot-2.0.224.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.224/mo-hot-2.0.224.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.224/mo-hot-2.0.224.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.224/mo-hot-2.0.224.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.224/mo-hot-2.0.224.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.224.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.224/mo-hot-2.0.224.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3547,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.224",
+      "build": 224,
+      "date": "2026.12.29",
+      "title": "全站日切与周切时间统一调整为凌晨 00:00 整（午夜 12 点准时刷新）",
+      "notes": [
+        "应需求将全站每日与每周刷新时间从凌晨 04:00 彻底改为凌晨 00:00 整，覆盖每日规划、免费补给、商店特惠与沙漏限购、契约挑战、得卡挑战、伴灵探索、卡牌重铸、星牌访客、玩家卡市、每周挑战与周一自律周考；切回 App 前台也会在过零点后立刻刷新。",
+        "全站每日与每周刷新正式切至凌晨 00:00 整",
+        "切回前台零延迟跨日刷新 + 睡前足迹回顾提前至 23:00"
+      ]
+    },
+    {
       "version": "2.0.223",
       "build": 223,
       "date": "2026.12.27",
@@ -3670,18 +3680,6 @@
         "修复 v2.0.212 中 static_data_p2 重复提示更新的循环问题，并将 461 套新主题数据直接并入轻量核心包；全面重构国内多运营商直连 CDN 与 6 路有效 SSL 加速节点，自家 Wi-Fi / 4G / 5G 免代理也能稳定更新！",
         "彻底根治 static_data_p2 重复弹出更新提示",
         "升级全网络免代理更新通道（支持自家 Wi-Fi / 4G / 5G）"
-      ]
-    },
-    {
-      "version": "2.0.212",
-      "build": 212,
-      "date": "2026.12.19",
-      "title": "461 套全新无水印超清动态主题上线 + 下线 179 套旧版绯色回响水印主题",
-      "notes": [
-        "全面下线 179 套旧版《绯色回响》水印动态主题，重磅替换为 461 套无水印超清可交互动态主题（蔚蓝档案 266 + 少女前线 70 + 七大罪 55 + 冻京Necro 41 + 重返未来1999 20 + 棕色尘埃2 8 + 妮姬 1），同步升级双轨互动与防双眨眼修复！",
-        "461 套无水印超清可交互动态主题全量入库",
-        "彻底移除 179 套旧版《绯色回响》水印主题并安全回退存档",
-        "蔚蓝档案原版双轨互动 + 重返未来1999 眨眼与居中取景精修"
       ]
     }
   ],
