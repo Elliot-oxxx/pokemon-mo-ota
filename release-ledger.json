@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T10:02:24.428Z",
-  "lastVersion": "2.0.228",
-  "lastBuild": 228,
+  "updatedAt": "2026-12-29T15:42:34.743Z",
+  "lastVersion": "2.0.229",
+  "lastBuild": 229,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -86,6 +86,7 @@
     "data/pokecatch_dex_2to6.js",
     "data/pokecatch_metrics_721.js",
     "data/pokecatch_regions.js",
+    "data/pokecatch_v2_systems.js",
     "data/pokemon/available_models.json",
     "data/pokemon/cards_bundle.js",
     "data/pokemon/pokedex_full.js",
