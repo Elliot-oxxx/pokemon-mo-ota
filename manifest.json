@@ -1,33 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.233",
-  "build": 233,
-  "shellVersion": "20261230v233",
+  "version": "2.0.234",
+  "build": 234,
+  "shellVersion": "20261230v234",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-30",
-  "title": "修复游戏城奖品商店已兑换仍显示红点的问题",
+  "title": "全面封堵训练家交换（大厅+挂单）白嫖漏洞 + 顺手修复全系统 5 处隐患",
   "notes": [
-    "修正玉虹市彩虹游戏城及各地区奖品商店的已收录标记样式：彻底移除容易误解为未读提示的左上角小红点，改为清晰的绿色「✓ 已拥有」徽章与收集进度统计！",
-    "移除奖品卡片左上角红点，已拥有宝可梦清晰展示「✓ 已拥有」"
+    "彻底重写训练家交换校验与挂单防白嫖机制：大厅严格 1 对 1 匹配对方指定宝可梦、「我的挂单」改为同阶同进化段且仅限已解锁进度 + 真实市场撮合周期与托管锁，并顺手排查修复狩猎跳关、好友刷礼物、商店门槛、放生软锁与午夜 0 点自动刷新！",
+    "严格校验对方要求的指定宝可梦 + 官方每日限额与付费调货刷新",
+    "彻底修复「我的挂单 12 秒随便选直接白拿」的重大漏洞",
+    "顺手修复 5 处隐藏逻辑与防刷漏洞"
   ],
-  "sizeBytes": 7599416,
-  "sha256": "cede9a29124b71a08ffc53133946995ffd8cc4a1cde2c9ce0d6abdff73901151",
+  "sizeBytes": 7622697,
+  "sha256": "a77416299e7978f65e752c62023defc92390fa311b92ad452210671a453c620c",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.233/packages/mo-hot-2.0.233.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.233/packages/mo-hot-2.0.233.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.233/packages/mo-hot-2.0.233.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.233/packages/mo-hot-2.0.233.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.233/packages/mo-hot-2.0.233.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.233/packages/mo-hot-2.0.233.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.233/mo-hot-2.0.233.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.233/mo-hot-2.0.233.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.233/mo-hot-2.0.233.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.233/mo-hot-2.0.233.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.233/mo-hot-2.0.233.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.233/mo-hot-2.0.233.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.233.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.233/mo-hot-2.0.233.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.234.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3546,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.234",
+      "build": 234,
+      "date": "2026.12.30",
+      "title": "全面封堵训练家交换（大厅+挂单）白嫖漏洞 + 顺手修复全系统 5 处隐患",
+      "notes": [
+        "彻底重写训练家交换校验与挂单防白嫖机制：大厅严格 1 对 1 匹配对方指定宝可梦、「我的挂单」改为同阶同进化段且仅限已解锁进度 + 真实市场撮合周期与托管锁，并顺手排查修复狩猎跳关、好友刷礼物、商店门槛、放生软锁与午夜 0 点自动刷新！",
+        "严格校验对方要求的指定宝可梦 + 官方每日限额与付费调货刷新",
+        "彻底修复「我的挂单 12 秒随便选直接白拿」的重大漏洞",
+        "顺手修复 5 处隐藏逻辑与防刷漏洞"
+      ]
+    },
+    {
       "version": "2.0.233",
       "build": 233,
       "date": "2026.12.30",
@@ -3667,18 +3681,6 @@
         "7 项底层断链与手机触控死角一次补齐",
         "阿尔宙斯 24 小时捕捉窗口 + 17 石板装备 + 地下晶洞/独立队/一键合宝石",
         "对战塔 F80/150/200 守关预告 + 周榜 + 高阶 BP 商店 + 7 日轮换活动与宝可梦中心演出"
-      ]
-    },
-    {
-      "version": "2.0.222",
-      "build": 222,
-      "date": "2026.12.26",
-      "title": "重构人物与 Mega 宝可梦体格比例 + 全部关闭/小按钮一点即中 + 对战塔/地下/世界首领全面补全",
-      "notes": [
-        "对照原版画面拉大训练家身高与 Mega 喷火龙 X/Y 等大体型宝可梦比例；全局扩大小按钮与弹窗关闭 ✕ 触控热区并防吞点击；同时新增独立「对战塔」入口，彻底修复地下通道、世界首领与活动副本进去空白或无反馈的问题。",
-        "训练家常驻身侧 + Mega 喷火龙 X/Y 霸气等比放大",
-        "弹窗右上角 ✕ 与全部小图标按钮扩热区 + 防抖一点即中",
-        "独立「对战塔」专页 + 地下通道/世界首领全景重构与无闪烁实况战斗"
       ]
     }
   ],
