@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.234",
-  "build": 234,
-  "shellVersion": "20261230v234",
+  "version": "2.0.235",
+  "build": 235,
+  "shellVersion": "20261230v235",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-30",
-  "title": "全面封堵训练家交换（大厅+挂单）白嫖漏洞 + 顺手修复全系统 5 处隐患",
+  "title": "彻底修复 iOS 后台挂机无推图进度 + 天气系统 100% 对齐网页原版规则",
   "notes": [
-    "彻底重写训练家交换校验与挂单防白嫖机制：大厅严格 1 对 1 匹配对方指定宝可梦、「我的挂单」改为同阶同进化段且仅限已解锁进度 + 真实市场撮合周期与托管锁，并顺手排查修复狩猎跳关、好友刷礼物、商店门槛、放生软锁与午夜 0 点自动刷新！",
-    "严格校验对方要求的指定宝可梦 + 官方每日限额与付费调货刷新",
-    "彻底修复「我的挂单 12 秒随便选直接白拿」的重大漏洞",
-    "顺手修复 5 处隐藏逻辑与防刷漏洞"
+    "解决「半天打开 App 道馆挑战几乎没进度」的两大根本原因：补全 iOS 切后台冻结唤醒结算与离线真实推图打道馆引擎；同时将天气时段、出没倍率、室内豁免与 8 种天气战斗加成完整对齐官方 Poké\\",
+    "修复 iOS 后台挂机被吞时长 + 离线不再原地空转，真正自动推图拿徽章！",
+    "时段、触发率、地区限制与室内/道馆豁免 100% 对齐官方原版",
+    "8 大天气野生出没倍率与招式伤害修正全部实装，修正预报 UI"
   ],
-  "sizeBytes": 7622697,
-  "sha256": "a77416299e7978f65e752c62023defc92390fa311b92ad452210671a453c620c",
+  "sizeBytes": 7646848,
+  "sha256": "e5387fd339ea33c7d1dae9f9f2757e700c3ee0db1bd4c054c1eea610329cf42f",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.234/packages/mo-hot-2.0.234.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.234.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.234/mo-hot-2.0.234.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.235/packages/mo-hot-2.0.235.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.235/packages/mo-hot-2.0.235.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.235/packages/mo-hot-2.0.235.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.235/packages/mo-hot-2.0.235.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.235/packages/mo-hot-2.0.235.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.235/packages/mo-hot-2.0.235.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.235/mo-hot-2.0.235.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.235/mo-hot-2.0.235.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.235/mo-hot-2.0.235.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.235/mo-hot-2.0.235.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.235/mo-hot-2.0.235.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.235/mo-hot-2.0.235.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.235.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.235/mo-hot-2.0.235.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.235",
+      "build": 235,
+      "date": "2026.12.30",
+      "title": "彻底修复 iOS 后台挂机无推图进度 + 天气系统 100% 对齐网页原版规则",
+      "notes": [
+        "解决「半天打开 App 道馆挑战几乎没进度」的两大根本原因：补全 iOS 切后台冻结唤醒结算与离线真实推图打道馆引擎；同时将天气时段、出没倍率、室内豁免与 8 种天气战斗加成完整对齐官方 Poké\\",
+        "修复 iOS 后台挂机被吞时长 + 离线不再原地空转，真正自动推图拿徽章！",
+        "时段、触发率、地区限制与室内/道馆豁免 100% 对齐官方原版",
+        "8 大天气野生出没倍率与招式伤害修正全部实装，修正预报 UI"
+      ]
+    },
+    {
       "version": "2.0.234",
       "build": 234,
       "date": "2026.12.30",
@@ -3669,18 +3681,6 @@
         "应需求将全站每日与每周刷新时间从凌晨 04:00 彻底改为凌晨 00:00 整，覆盖每日规划、免费补给、商店特惠与沙漏限购、契约挑战、得卡挑战、伴灵探索、卡牌重铸、星牌访客、玩家卡市、每周挑战与周一自律周考；切回 App 前台也会在过零点后立刻刷新。",
         "全站每日与每周刷新正式切至凌晨 00:00 整",
         "切回前台零延迟跨日刷新 + 睡前足迹回顾提前至 23:00"
-      ]
-    },
-    {
-      "version": "2.0.223",
-      "build": 223,
-      "date": "2026.12.27",
-      "title": "全量补齐 7 项断链修复 + 5 大官方原版高阶玩法（阿尔宙斯石板与捕捉期 / 地下晶洞与独立队 / 对战塔周榜）",
-      "notes": [
-        "一次性打通详情页放生、培育屋第 5 槽、弹珠台头奖领取、待机自动护眼、6 件重要道具发放、战斗形态真实属性/种族值与手机全控件直触防抖；同步补齐阿尔宙斯 24h 捕捉期与 17 块石板装备、地下通道晶洞敲开/独立队/一键合宝石、对战塔守关预告与周榜/BP 高阶商店、周二传说超级战与宝可梦中心回血演出。",
-        "7 项底层断链与手机触控死角一次补齐",
-        "阿尔宙斯 24 小时捕捉窗口 + 17 石板装备 + 地下晶洞/独立队/一键合宝石",
-        "对战塔 F80/150/200 守关预告 + 周榜 + 高阶 BP 商店 + 7 日轮换活动与宝可梦中心演出"
       ]
     }
   ],
