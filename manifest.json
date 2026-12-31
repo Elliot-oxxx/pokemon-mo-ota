@@ -1,35 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.236",
-  "build": 236,
-  "shellVersion": "20261230v236",
+  "version": "2.0.237",
+  "build": 237,
+  "shellVersion": "20261231v237",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-30",
-  "title": "彻底修复进化家族排序错乱 & 分支树显示 + 秘境解锁精确列出「差哪一只」",
+  "date": "2026-12-31",
+  "title": "精英秘境异色传说概率大幅平衡下调 + 异常异色超梦一次性审计回收",
   "notes": [
-    "根治「给皮卡丘/皮皮/胖丁喂糖到100级无法进化、用进化石好像跳过了第二阶段」的进化链错位 Bug，同时让所有传说秘境解锁条件直接列出缺哪一只与精确获取途径！",
-    "修复 16 组幼年形态被错排到「第二阶段」+ 11 组分支进化被画成串联直线的 Bug",
-    "新增「已达等级立即进化」按钮，Lv.100 也能一键触发升级进化",
-    "传说秘境解锁条件全透明：直接列出「差哪几只」+ 点击直达获取攻略"
+    "修正旧版精英模式（Elite I–V）秘境传说异色概率异常偏高（2%–10%）的数值失衡问题，下调 20–30 倍回归正统稀缺手感，并对更新前因该漏洞异常产出的异色超梦执行一次性审计回收！",
+    "精英 I–V 秘境传说异色概率大幅下调 20–30 倍（封顶 1%）",
+    "对更新前异常产出的精英异色超梦执行一次性回收清理"
   ],
-  "sizeBytes": 7673246,
-  "sha256": "908fc40f285de6a1c2a4771600e7d3b3d9e70797b0e911527e6609f8c892aee2",
+  "sizeBytes": 7681639,
+  "sha256": "e2472c97a15aaf9d7e0a8f31499cff02f7c6d56a094a8c090e0e57af4b04c3ad",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.236/packages/mo-hot-2.0.236.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.236/packages/mo-hot-2.0.236.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.236/packages/mo-hot-2.0.236.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.236/packages/mo-hot-2.0.236.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.236/packages/mo-hot-2.0.236.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.236/packages/mo-hot-2.0.236.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.236/mo-hot-2.0.236.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.236/mo-hot-2.0.236.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.236/mo-hot-2.0.236.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.236/mo-hot-2.0.236.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.236/mo-hot-2.0.236.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.236/mo-hot-2.0.236.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.236.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.236/mo-hot-2.0.236.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.237.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3547,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.237",
+      "build": 237,
+      "date": "2026.12.30",
+      "title": "精英秘境异色传说概率大幅平衡下调 + 异常异色超梦一次性审计回收",
+      "notes": [
+        "修正旧版精英模式（Elite I–V）秘境传说异色概率异常偏高（2%–10%）的数值失衡问题，下调 20–30 倍回归正统稀缺手感，并对更新前因该漏洞异常产出的异色超梦执行一次性审计回收！",
+        "精英 I–V 秘境传说异色概率大幅下调 20–30 倍（封顶 1%）",
+        "对更新前异常产出的精英异色超梦执行一次性回收清理"
+      ]
+    },
+    {
       "version": "2.0.236",
       "build": 236,
       "date": "2026.12.30",
@@ -3671,17 +3681,6 @@
         "严格对齐官方 Poké\\",
         "六大地区彻底分箱，通关「卡洛斯联盟」后统一跨区互通",
         "多节点热更探测增加 1.2s 保鲜择优窗口，杜绝抓到旧版缓存"
-      ]
-    },
-    {
-      "version": "2.0.225",
-      "build": 225,
-      "date": "2026.12.29",
-      "title": "道馆挑战 · 全面修复新地区选御三家跨区串怪，还原官方原版独立开荒隔离",
-      "notes": [
-        "彻底修复进入城都/丰缘/神奥/合众/卡洛斯等新地区挑选御三家时，上个地区旧队伍、全局预设阵容及提前在狩猎区/化石/孵蛋/世界首领囤的宝可梦串入新地区的问题；原有宝可梦全部无损暂存，通关本地区联盟后完整回归。",
-        "切入新地区立即停旧战、清旧队并防误关选御三家弹窗",
-        "队伍页、5 套预设与电脑箱全面接入地区隔离校验"
       ]
     }
   ],
