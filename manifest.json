@@ -1,34 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.237",
-  "build": 237,
-  "shellVersion": "20261231v237",
+  "version": "2.0.238",
+  "build": 238,
+  "shellVersion": "20261231v238",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2026-12-31",
-  "title": "精英秘境异色传说概率大幅平衡下调 + 异常异色超梦一次性审计回收",
+  "title": "道馆挑战跨地区机制 100% 对齐官方原版：逐区通关联盟即互通 + 开荒独立钱包/背包通关合并！",
   "notes": [
-    "修正旧版精英模式（Elite I–V）秘境传说异色概率异常偏高（2%–10%）的数值失衡问题，下调 20–30 倍回归正统稀缺手感，并对更新前因该漏洞异常产出的异色超梦执行一次性审计回收！",
-    "精英 I–V 秘境传说异色概率大幅下调 20–30 倍（封顶 1%）",
-    "对更新前异常产出的精英异色超梦执行一次性回收清理"
+    "对照官方 Poké\\",
+    "每通关该地区宝可梦联盟，立即与所有已通关地区打通互通（不再等到卡洛斯！）",
+    "新地区开荒期启用独立钱包（3,000 ₽）与独立背包，通关联盟后自动相加合并",
+    "开荒期图鉴聚焦本地区展示 + 离线通关联盟同步触发合流"
   ],
-  "sizeBytes": 7681639,
-  "sha256": "e2472c97a15aaf9d7e0a8f31499cff02f7c6d56a094a8c090e0e57af4b04c3ad",
+  "sizeBytes": 7701295,
+  "sha256": "851ab3d0e03063eb31cb936ccd6dab6791dc8e2083d09da9c9d5d92b5c39c023",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.237/packages/mo-hot-2.0.237.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.237.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.237/mo-hot-2.0.237.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.238/packages/mo-hot-2.0.238.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.238/packages/mo-hot-2.0.238.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.238/packages/mo-hot-2.0.238.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.238/packages/mo-hot-2.0.238.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.238/packages/mo-hot-2.0.238.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.238/packages/mo-hot-2.0.238.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.238/mo-hot-2.0.238.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.238/mo-hot-2.0.238.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.238/mo-hot-2.0.238.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.238/mo-hot-2.0.238.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.238/mo-hot-2.0.238.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.238/mo-hot-2.0.238.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.238.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.238/mo-hot-2.0.238.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3547,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.238",
+      "build": 238,
+      "date": "2026.12.31",
+      "title": "道馆挑战跨地区机制 100% 对齐官方原版：逐区通关联盟即互通 + 开荒独立钱包/背包通关合并！",
+      "notes": [
+        "对照官方 Poké\\",
+        "每通关该地区宝可梦联盟，立即与所有已通关地区打通互通（不再等到卡洛斯！）",
+        "新地区开荒期启用独立钱包（3,000 ₽）与独立背包，通关联盟后自动相加合并",
+        "开荒期图鉴聚焦本地区展示 + 离线通关联盟同步触发合流"
+      ]
+    },
+    {
       "version": "2.0.237",
       "build": 237,
       "date": "2026.12.30",
@@ -3670,17 +3683,6 @@
       "notes": [
         "以后所有手机锁屏/横幅提醒都会自动连续发送 2 次（间隔 3 秒清脆连响两下），让你一眼听出是宝可梦MO提醒而不是垃圾短信；全覆盖倒计时结束、伴灵敲屏、远征凯旋、免费卡包满格、拍卖成交、每日签到/得卡、自律定时打卡与高赌注契约验收。",
         "全部本地通知自动双发（间隔 3 秒连响两下）"
-      ]
-    },
-    {
-      "version": "2.0.226",
-      "build": 226,
-      "date": "2026.12.29",
-      "title": "对齐官方原版六区独立电脑箱（通关「卡洛斯联盟」前严格分箱）+ 修复热更新旧缓存截胡",
-      "notes": [
-        "严格对齐官方 Poké\\",
-        "六大地区彻底分箱，通关「卡洛斯联盟」后统一跨区互通",
-        "多节点热更探测增加 1.2s 保鲜择优窗口，杜绝抓到旧版缓存"
       ]
     }
   ],
