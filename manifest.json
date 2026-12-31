@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.239",
-  "build": 239,
-  "shellVersion": "20261231v239",
+  "version": "2.0.240",
+  "build": 240,
+  "shellVersion": "20270101v240",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2026-12-31",
-  "title": "道馆挑战八大系统全面 1:1 对齐官方 v0.6.401 + 双人版（2P）资源闭环重做！",
+  "date": "2027-01-01",
+  "title": "双人零配置自动互加好友上线！免填代码实时直连 + 真实双人宝可梦通信交换！",
   "notes": [
-    "逐项对照官方原版 Poké\\",
-    "友好商店回归纯原版（仅售经验糖果与已发现进化道具）+ 树果/方块全闭环",
-    "培育屋升级官方 Lv.1–8 等级制 + 专属支援槽（老档槽位零损失保留）",
-    "游戏城弹珠台 25k/50k 异色多边兽里程碑 + 对战塔 12 位开拓头脑与每周 3 枚异色蛋"
+    "已为你们两人内置专属云端双人频道（国内直连免代理）：双方更新后各自打开一次「道馆挑战」即可自动互为搭档好友，无需再复制粘贴任何同步码，立刻开启双人实时换宠、互赠礼物与主力借用！",
+    "免配置云端自动互加双人搭档好友（WSS 实时推送 + HTTPS 443 离线兜底）",
+    "「通信交换站 → 🤝 搭档直换」真实双人宝可梦实时交换（含全部 20 种通信进化）",
+    "双人每日礼物实时投递收件箱 + 城镇红点提醒"
   ],
-  "sizeBytes": 7893963,
-  "sha256": "a90a3a5ff4978ebf7eb11414e03f00bc58024c11e0e04b2bad23e4085089f863",
+  "sizeBytes": 7929971,
+  "sha256": "056c1d994c153ccf94f8222f36dcae4b7cc8b96a0a1c238b7561da076dd2e6c4",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.239/packages/mo-hot-2.0.239.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.239/packages/mo-hot-2.0.239.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.239/packages/mo-hot-2.0.239.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.239/packages/mo-hot-2.0.239.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.239/packages/mo-hot-2.0.239.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.239/packages/mo-hot-2.0.239.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.239/mo-hot-2.0.239.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.239/mo-hot-2.0.239.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.239/mo-hot-2.0.239.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.239/mo-hot-2.0.239.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.239/mo-hot-2.0.239.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.239/mo-hot-2.0.239.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.239.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.239/mo-hot-2.0.239.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.240/packages/mo-hot-2.0.240.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.240/packages/mo-hot-2.0.240.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.240/packages/mo-hot-2.0.240.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.240/packages/mo-hot-2.0.240.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.240/packages/mo-hot-2.0.240.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.240/packages/mo-hot-2.0.240.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.240/mo-hot-2.0.240.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.240/mo-hot-2.0.240.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.240/mo-hot-2.0.240.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.240/mo-hot-2.0.240.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.240/mo-hot-2.0.240.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.240/mo-hot-2.0.240.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.240.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.240/mo-hot-2.0.240.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.240",
+      "build": 240,
+      "date": "2026.12.31",
+      "title": "双人零配置自动互加好友上线！免填代码实时直连 + 真实双人宝可梦通信交换！",
+      "notes": [
+        "已为你们两人内置专属云端双人频道（国内直连免代理）：双方更新后各自打开一次「道馆挑战」即可自动互为搭档好友，无需再复制粘贴任何同步码，立刻开启双人实时换宠、互赠礼物与主力借用！",
+        "免配置云端自动互加双人搭档好友（WSS 实时推送 + HTTPS 443 离线兜底）",
+        "「通信交换站 → 🤝 搭档直换」真实双人宝可梦实时交换（含全部 20 种通信进化）",
+        "双人每日礼物实时投递收件箱 + 城镇红点提醒"
+      ]
+    },
+    {
       "version": "2.0.239",
       "build": 239,
       "date": "2026.12.31",
@@ -3673,18 +3685,6 @@
         "狩猎连锁热度条 + 三阶稀缺闪光 + 异色防逃必中演出",
         "10 大队伍羁绊共鸣 + 24 专属特性 + 14 携带道具 + 军师一键诊断",
         "训练家「羁绊爆发」主动技 + 每日 3 项黄金悬赏 + 6 小时超级石雷达"
-      ]
-    },
-    {
-      "version": "2.0.228",
-      "build": 228,
-      "date": "2026.12.29",
-      "title": "道馆挑战手机端原生单手交互大重构 + 人物出场/投球动作 + 全模型朝向修复",
-      "notes": [
-        "彻底重写道馆挑战手机端交互体验：废除拥挤的 8 格无文字底栏与难按的桌面浮窗，全面升级为苹果原生 5-Tab 图文底栏、城镇设施大厅、一屏零滚动战场 + 上拉出没/树果抽屉、0.3 秒点击直换电脑箱与全弹窗下滑关闭；同步补齐主角与馆主全套出场/投球/欢呼/退场像素动作，并逐格校对修复全量 813 精灵与 147 位训练家模型朝向！",
-        "道馆挑战手机端全面重构：5 栏图文底栏、城镇大厅与零滚动主战场",
-        "队伍 0.3 秒点击直换 + 零露边吸顶 + 地图/详情统一原生 Bottom Sheet",
-        "补全人物大比例与出场/投球/欢呼/退场动作 + 全量 813 精灵与训练家朝向修复"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T09:47:21.235Z",
-  "lastVersion": "2.0.239",
-  "lastBuild": 239,
+  "updatedAt": "2026-12-31T16:03:09.946Z",
+  "lastVersion": "2.0.240",
+  "lastBuild": 240,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -160,6 +160,7 @@
     "src/patch-notes.js",
     "src/perf-scheduler.js",
     "src/perfect10-systems.js",
+    "src/pokecatch-coop.js",
     "src/pokecatch-core.js",
     "src/pokecatch-ui.js",
     "src/ptcg-3d-vfx.js",
