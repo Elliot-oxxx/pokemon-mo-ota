@@ -1,0 +1,16 @@
+img/kanto_px/sprites_forms_shiny/butterfree-gmax.gif
+img/kanto_px/sprites_forms_shiny/charizard-gmax.gif
+img/kanto_px/sprites_forms_shiny/copperajah-gmax.gif
+img/kanto_px/sprites_forms_shiny/duraludon-gmax.gif
+img/kanto_px/sprites_forms_shiny/eevee-gmax.gif
+img/kanto_px/sprites_forms_shiny/flapple-gmax.gif
+img/kanto_px/sprites_forms_shiny/garbodor-gmax.gif
+img/kanto_px/sprites_forms_shiny/grimmsnarl-gmax.gif
+img/kanto_px/sprites_forms_shiny/hatterene-gmax.gif
+img/kanto_px/sprites_forms_shiny/inteleon-gmax.gif
+img/kanto_px/sprites_forms_shiny/kingler-gmax.gif
+img/kanto_px/sprites_forms_shiny/lapras-gmax.gif
+img/kanto_px/sprites_forms_shiny/rillaboom-gmax.gif
+img/kanto_px/sprites_forms_shiny/sandaconda-gmax.gif
+img/kanto_px/sprites_forms_shiny/snorlax-gmax.gif
+img/kanto_px/sprites_forms_shiny/urshifu-gmax.gif

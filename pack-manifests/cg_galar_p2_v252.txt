@@ -1,0 +1,6 @@
+video/region_cg/galar/cg_regieleki.mp4
+video/region_cg/galar/cg_calyrex.mp4
+video/region_cg/galar/cg_enamorus.mp4
+img/kanto_px/cg_posters/poster_regieleki.webp
+img/kanto_px/cg_posters/poster_calyrex.webp
+img/kanto_px/cg_posters/poster_enamorus.webp

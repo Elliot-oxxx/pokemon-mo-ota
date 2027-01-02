@@ -1,0 +1,17 @@
+img/kanto_px/sprites_forms_shiny/alcremie-gmax.gif
+img/kanto_px/sprites_forms_shiny/appletun-gmax.gif
+img/kanto_px/sprites_forms_shiny/blastoise-gmax.gif
+img/kanto_px/sprites_forms_shiny/centiskorch-gmax.gif
+img/kanto_px/sprites_forms_shiny/cinderace-gmax.gif
+img/kanto_px/sprites_forms_shiny/coalossal-gmax.gif
+img/kanto_px/sprites_forms_shiny/corviknight-gmax.gif
+img/kanto_px/sprites_forms_shiny/drednaw-gmax.gif
+img/kanto_px/sprites_forms_shiny/gengar-gmax.gif
+img/kanto_px/sprites_forms_shiny/machamp-gmax.gif
+img/kanto_px/sprites_forms_shiny/melmetal-gmax.gif
+img/kanto_px/sprites_forms_shiny/meowth-gmax.gif
+img/kanto_px/sprites_forms_shiny/orbeetle-gmax.gif
+img/kanto_px/sprites_forms_shiny/pikachu-gmax.gif
+img/kanto_px/sprites_forms_shiny/toxtricity-gmax.gif
+img/kanto_px/sprites_forms_shiny/urshifu-rapidstrikegmax.gif
+img/kanto_px/sprites_forms_shiny/venusaur-gmax.gif

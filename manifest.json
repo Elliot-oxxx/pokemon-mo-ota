@@ -1,34 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.251",
-  "build": 251,
-  "shellVersion": "20270102v251",
+  "version": "2.0.252",
+  "build": 252,
+  "shellVersion": "20270102v252",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2027-01-02",
-  "title": "Stage 2 传说秘境全量 CG 影院级重制上线：30 座城都至阿罗拉神兽秘境升级为 1280×720 30fps 动态大片 + 高潮定格海报 + 官方原声叫声！",
+  "title": "第八世代「伽勒尔 & 洗翠地区」资料片上线：#810–#905 全96种、极巨化与32超极巨形态、旷野极巨团体战巢穴、8地区64徽章905图鉴与7座神兽CG！",
   "notes": [
-    "全面完成 Stage 2 传说秘境影院级重制！将城都、丰缘、神奥、合众、卡洛斯、阿罗拉全部 30 座传说神兽出场过场，从模板化过渡升级为各自独立编排的 1280×720 30fps 高清动态 CG 影片、高潮定格海报与官方宝可梦原声叫声演出！",
-    "城都–阿罗拉全 30 座传说秘境升级为独立 1280×720 30fps 动态过场影片",
-    "逐帧同步高潮定格海报与官方原声叫声，过场重播图鉴无缝兼容"
+    "宝可梦MO 第 3 阶段大型资料片实装！开放第 8 地区「伽勒尔 & 洗翠」（#810 敲音猴–#905 眷恋云，19 只伽勒尔形态 + 16 只洗翠形态 + 剑盾/骑乘形态），全自动极巨化与 32 种超极巨化形态、极巨汤调制、1★–5★旷野极巨团体战巢穴与跨区 Lv.100 多王牌借用、7 座伽勒尔/洗翠传说秘境 1280×720 动态 CG，以及 8 地区 64 徽章 905 图鉴训练家卡！",
+    "开放第 8 地区「伽勒尔」（#810–#905 · 96 种原生 + 19 伽勒尔 + 16 洗翠形态 + 剑之王/盾之王/蕾冠王双骑）",
+    "极巨腕带 · 32 种超极巨化形态 · 极巨汤 · 1★–5★旷野极巨团体战巢穴（支持 R5 多王牌借用）",
+    "训练家卡升级为 8 地区 64 徽章 905 图鉴，追加「极巨化星图」荣誉牌与 7 座伽勒尔/洗翠影院 CG"
   ],
-  "sizeBytes": 8468877,
-  "sha256": "86098fc47811ad78c7aecd0e7ee9417a5299ce7a079eff556b31061dc8decd9c",
+  "sizeBytes": 8583945,
+  "sha256": "cd26bea91c85fde9200d369148d159f5e1ff74f9dff22a608280e2703a582f92",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.251/packages/mo-hot-2.0.251.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.251/packages/mo-hot-2.0.251.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.251/packages/mo-hot-2.0.251.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.251/packages/mo-hot-2.0.251.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.251/packages/mo-hot-2.0.251.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.251/packages/mo-hot-2.0.251.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-hot-2.0.251.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-hot-2.0.251.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-hot-2.0.251.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-hot-2.0.251.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-hot-2.0.251.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-hot-2.0.251.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.251.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-hot-2.0.251.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-hot-2.0.252.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-hot-2.0.252.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-hot-2.0.252.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-hot-2.0.252.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-hot-2.0.252.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-hot-2.0.252.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-hot-2.0.252.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-hot-2.0.252.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-hot-2.0.252.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-hot-2.0.252.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-hot-2.0.252.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-hot-2.0.252.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.252.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-hot-2.0.252.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3888,9 +3889,205 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_alola_p2_v247-c6fbf84e.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.251/mo-asset-cg_alola_p2_v247-c6fbf84e.zip"
       ]
+    },
+    {
+      "id": "galar_sprites_p1_v252",
+      "title": "伽勒尔异色精灵包(810-905)",
+      "addedInBuild": 252,
+      "sizeBytes": 11997217,
+      "sha256": "7907671ea9be3969ec5fb3feb3ea0b9034c95ef6e7d9193ef0a6b9bd9ff8c426",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-galar_sprites_p1_v252-7907671e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_sprites_p1_v252-7907671e.zip"
+      ]
+    },
+    {
+      "id": "galar_forms_p1_v252",
+      "title": "伽勒尔与洗翠形态精灵包",
+      "addedInBuild": 252,
+      "sizeBytes": 10696988,
+      "sha256": "28aa90d67930ef0c8cd8fabe477f980d086f04558eccf3abc231df6b6df5ad34",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-galar_forms_p1_v252-28aa90d6.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_forms_p1_v252-28aa90d6.zip"
+      ]
+    },
+    {
+      "id": "galar_gmax_p1_v252",
+      "title": "超极巨化形态图包(1/3)",
+      "addedInBuild": 252,
+      "sizeBytes": 8635793,
+      "sha256": "34f93f408593cc6501418f13a3b23e72ae6b23871e2be2005c93c1d3291cbca8",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-galar_gmax_p1_v252-34f93f40.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p1_v252-34f93f40.zip"
+      ]
+    },
+    {
+      "id": "galar_gmax_p2_v252",
+      "title": "超极巨化异色图包(2/3)",
+      "addedInBuild": 252,
+      "sizeBytes": 8968681,
+      "sha256": "25390e750260e611e5724fee0e79b29817baec45fa58b9ba1530828963c2b1d8",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-galar_gmax_p2_v252-25390e75.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p2_v252-25390e75.zip"
+      ]
+    },
+    {
+      "id": "galar_gmax_p3_v252",
+      "title": "超极巨化异色图包(3/3)",
+      "addedInBuild": 252,
+      "sizeBytes": 8788189,
+      "sha256": "adbc5a16fb0ada3d40a3f6579b24435a265d512761580d08c1da1dbac9395f0b",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-galar_gmax_p3_v252-adbc5a16.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_gmax_p3_v252-adbc5a16.zip"
+      ]
+    },
+    {
+      "id": "galar_scenes_audio_v252",
+      "title": "伽勒尔场景徽章道具与原声叫声包",
+      "addedInBuild": 252,
+      "sizeBytes": 1564130,
+      "sha256": "430cb2e8ed8e9821f9e36a35eeb73bf349e902ef59455f6708c28585cc823a47",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-galar_scenes_audio_v252-430cb2e8.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-galar_scenes_audio_v252-430cb2e8.zip"
+      ]
+    },
+    {
+      "id": "cg_galar_p1_v252",
+      "title": "伽勒尔传说秘境CG上篇",
+      "addedInBuild": 252,
+      "sizeBytes": 10328974,
+      "sha256": "96aca5829ba2b94a120ff690f99ea4103d7358248ca0d503d4575d79e4a6d810",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_galar_p1_v252-96aca582.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p1_v252-96aca582.zip"
+      ]
+    },
+    {
+      "id": "cg_galar_p2_v252",
+      "title": "伽勒尔洗翠传说秘境CG下篇",
+      "addedInBuild": 252,
+      "sizeBytes": 7640921,
+      "sha256": "f2844c75f4a7c3677724b4f86aae10a7258e108ea15a49cf62a21e0fde77f4d1",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.252/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.252",
+      "build": 252,
+      "date": "2027.01.02",
+      "title": "第八世代「伽勒尔 & 洗翠地区」资料片上线：#810–#905 全96种、极巨化与32超极巨形态、旷野极巨团体战巢穴、8地区64徽章905图鉴与7座神兽CG！",
+      "notes": [
+        "宝可梦MO 第 3 阶段大型资料片实装！开放第 8 地区「伽勒尔 & 洗翠」（#810 敲音猴–#905 眷恋云，19 只伽勒尔形态 + 16 只洗翠形态 + 剑盾/骑乘形态），全自动极巨化与 32 种超极巨化形态、极巨汤调制、1★–5★旷野极巨团体战巢穴与跨区 Lv.100 多王牌借用、7 座伽勒尔/洗翠传说秘境 1280×720 动态 CG，以及 8 地区 64 徽章 905 图鉴训练家卡！",
+        "开放第 8 地区「伽勒尔」（#810–#905 · 96 种原生 + 19 伽勒尔 + 16 洗翠形态 + 剑之王/盾之王/蕾冠王双骑）",
+        "极巨腕带 · 32 种超极巨化形态 · 极巨汤 · 1★–5★旷野极巨团体战巢穴（支持 R5 多王牌借用）",
+        "训练家卡升级为 8 地区 64 徽章 905 图鉴，追加「极巨化星图」荣誉牌与 7 座伽勒尔/洗翠影院 CG"
+      ]
+    },
     {
       "version": "2.0.251",
       "build": 251,
@@ -4017,18 +4214,6 @@
         "现在首次点击进入任意神兽/传说宝可梦秘境（关都 5 处高清视频 CG + 城都至卡洛斯 22 处全屏传说降临过场）都会自动播放专属 CG，后续再次进入将直接开战不再重复打扰！",
         "关都五大传说秘境首次进入自动播放高清 CG 视频（自动静音避让 BGM + 播完直入战斗）",
         "城都 / 丰缘 / 神奥 / 合众 / 卡洛斯全部 22 处神兽秘境实装首次降临专属过场动画"
-      ]
-    },
-    {
-      "version": "2.0.240",
-      "build": 240,
-      "date": "2026.12.31",
-      "title": "双人零配置自动互加好友上线！免填代码实时直连 + 真实双人宝可梦通信交换！",
-      "notes": [
-        "已为你们两人内置专属云端双人频道（国内直连免代理）：双方更新后各自打开一次「道馆挑战」即可自动互为搭档好友，无需再复制粘贴任何同步码，立刻开启双人实时换宠、互赠礼物与主力借用！",
-        "免配置云端自动互加双人搭档好友（WSS 实时推送 + HTTPS 443 离线兜底）",
-        "「通信交换站 → 🤝 搭档直换」真实双人宝可梦实时交换（含全部 20 种通信进化）",
-        "双人每日礼物实时投递收件箱 + 城镇红点提醒"
       ]
     }
   ],
