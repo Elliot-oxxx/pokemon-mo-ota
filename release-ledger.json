@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T13:45:58.024Z",
-  "lastVersion": "2.0.252",
-  "lastBuild": 252,
+  "updatedAt": "2027-01-02T14:23:38.982Z",
+  "lastVersion": "2.0.253",
+  "lastBuild": 253,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -5843,6 +5843,146 @@
         "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_galar_p2_v252-f2844c75.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.252/mo-asset-cg_galar_p2_v252-f2844c75.zip"
+      ]
+    },
+    {
+      "id": "paldea_sprites_p1_v253",
+      "title": "帕底亚异色与形态图包(1/2)",
+      "addedInBuild": 253,
+      "paths": [
+        "@_ota_channel/pack-manifests/paldea_sprites_p1_v253.json"
+      ],
+      "fileName": "mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+      "tag": "v2.0.253",
+      "sizeBytes": 11228554,
+      "sha256": "98e6521ed91b980b62062861ca26ee8e04895781a052708dae3e680d35e3ae66",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-paldea_sprites_p1_v253-98e6521e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p1_v253-98e6521e.zip"
+      ]
+    },
+    {
+      "id": "paldea_sprites_p2_v253",
+      "title": "帕底亚异色与形态图包(2/2)",
+      "addedInBuild": 253,
+      "paths": [
+        "@_ota_channel/pack-manifests/paldea_sprites_p2_v253.json"
+      ],
+      "fileName": "mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+      "tag": "v2.0.253",
+      "sizeBytes": 11217834,
+      "sha256": "15c55301f9cb9c6e776b20bf72711be7b7940ef935853f9e19b5ae3a2b6d9b00",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-paldea_sprites_p2_v253-15c55301.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_sprites_p2_v253-15c55301.zip"
+      ]
+    },
+    {
+      "id": "paldea_scenes_audio_v253",
+      "title": "帕底亚场景徽章道具原声叫声与精灵动图包",
+      "addedInBuild": 253,
+      "paths": [
+        "@_ota_channel/pack-manifests/paldea_scenes_audio_v253.json"
+      ],
+      "fileName": "mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+      "tag": "v2.0.253",
+      "sizeBytes": 4943984,
+      "sha256": "7efe439ffb99972c8f398962c7e9893d7e454943deeb73aab50d905eaf2fe78e",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-paldea_scenes_audio_v253-7efe439f.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-paldea_scenes_audio_v253-7efe439f.zip"
+      ]
+    },
+    {
+      "id": "cg_paldea_p1_v253",
+      "title": "帕底亚四灾厄传说秘境CG上篇",
+      "addedInBuild": 253,
+      "paths": [
+        "@_ota_channel/pack-manifests/cg_paldea_p1_v253.json"
+      ],
+      "fileName": "mo-asset-cg_paldea_p1_v253-b304704e.zip",
+      "tag": "v2.0.253",
+      "sizeBytes": 10189174,
+      "sha256": "b304704ec6caf5d5c7061012b2e83192d3c8c2a8c2314c589525129eeabd4307",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_paldea_p1_v253-b304704e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p1_v253-b304704e.zip"
+      ]
+    },
+    {
+      "id": "cg_paldea_p2_v253",
+      "title": "帕底亚第零区与DLC传说秘境CG下篇",
+      "addedInBuild": 253,
+      "paths": [
+        "@_ota_channel/pack-manifests/cg_paldea_p2_v253.json"
+      ],
+      "fileName": "mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+      "tag": "v2.0.253",
+      "sizeBytes": 10263154,
+      "sha256": "af91dcc101e4240f7634ae7c0ee977d914f9b3371b962a492b1a6f6d2caa47da",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_paldea_p2_v253-af91dcc1.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-asset-cg_paldea_p2_v253-af91dcc1.zip"
       ]
     }
   ]
