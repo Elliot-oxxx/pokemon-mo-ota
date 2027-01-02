@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.253",
-  "build": 253,
-  "shellVersion": "20270102v253",
+  "version": "2.0.254",
+  "build": 254,
+  "shellVersion": "20270103v254",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
-  "date": "2027-01-02",
-  "title": "第九世代「帕底亚 · 第零区 · 双DLC」全 1,025 图鉴完结版上线：9地区 72 徽章、太晶化与太晶团体战、四灾兽木桩封印、厄诡椪四面具、8 座神兽 CG 与名片终极版！",
+  "date": "2027-01-03",
+  "title": "PokéCatch 官方机制完全对齐版上线：特点与首领光环、18属性克制与四色战斗总结、Lv.100→Lv.5 升阶淬炼与150F至尊晶石、超进化石复用与三大活动全面焕新！",
   "notes": [
-    "宝可梦MO 第 4 阶段终极资料片实装！开放第 9 地区「帕底亚」（#906 新叶喵–#1025 桃歹郎，1,025 全世代宝可梦大集结），实装太晶珠与 18+1 星晶太晶化、1★–7★ 太晶团体战结晶坑与全 R5 多王牌借用、四灾兽 4×8 灾厄木桩封印、厄诡椪四面具与太乐巴戈斯星晶变身、8 座帕底亚 1280×720 动态 CG，以及 9 地区 72 徽章 1,025 图鉴训练家卡终极版！",
-    "开放第 9 地区「帕底亚」与全国 #1–#1,025 图鉴完结（8 徽章 · 16 章节 · 第零区 · 北上乡与蓝莓学园）",
-    "太晶珠（18+1 星晶）· 19 种太晶碎块改属性 · 1★–7★ 太晶团体战 & 四灾兽 4×8 木桩封印",
-    "9 地区 72 枚全徽章墙 · 50 幕传说影院 CG · 训练家卡「太晶冠冕」与 1,025 全图鉴自选墙"
+    "宝可梦MO 完成全量官方核心机制对齐！实装宝可梦「特点」面板与谜拟Q画皮首击免疫、阿尔宙斯18石板R5共鸣及通关后首领光环（闪光免疫）；详情与图鉴新增18属性弱点抗性查询与盒子按克制排序，战后弹出四色「战斗总结」并同步4回合DOT；实装Lv.100突破升阶重置Lv.5淬炼（1.5^R经验曲线且旧存档无损保留）、+1 Lv.快捷喂糖与150F+至尊晶石；超进化石可随时取下复用且放生保留，世界首领/今日团体战/周二超级超梦X·Y八周轮换全面焕新！",
+    "特点面板、谜拟Q「画皮」首击破皮免疫、阿尔宙斯石板与R5共鸣、高难首领光环（闪光免疫）",
+    "18属性「弱点与抗性（克制）」、盒子按克制排序、四色「战斗总结」与4回合DOT同步",
+    "Lv.100 宝石突破升阶重置 Lv.5 淬炼（1.5^R 经验曲线 · 旧档无损）、+1 Lv. 喂糖与 150F+ 至尊晶石(T4)"
   ],
-  "sizeBytes": 8699753,
-  "sha256": "bfea931d9e4daaa6ec3e98e3fb1a1fdddcc5decf1e9ce8cfee59fe54b9824325",
+  "sizeBytes": 8811293,
+  "sha256": "61eee4e4606a9cf8ba7da835c2efac760a1437c39b2a4f952327d2b874951075",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-hot-2.0.253.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-hot-2.0.253.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-hot-2.0.253.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-hot-2.0.253.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-hot-2.0.253.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.253/packages/mo-hot-2.0.253.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-hot-2.0.253.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-hot-2.0.253.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-hot-2.0.253.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-hot-2.0.253.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-hot-2.0.253.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-hot-2.0.253.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.253.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.253/mo-hot-2.0.253.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.254/packages/mo-hot-2.0.254.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.254/packages/mo-hot-2.0.254.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.254/packages/mo-hot-2.0.254.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.254/packages/mo-hot-2.0.254.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.254/packages/mo-hot-2.0.254.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.254/packages/mo-hot-2.0.254.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.254/mo-hot-2.0.254.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.254/mo-hot-2.0.254.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.254/mo-hot-2.0.254.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.254/mo-hot-2.0.254.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.254/mo-hot-2.0.254.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.254/mo-hot-2.0.254.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.254.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.254/mo-hot-2.0.254.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -4192,6 +4192,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.254",
+      "build": 254,
+      "date": "2027.01.02",
+      "title": "PokéCatch 官方机制完全对齐版上线：特点与首领光环、18属性克制与四色战斗总结、Lv.100→Lv.5 升阶淬炼与150F至尊晶石、超进化石复用与三大活动全面焕新！",
+      "notes": [
+        "宝可梦MO 完成全量官方核心机制对齐！实装宝可梦「特点」面板与谜拟Q画皮首击免疫、阿尔宙斯18石板R5共鸣及通关后首领光环（闪光免疫）；详情与图鉴新增18属性弱点抗性查询与盒子按克制排序，战后弹出四色「战斗总结」并同步4回合DOT；实装Lv.100突破升阶重置Lv.5淬炼（1.5^R经验曲线且旧存档无损保留）、+1 Lv.快捷喂糖与150F+至尊晶石；超进化石可随时取下复用且放生保留，世界首领/今日团体战/周二超级超梦X·Y八周轮换全面焕新！",
+        "特点面板、谜拟Q「画皮」首击破皮免疫、阿尔宙斯石板与R5共鸣、高难首领光环（闪光免疫）",
+        "18属性「弱点与抗性（克制）」、盒子按克制排序、四色「战斗总结」与4回合DOT同步",
+        "Lv.100 宝石突破升阶重置 Lv.5 淬炼（1.5^R 经验曲线 · 旧档无损）、+1 Lv. 喂糖与 150F+ 至尊晶石(T4)"
+      ]
+    },
+    {
       "version": "2.0.253",
       "build": 253,
       "date": "2027.01.02",
@@ -4318,18 +4330,6 @@
         "彻底修复搭档资料墙冷启动漏传与旧版空白显示（9 秒稳连 + 重连自动补传）",
         "全新 4 大梯队 16 位拟真社区训练家（含满图鉴大佬 / 硬核肝帝 / 闪光党 / 活跃萌新）",
         "支持星标置顶借宠、活跃好友反向借用你的出借主力并回礼、按好友专属属性逛狩猎区"
-      ]
-    },
-    {
-      "version": "2.0.242",
-      "build": 242,
-      "date": "2027.01.02",
-      "title": "道馆挑战「原版终极精雕版」上线：3 页训练家全家福、Lv.100 传说首领、双人可点选借宠与 18 种实地拾取超级石！",
-      "notes": [
-        "全面对照官方最新版逐帧重构视觉与策略深度：告别无脑挂机，迎战全补盲 Lv.100 传说首领、随时借用搭档满配王牌、畅赏 1:1 训练家全家福与 48 枚红框全地区徽章墙！",
-        "3 页官方训练家资料墙（全家福 / 正面 / 背面）+ PC 端游 4 徽标卡片 + 顶栏红心好友入口",
-        "全 27 处传说秘境直面 Lv.100 传说首领（含 4 招补盲配招与尝试计数）+ 精英 1 神 1 超规则",
-        "主动挑选 1 只搭档王牌压阵道馆、Lv.100 传说、超级团战与地下通道（互助返礼）"
       ]
     }
   ],
