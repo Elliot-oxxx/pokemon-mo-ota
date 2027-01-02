@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.241",
-  "build": 241,
-  "shellVersion": "20270102v241",
+  "version": "2.0.242",
+  "build": 242,
+  "shellVersion": "20270102v242",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2027-01-02",
-  "title": "道馆挑战「原版终极精雕版」重磅上线：3 页训练家全家福、Lv.100 传说首领、双人可点选借宠、18 种实地拾取超级石与全 27 处首次入场 CG！",
+  "title": "道馆挑战「原版终极精雕版」上线：3 页训练家全家福、Lv.100 传说首领、双人可点选借宠与 18 种实地拾取超级石！",
   "notes": [
-    "全面对照官方 Poké\\",
+    "全面对照官方最新版逐帧重构视觉与策略深度：告别无脑挂机，迎战全补盲 Lv.100 传说首领、随时借用搭档满配王牌、畅赏 1:1 训练家全家福与 48 枚红框全地区徽章墙！",
     "3 页官方训练家资料墙（全家福 / 正面 / 背面）+ PC 端游 4 徽标卡片 + 顶栏红心好友入口",
     "全 27 处传说秘境直面 Lv.100 传说首领（含 4 招补盲配招与尝试计数）+ 精英 1 神 1 超规则",
     "主动挑选 1 只搭档王牌压阵道馆、Lv.100 传说、超级团战与地下通道（互助返礼）"
   ],
-  "sizeBytes": 8050556,
-  "sha256": "24791563e76c9b12ccd9e0ec8dd0a15e18aa0e8e5634dc95a601aade6d9aaf0c",
+  "sizeBytes": 8051673,
+  "sha256": "08a9c56d8676eb7e409b68f02e1a65fbe5be9a47dd96f47d2930021693dc0b62",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.241/packages/mo-hot-2.0.241.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.241/packages/mo-hot-2.0.241.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.241/packages/mo-hot-2.0.241.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.241/packages/mo-hot-2.0.241.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.241/packages/mo-hot-2.0.241.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.241/packages/mo-hot-2.0.241.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.241/mo-hot-2.0.241.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.241/mo-hot-2.0.241.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.241/mo-hot-2.0.241.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.241/mo-hot-2.0.241.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.241/mo-hot-2.0.241.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.241/mo-hot-2.0.241.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.241.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.241/mo-hot-2.0.241.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.242/packages/mo-hot-2.0.242.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.242/packages/mo-hot-2.0.242.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.242/packages/mo-hot-2.0.242.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.242/packages/mo-hot-2.0.242.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.242/packages/mo-hot-2.0.242.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.242/packages/mo-hot-2.0.242.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.242/mo-hot-2.0.242.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.242/mo-hot-2.0.242.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.242/mo-hot-2.0.242.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.242/mo-hot-2.0.242.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.242/mo-hot-2.0.242.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.242/mo-hot-2.0.242.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.242.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.242/mo-hot-2.0.242.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,15 +3548,26 @@
   ],
   "recentReleases": [
     {
-      "version": "2.0.241",
-      "build": 241,
+      "version": "2.0.242",
+      "build": 242,
       "date": "2027.01.02",
-      "title": "道馆挑战「原版终极精雕版」重磅上线：3 页训练家全家福、Lv.100 传说首领、双人可点选借宠、18 种实地拾取超级石与全 27 处首次入场 CG！",
+      "title": "道馆挑战「原版终极精雕版」上线：3 页训练家全家福、Lv.100 传说首领、双人可点选借宠与 18 种实地拾取超级石！",
       "notes": [
-        "全面对照官方 Poké\\",
+        "全面对照官方最新版逐帧重构视觉与策略深度：告别无脑挂机，迎战全补盲 Lv.100 传说首领、随时借用搭档满配王牌、畅赏 1:1 训练家全家福与 48 枚红框全地区徽章墙！",
         "3 页官方训练家资料墙（全家福 / 正面 / 背面）+ PC 端游 4 徽标卡片 + 顶栏红心好友入口",
         "全 27 处传说秘境直面 Lv.100 传说首领（含 4 招补盲配招与尝试计数）+ 精英 1 神 1 超规则",
         "主动挑选 1 只搭档王牌压阵道馆、Lv.100 传说、超级团战与地下通道（互助返礼）"
+      ]
+    },
+    {
+      "version": "2.0.241",
+      "build": 241,
+      "date": "2027.01.01",
+      "title": "全六大地区传说秘境「首次进入专属 CG」实装！一次震撼演出，后续秒进开战！",
+      "notes": [
+        "现在首次点击进入任意神兽/传说宝可梦秘境（关都 5 处高清视频 CG + 城都至卡洛斯 22 处全屏传说降临过场）都会自动播放专属 CG，后续再次进入将直接开战不再重复打扰！",
+        "关都五大传说秘境首次进入自动播放高清 CG 视频（自动静音避让 BGM + 播完直入战斗）",
+        "城都 / 丰缘 / 神奥 / 合众 / 卡洛斯全部 22 处神兽秘境实装首次降临专属过场动画"
       ]
     },
     {
@@ -3673,18 +3684,6 @@
         "六大地区原生定制「🧩 阵容搭配」（24 套本区流派 + 4 套六区终极）",
         "彩虹/满金/紫堇/帷幕/雷文/密阿雷游戏城 5 项全面对齐官方原版",
         "修复地图循环开关「一点全亮」：升级为单章精准独立循环"
-      ]
-    },
-    {
-      "version": "2.0.230",
-      "build": 230,
-      "date": "2026.12.30",
-      "title": "道馆挑战回归纯正原味 + 10 大自走棋羁绊平衡重做 + 全新「阵容搭配」指南",
-      "notes": [
-        "严格回归 Poké\\",
-        "恢复原版 1/4096 刷闪稀缺感与纯净系统结构",
-        "10 大自走棋队伍羁绊重做（双属性搭桥 + 硬性数值封顶）",
-        "全新「🧩 阵容搭配」三栏指南（推荐搭配 / 10 大羁绊 / 克制诊断）"
       ]
     }
   ],
