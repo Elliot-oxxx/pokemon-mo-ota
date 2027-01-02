@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T07:28:32.049Z",
-  "lastVersion": "2.0.245",
-  "lastBuild": 245,
+  "updatedAt": "2027-01-02T08:17:54.854Z",
+  "lastVersion": "2.0.246",
+  "lastBuild": 246,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -5198,6 +5198,174 @@
         "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-pokecatch_regions_v219-92811c02.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.219/mo-asset-pokecatch_regions_v219-92811c02.zip"
+      ]
+    },
+    {
+      "id": "cg_posters_v246",
+      "title": "27传说秘境CG高清封面",
+      "addedInBuild": 246,
+      "paths": [
+        "img/kanto_px/cg_posters"
+      ],
+      "fileName": "mo-asset-cg_posters_v246-17b967e6.zip",
+      "tag": "v2.0.246",
+      "sizeBytes": 683340,
+      "sha256": "17b967e69d18873dfb1bc27830e48dff9632d2bf92bf7d5b13cdadcfe7240c9e",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_posters_v246-17b967e6.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_posters_v246-17b967e6.zip"
+      ]
+    },
+    {
+      "id": "cg_johto_v246",
+      "title": "城都3神兽全屏出场CG",
+      "addedInBuild": 246,
+      "paths": [
+        "video/region_cg/johto"
+      ],
+      "fileName": "mo-asset-cg_johto_v246-cd8f1b1d.zip",
+      "tag": "v2.0.246",
+      "sizeBytes": 5844837,
+      "sha256": "cd8f1b1d17b47f760459e866c448828f09b36cc19b2c2295fbb7d478a7158a32",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_johto_v246-cd8f1b1d.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_johto_v246-cd8f1b1d.zip"
+      ]
+    },
+    {
+      "id": "cg_hoenn_v246",
+      "title": "丰缘6神兽全屏出场CG",
+      "addedInBuild": 246,
+      "paths": [
+        "video/region_cg/hoenn"
+      ],
+      "fileName": "mo-asset-cg_hoenn_v246-86d10eda.zip",
+      "tag": "v2.0.246",
+      "sizeBytes": 11925626,
+      "sha256": "86d10eda70c8447113f55c0b14cd25dd89888c399a6e222cb8e3f500557dad01",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_hoenn_v246-86d10eda.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_hoenn_v246-86d10eda.zip"
+      ]
+    },
+    {
+      "id": "cg_sinnoh_v246",
+      "title": "神奥5神兽全屏出场CG",
+      "addedInBuild": 246,
+      "paths": [
+        "video/region_cg/sinnoh"
+      ],
+      "fileName": "mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+      "tag": "v2.0.246",
+      "sizeBytes": 9996009,
+      "sha256": "b3cbda11b6795d3dd85cd1cea699a4e8b4b8a9737053259eedecf5fc1c1655a0",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_sinnoh_v246-b3cbda11.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_sinnoh_v246-b3cbda11.zip"
+      ]
+    },
+    {
+      "id": "cg_unova_v246",
+      "title": "合众5神兽全屏出场CG",
+      "addedInBuild": 246,
+      "paths": [
+        "video/region_cg/unova"
+      ],
+      "fileName": "mo-asset-cg_unova_v246-bc494610.zip",
+      "tag": "v2.0.246",
+      "sizeBytes": 9188902,
+      "sha256": "bc4946107550438db86f548d358c5ac071b94ef0c1579a93387485ea73af520c",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_unova_v246-bc494610.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_unova_v246-bc494610.zip"
+      ]
+    },
+    {
+      "id": "cg_kalos_v246",
+      "title": "卡洛斯3神兽全屏出场CG",
+      "addedInBuild": 246,
+      "paths": [
+        "video/region_cg/kalos"
+      ],
+      "fileName": "mo-asset-cg_kalos_v246-690a5225.zip",
+      "tag": "v2.0.246",
+      "sizeBytes": 5977729,
+      "sha256": "690a5225d6c02527c0613689b6edb11518897a0517b04ffb2e7e90fad46c2ab9",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_kalos_v246-690a5225.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip"
       ]
     }
   ]
