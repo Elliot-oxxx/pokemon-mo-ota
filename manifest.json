@@ -1,34 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.248",
-  "build": 248,
-  "shellVersion": "20270102v248",
+  "version": "2.0.249",
+  "build": 249,
+  "shellVersion": "20270102v249",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2027-01-02",
-  "title": "阿罗拉新地区专项体验通道与跨版本热更稳定性优化",
+  "title": "阿罗拉内测体验通道正式关闭回收，全面筹备第 7 世代深度重制",
   "notes": [
-    "针对第 7 世代「阿罗拉」新地区上线定向内测体验支持与隔离保护（可一键无损回收），同时保持跨版本自动累计补齐机制，跳过任意历史版本均可一步到位安全升级！",
-    "定向开放阿罗拉全章节、8 座传说秘境 3D CG、18 枚纯晶 Z 与究极之洞隔离体验通道",
-    "跨版本热更新全量代码 + 历史资源包自动断点补齐"
+    "「阿罗拉内测体验通道」已完成阶段性验证并无损关闭回收：自动清理全部阿罗拉内测临时数据与测试宠，前六地区正式进度与互通钱包（linkedWallet）100% 完整保留，正式开启第 7 世代阿罗拉深度重制筹备！",
+    "关闭阿罗拉内测体验通道并自动执行无损快照还原",
+    "第 7 世代「阿罗拉」深度重制正式立项准备"
   ],
-  "sizeBytes": 8347359,
-  "sha256": "37822c40368361a745dccf9f9383226babe75ab3d4c875465341d493a025634d",
+  "sizeBytes": 8348642,
+  "sha256": "519205038f91eff359ab53a2461c3a901d7f18253cb0c6a2b160a9a4a589d9e0",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.248.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.249.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3869,6 +3869,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.249",
+      "build": 249,
+      "date": "2027.01.02",
+      "title": "阿罗拉内测体验通道正式关闭回收，全面筹备第 7 世代深度重制",
+      "notes": [
+        "「阿罗拉内测体验通道」已完成阶段性验证并无损关闭回收：自动清理全部阿罗拉内测临时数据与测试宠，前六地区正式进度与互通钱包（linkedWallet）100% 完整保留，正式开启第 7 世代阿罗拉深度重制筹备！",
+        "关闭阿罗拉内测体验通道并自动执行无损快照还原",
+        "第 7 世代「阿罗拉」深度重制正式立项准备"
+      ]
+    },
+    {
       "version": "2.0.248",
       "build": 248,
       "date": "2027.01.02",
@@ -3996,17 +4007,6 @@
         "每通关该地区宝可梦联盟，立即与所有已通关地区打通互通（不再等到卡洛斯！）",
         "新地区开荒期启用独立钱包（3,000 ₽）与独立背包，通关联盟后自动相加合并",
         "开荒期图鉴聚焦本地区展示 + 离线通关联盟同步触发合流"
-      ]
-    },
-    {
-      "version": "2.0.237",
-      "build": 237,
-      "date": "2026.12.30",
-      "title": "精英秘境异色传说概率大幅平衡下调 + 异常异色超梦一次性审计回收",
-      "notes": [
-        "修正旧版精英模式（Elite I–V）秘境传说异色概率异常偏高（2%–10%）的数值失衡问题，下调 20–30 倍回归正统稀缺手感，并对更新前因该漏洞异常产出的异色超梦执行一次性审计回收！",
-        "精英 I–V 秘境传说异色概率大幅下调 20–30 倍（封顶 1%）",
-        "对更新前异常产出的精英异色超梦执行一次性回收清理"
       ]
     }
   ],
