@@ -1,35 +1,34 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.247",
-  "build": 247,
-  "shellVersion": "20270102v247",
+  "version": "2.0.248",
+  "build": 248,
+  "shellVersion": "20270102v248",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2027-01-02",
-  "title": "第七世代「阿罗拉地区」全量实装（#722–#809 · 诸岛巡礼 · Z招式 · 究极之洞 · 8座全屏3D传说CG）！",
+  "title": "阿罗拉新地区专项体验通道与跨版本热更稳定性优化",
   "notes": [
-    "宝可梦MO 第二阶段大型资料片上线！开放第 7 地区「阿罗拉」，补全第 7 世代全 88 只宝可梦（#722 木木枭–#809 美录梅塔）与 29 种阿罗拉/战斗形态、18 种属性 Z 纯晶与全自动像素 Z 招式演出、通关后「究极之洞」深空探索，以及 8 座阿罗拉传说秘境 1280×720 全屏 3D 出场 CG！",
-    "开放第 7 地区「阿罗拉」8 大诸岛考验/大考验、阿罗拉联盟与全 88 只第七世代宝可梦 (#722–#809)",
-    "18 种属性 Z 纯晶共鸣释放「Z 招式」+ 通关解锁「究极之洞」究极异兽深空探索",
-    "阿罗拉 8 座传说秘境全屏 3D 影院 CG 实装（四大岛屿守护神 · 日月双神 · 奈克洛兹玛 · 虚吾伊德）"
+    "针对第 7 世代「阿罗拉」新地区上线定向内测体验支持与隔离保护（可一键无损回收），同时保持跨版本自动累计补齐机制，跳过任意历史版本均可一步到位安全升级！",
+    "定向开放阿罗拉全章节、8 座传说秘境 3D CG、18 枚纯晶 Z 与究极之洞隔离体验通道",
+    "跨版本热更新全量代码 + 历史资源包自动断点补齐"
   ],
-  "sizeBytes": 8335401,
-  "sha256": "75ee8570b391fdbe42558f7b449e23fb4d766ab8f94b0129092244e512085f0d",
+  "sizeBytes": 8347359,
+  "sha256": "37822c40368361a745dccf9f9383226babe75ab3d4c875465341d493a025634d",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.247.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.248/packages/mo-hot-2.0.248.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.248.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.248/mo-hot-2.0.248.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3870,6 +3869,17 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.248",
+      "build": 248,
+      "date": "2027.01.02",
+      "title": "阿罗拉新地区专项体验通道与跨版本热更稳定性优化",
+      "notes": [
+        "针对第 7 世代「阿罗拉」新地区上线定向内测体验支持与隔离保护（可一键无损回收），同时保持跨版本自动累计补齐机制，跳过任意历史版本均可一步到位安全升级！",
+        "定向开放阿罗拉全章节、8 座传说秘境 3D CG、18 枚纯晶 Z 与究极之洞隔离体验通道",
+        "跨版本热更新全量代码 + 历史资源包自动断点补齐"
+      ]
+    },
+    {
       "version": "2.0.247",
       "build": 247,
       "date": "2027.01.02",
@@ -3997,18 +4007,6 @@
         "修正旧版精英模式（Elite I–V）秘境传说异色概率异常偏高（2%–10%）的数值失衡问题，下调 20–30 倍回归正统稀缺手感，并对更新前因该漏洞异常产出的异色超梦执行一次性审计回收！",
         "精英 I–V 秘境传说异色概率大幅下调 20–30 倍（封顶 1%）",
         "对更新前异常产出的精英异色超梦执行一次性回收清理"
-      ]
-    },
-    {
-      "version": "2.0.236",
-      "build": 236,
-      "date": "2026.12.30",
-      "title": "彻底修复进化家族排序错乱 & 分支树显示 + 秘境解锁精确列出「差哪一只」",
-      "notes": [
-        "根治「给皮卡丘/皮皮/胖丁喂糖到100级无法进化、用进化石好像跳过了第二阶段」的进化链错位 Bug，同时让所有传说秘境解锁条件直接列出缺哪一只与精确获取途径！",
-        "修复 16 组幼年形态被错排到「第二阶段」+ 11 组分支进化被画成串联直线的 Bug",
-        "新增「已达等级立即进化」按钮，Lv.100 也能一键触发升级进化",
-        "传说秘境解锁条件全透明：直接列出「差哪几只」+ 点击直达获取攻略"
       ]
     }
   ],
