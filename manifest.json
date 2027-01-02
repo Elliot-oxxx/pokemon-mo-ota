@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.246",
-  "build": 246,
-  "shellVersion": "20270102v246",
+  "version": "2.0.247",
+  "build": 247,
+  "shellVersion": "20270102v247",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2027-01-02",
-  "title": "全 6 地区 27 座传说秘境真视频全屏出场 CG 实装，超进化石蹲点循环锁定全面加固！",
+  "title": "第七世代「阿罗拉地区」全量实装（#722–#809 · 诸岛巡礼 · Z招式 · 究极之洞 · 8座全屏3D传说CG）！",
   "notes": [
-    "告别底部小窗与静态壁纸！全 27 座传说秘境首次进入全部升级为 100% 纯黑沉浸式全屏影院视频 CG（含城都至卡洛斯 22 部全新 720p 3D 传说神兽专属出场动画 + 官方原声叫声 + 手机一键横屏满屏），同步加固超进化石单章蹲点防跳图！",
-    "全 6 地区 27 座传说秘境 100% 升级为真视频全屏影院播放（支持手机一键横屏满屏）",
-    "全新制作城都至卡洛斯 22 部 720p 传说神兽 3D 影院级出场动画（离线免流量秒播）",
-    "超进化石「前往蹲点」防跳图加固：自动暂停狩猎队列 + 顶部常驻「🔁 循环锁定」标识"
+    "宝可梦MO 第二阶段大型资料片上线！开放第 7 地区「阿罗拉」，补全第 7 世代全 88 只宝可梦（#722 木木枭–#809 美录梅塔）与 29 种阿罗拉/战斗形态、18 种属性 Z 纯晶与全自动像素 Z 招式演出、通关后「究极之洞」深空探索，以及 8 座阿罗拉传说秘境 1280×720 全屏 3D 出场 CG！",
+    "开放第 7 地区「阿罗拉」8 大诸岛考验/大考验、阿罗拉联盟与全 88 只第七世代宝可梦 (#722–#809)",
+    "18 种属性 Z 纯晶共鸣释放「Z 招式」+ 通关解锁「究极之洞」究极异兽深空探索",
+    "阿罗拉 8 座传说秘境全屏 3D 影院 CG 实装（四大岛屿守护神 · 日月双神 · 奈克洛兹玛 · 虚吾伊德）"
   ],
-  "sizeBytes": 8264931,
-  "sha256": "7cf5220073f1381f8c88c9f76c5f589ae209c82645e134f8edefe31255e7e346",
+  "sizeBytes": 8335401,
+  "sha256": "75ee8570b391fdbe42558f7b449e23fb4d766ab8f94b0129092244e512085f0d",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-hot-2.0.246.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-hot-2.0.246.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-hot-2.0.246.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-hot-2.0.246.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-hot-2.0.246.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.246/packages/mo-hot-2.0.246.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-hot-2.0.246.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-hot-2.0.246.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-hot-2.0.246.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-hot-2.0.246.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-hot-2.0.246.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-hot-2.0.246.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.246.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-hot-2.0.246.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-hot-2.0.247.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.247.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-hot-2.0.247.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3682,9 +3682,205 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_kalos_v246-690a5225.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.246/mo-asset-cg_kalos_v246-690a5225.zip"
       ]
+    },
+    {
+      "id": "alola_shiny_p1_v247",
+      "title": "阿罗拉异色精灵贴图包（上）",
+      "addedInBuild": 247,
+      "sizeBytes": 2097653,
+      "sha256": "055069e4e4c7f964b544c8337c1acdd8256ca39a7fbcddf2ab6b8e477a8240ea",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_shiny_p1_v247-055069e4.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p1_v247-055069e4.zip"
+      ]
+    },
+    {
+      "id": "alola_shiny_p2_v247",
+      "title": "阿罗拉异色精灵贴图包（下）",
+      "addedInBuild": 247,
+      "sizeBytes": 4168854,
+      "sha256": "0357c53e2427d2bbe05d51bed959ca9b8c0e6e8ea3d4273ddf66adc496e59eb7",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_shiny_p2_v247-0357c53e.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_shiny_p2_v247-0357c53e.zip"
+      ]
+    },
+    {
+      "id": "alola_forms_v247",
+      "title": "阿罗拉地区与战斗形态贴图包",
+      "addedInBuild": 247,
+      "sizeBytes": 2952496,
+      "sha256": "a93a7f4c5b249b673003dde8169d341f847518be114dd18b31575c1082d5a0a1",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_forms_v247-a93a7f4c.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_forms_v247-a93a7f4c.zip"
+      ]
+    },
+    {
+      "id": "alola_audio_ui_v247",
+      "title": "阿罗拉原声叫声与徽章训练家包",
+      "addedInBuild": 247,
+      "sizeBytes": 1176095,
+      "sha256": "3fabb5ca55abbd569167fe8f6967e42fddce4f95ef90bc31f71621800d627c2a",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_audio_ui_v247-3fabb5ca.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_audio_ui_v247-3fabb5ca.zip"
+      ]
+    },
+    {
+      "id": "alola_scenes_models_v247",
+      "title": "阿罗拉像素战场与传说3D模型包",
+      "addedInBuild": 247,
+      "sizeBytes": 1235256,
+      "sha256": "887af955048702303f456caa778e49a1c327506857b7d88d4edcdd8f4d424958",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_scenes_models_v247-887af955.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_scenes_models_v247-887af955.zip"
+      ]
+    },
+    {
+      "id": "alola_cg_posters_v247",
+      "title": "阿罗拉传说CG封面图集",
+      "addedInBuild": 247,
+      "sizeBytes": 228648,
+      "sha256": "44664c5281278be83802b5f28006cd6d2fb6d1433429955136d8702e93b36ed6",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_cg_posters_v247-44664c52.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-alola_cg_posters_v247-44664c52.zip"
+      ]
+    },
+    {
+      "id": "cg_alola_p1_v247",
+      "title": "阿罗拉传说秘境3DCG动画（上）",
+      "addedInBuild": 247,
+      "sizeBytes": 8329923,
+      "sha256": "517df5d9ac30be51c5778d60b650d2771809a4b7f5943b5a677a0ac3db8b6dcf",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_alola_p1_v247-517df5d9.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p1_v247-517df5d9.zip"
+      ]
+    },
+    {
+      "id": "cg_alola_p2_v247",
+      "title": "阿罗拉传说秘境3DCG动画（下）",
+      "addedInBuild": 247,
+      "sizeBytes": 8750855,
+      "sha256": "f2708edd988a20dda8d4d6597a9c03ffe94333cf53d35df11e87c7ae20eb36dd",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.247/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.247",
+      "build": 247,
+      "date": "2027.01.02",
+      "title": "第七世代「阿罗拉地区」全量实装（#722–#809 · 诸岛巡礼 · Z招式 · 究极之洞 · 8座全屏3D传说CG）！",
+      "notes": [
+        "宝可梦MO 第二阶段大型资料片上线！开放第 7 地区「阿罗拉」，补全第 7 世代全 88 只宝可梦（#722 木木枭–#809 美录梅塔）与 29 种阿罗拉/战斗形态、18 种属性 Z 纯晶与全自动像素 Z 招式演出、通关后「究极之洞」深空探索，以及 8 座阿罗拉传说秘境 1280×720 全屏 3D 出场 CG！",
+        "开放第 7 地区「阿罗拉」8 大诸岛考验/大考验、阿罗拉联盟与全 88 只第七世代宝可梦 (#722–#809)",
+        "18 种属性 Z 纯晶共鸣释放「Z 招式」+ 通关解锁「究极之洞」究极异兽深空探索",
+        "阿罗拉 8 座传说秘境全屏 3D 影院 CG 实装（四大岛屿守护神 · 日月双神 · 奈克洛兹玛 · 虚吾伊德）"
+      ]
+    },
     {
       "version": "2.0.246",
       "build": 246,
@@ -3813,18 +4009,6 @@
         "修复 16 组幼年形态被错排到「第二阶段」+ 11 组分支进化被画成串联直线的 Bug",
         "新增「已达等级立即进化」按钮，Lv.100 也能一键触发升级进化",
         "传说秘境解锁条件全透明：直接列出「差哪几只」+ 点击直达获取攻略"
-      ]
-    },
-    {
-      "version": "2.0.235",
-      "build": 235,
-      "date": "2026.12.30",
-      "title": "彻底修复 iOS 后台挂机无推图进度 + 天气系统 100% 对齐网页原版规则",
-      "notes": [
-        "解决「半天打开 App 道馆挑战几乎没进度」的两大根本原因：补全 iOS 切后台冻结唤醒结算与离线真实推图打道馆引擎；同时将天气时段、出没倍率、室内豁免与 8 种天气战斗加成完整对齐官方 Poké\\",
-        "修复 iOS 后台挂机被吞时长 + 离线不再原地空转，真正自动推图拿徽章！",
-        "时段、触发率、地区限制与室内/道馆豁免 100% 对齐官方原版",
-        "8 大天气野生出没倍率与招式伤害修正全部实装，修正预报 UI"
       ]
     }
   ],
