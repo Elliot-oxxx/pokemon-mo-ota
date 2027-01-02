@@ -1,35 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.243",
-  "build": 243,
-  "shellVersion": "20270102v243",
+  "version": "2.0.244",
+  "build": 244,
+  "shellVersion": "20270102v244",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2027-01-02",
-  "title": "道馆挑战「活人感社区好友生态」上线：16 位拟真训练家全家福资料墙、好友广场申请制与搭档云端同步彻底修复！",
+  "title": "彻底清理云端幽灵「小智」、千人千面每日动态好友广场与通信交换站体验全面修复！",
   "notes": [
-    "彻底修复云端资料墙冷启动漏传与旧版搭档空白显示，全新实装 16 位中英社区活人 AI 好友、全员三页精美资料墙、按好友属性逛狩猎区与好友圈每周对战塔排行！",
-    "彻底修复搭档资料墙冷启动漏传与旧版空白显示（9 秒稳连 + 重连自动补传）",
-    "全新 4 大梯队 16 位拟真社区训练家（含满图鉴大佬 / 硬核肝帝 / 闪光党 / 活跃萌新）",
-    "支持星标置顶借宠、活跃好友反向借用你的出借主力并回礼、按好友专属属性逛狩猎区"
+    "根治双人搭档误连空白小智与 9 秒假死问题，升级国内三通道稳连直推；好友广场升级为千人千面每日换新 + 免费换一批；全面修复通信交换站点击、等级显示与重复折叠！",
+    "彻底屏蔽并自动清理幽灵「小智」缓存，国内三通道并行直连（0 延迟发包不卡顿）",
+    "好友广场升级为「每日 0 点千人千面自动换新 + 每日 3 次免费换一批」",
+    "修复搭档选宠点击失效、补全通信进化等级显示 + 重复折叠与地区隔离清晰指引"
   ],
-  "sizeBytes": 8137572,
-  "sha256": "aac41ac935bfaff92c67370a360c1b9b9370610323d79cf68d71d050eddb2b5e",
+  "sizeBytes": 8166711,
+  "sha256": "f641a55ae0576a65f6221d4c910a3e5e77533adea44c1203fbcf920087f8bf4f",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.243/packages/mo-hot-2.0.243.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.243/packages/mo-hot-2.0.243.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.243/packages/mo-hot-2.0.243.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.243/packages/mo-hot-2.0.243.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.243/packages/mo-hot-2.0.243.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.243/packages/mo-hot-2.0.243.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.243/mo-hot-2.0.243.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.243/mo-hot-2.0.243.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.243/mo-hot-2.0.243.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.243/mo-hot-2.0.243.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.243/mo-hot-2.0.243.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.243/mo-hot-2.0.243.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.243.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.243/mo-hot-2.0.243.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.244/packages/mo-hot-2.0.244.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.244/packages/mo-hot-2.0.244.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.244/packages/mo-hot-2.0.244.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.244/packages/mo-hot-2.0.244.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.244/packages/mo-hot-2.0.244.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.244/packages/mo-hot-2.0.244.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.244/mo-hot-2.0.244.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.244/mo-hot-2.0.244.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.244/mo-hot-2.0.244.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.244/mo-hot-2.0.244.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.244/mo-hot-2.0.244.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.244/mo-hot-2.0.244.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.244.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.244/mo-hot-2.0.244.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3548,6 +3548,18 @@
   ],
   "recentReleases": [
     {
+      "version": "2.0.244",
+      "build": 244,
+      "date": "2027.01.02",
+      "title": "彻底清理云端幽灵「小智」、千人千面每日动态好友广场与通信交换站体验全面修复！",
+      "notes": [
+        "根治双人搭档误连空白小智与 9 秒假死问题，升级国内三通道稳连直推；好友广场升级为千人千面每日换新 + 免费换一批；全面修复通信交换站点击、等级显示与重复折叠！",
+        "彻底屏蔽并自动清理幽灵「小智」缓存，国内三通道并行直连（0 延迟发包不卡顿）",
+        "好友广场升级为「每日 0 点千人千面自动换新 + 每日 3 次免费换一批」",
+        "修复搭档选宠点击失效、补全通信进化等级显示 + 重复折叠与地区隔离清晰指引"
+      ]
+    },
+    {
       "version": "2.0.243",
       "build": 243,
       "date": "2027.01.02",
@@ -3673,17 +3685,6 @@
       "notes": [
         "修正玉虹市彩虹游戏城及各地区奖品商店的已收录标记样式：彻底移除容易误解为未读提示的左上角小红点，改为清晰的绿色「✓ 已拥有」徽章与收集进度统计！",
         "移除奖品卡片左上角红点，已拥有宝可梦清晰展示「✓ 已拥有」"
-      ]
-    },
-    {
-      "version": "2.0.232",
-      "build": 232,
-      "date": "2026.12.30",
-      "title": "电脑箱默认折叠重复（仅显最高等级）+ 性格与口味系统全阶段直显优化",
-      "notes": [
-        "告别电脑箱满屏重复宝可梦翻找困难！现在电脑箱默认按物种智能折叠重复个体（只展示等级最高那只，点卡片 ×N 角标原地展开/收起，隐藏异色自动标金✦提醒）；同时将官方原版「性格（20种）× 五味宝可方块」面板升级为从第 1 只宝可梦起全程直显，能力条自带正统红↑蓝↓标识！",
-        "电脑箱默认折叠重复宝可梦：只显等级最高那只，一键原地展开",
-        "官方原版 20 种性格 × 五味宝可方块全阶段直显 + 能力条红↑蓝↓"
       ]
     }
   ],
