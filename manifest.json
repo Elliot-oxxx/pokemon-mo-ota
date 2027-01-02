@@ -1,34 +1,35 @@
 {
   "schemaVersion": 2,
-  "version": "2.0.249",
-  "build": 249,
-  "shellVersion": "20270102v249",
+  "version": "2.0.250",
+  "build": 250,
+  "shellVersion": "20270102v250",
   "minNativeBuild": 122,
   "shellUpdateUrl": "https://margin-future-plugin-happens.trycloudflare.com",
   "date": "2027-01-02",
-  "title": "阿罗拉内测体验通道正式关闭回收，全面筹备第 7 世代深度重制",
+  "title": "第七世代「阿罗拉地区」深度重制 Stage 1 实装：117全形态图鉴、15专属Z纯晶雷达、霸主试炼、奈克洛兹玛合体与究极之洞跨区多王牌借用！",
   "notes": [
-    "「阿罗拉内测体验通道」已完成阶段性验证并无损关闭回收：自动清理全部阿罗拉内测临时数据与测试宠，前六地区正式进度与互通钱包（linkedWallet）100% 完整保留，正式开启第 7 世代阿罗拉深度重制筹备！",
-    "关闭阿罗拉内测体验通道并自动执行无损快照还原",
-    "第 7 世代「阿罗拉」深度重制正式立项准备"
+    "全面实装阿罗拉深度重制第一阶段核心玩法：阿罗拉全收录 117 统一形态图鉴、冰之石分形态进化、15 枚专属 Z 纯晶与全源雷达、霸主金光气场与 SOS 援护、弱丁鱼/花舞鸟/小智版甲贺忍蛙/银伴战兽/黄昏鬃岩狼人机制，以及究极之洞跨地区 Lv.100 多王牌团战借用系统！",
+    "统一形态图鉴全收录（88 原生 + 18 阿罗拉形态 + 11 战斗/合体形态 = 117）与冰之石进化分支",
+    "15 枚专属 Z 纯晶与「Z纯晶雷达」、奈克洛兹玛双合体器、究极爆发与经典机制实装",
+    "R5 跨地区多王牌 Lv.100 团战借用系统（仅限究极之洞）"
   ],
-  "sizeBytes": 8348642,
-  "sha256": "519205038f91eff359ab53a2461c3a901d7f18253cb0c6a2b160a9a4a589d9e0",
+  "sizeBytes": 8467091,
+  "sha256": "8823342f2ea2af4a37af9a8141ba7023d2882ac2871ac212ef3102f6bcfb5465",
   "urls": [
-    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
-    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
-    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
-    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
-    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
-    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.249/packages/mo-hot-2.0.249.zip",
-    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
-    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
-    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
-    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
-    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
-    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip",
-    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.249.zip",
-    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.249/mo-hot-2.0.249.zip"
+    "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-hot-2.0.250.zip",
+    "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-hot-2.0.250.zip",
+    "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-hot-2.0.250.zip",
+    "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-hot-2.0.250.zip",
+    "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-hot-2.0.250.zip",
+    "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-hot-2.0.250.zip",
+    "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-hot-2.0.250.zip",
+    "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-hot-2.0.250.zip",
+    "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-hot-2.0.250.zip",
+    "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-hot-2.0.250.zip",
+    "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-hot-2.0.250.zip",
+    "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-hot-2.0.250.zip",
+    "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-hot-2.0.250.zip",
+    "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-hot-2.0.250.zip"
   ],
   "deleteFiles": [],
   "assetPacks": [
@@ -3865,9 +3866,44 @@
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip"
       ]
+    },
+    {
+      "id": "alola_forms_v250",
+      "title": "阿罗拉全形态与专属纯晶素材包",
+      "addedInBuild": 250,
+      "sizeBytes": 5880280,
+      "sha256": "3a837c182090d416b04777c0c34550bb6b4f41682ce9a7a49ad92b2cd65aed79",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip"
+      ]
     }
   ],
   "recentReleases": [
+    {
+      "version": "2.0.250",
+      "build": 250,
+      "date": "2027.01.02",
+      "title": "第七世代「阿罗拉地区」深度重制 Stage 1 实装：117全形态图鉴、15专属Z纯晶雷达、霸主试炼、奈克洛兹玛合体与究极之洞跨区多王牌借用！",
+      "notes": [
+        "全面实装阿罗拉深度重制第一阶段核心玩法：阿罗拉全收录 117 统一形态图鉴、冰之石分形态进化、15 枚专属 Z 纯晶与全源雷达、霸主金光气场与 SOS 援护、弱丁鱼/花舞鸟/小智版甲贺忍蛙/银伴战兽/黄昏鬃岩狼人机制，以及究极之洞跨地区 Lv.100 多王牌团战借用系统！",
+        "统一形态图鉴全收录（88 原生 + 18 阿罗拉形态 + 11 战斗/合体形态 = 117）与冰之石进化分支",
+        "15 枚专属 Z 纯晶与「Z纯晶雷达」、奈克洛兹玛双合体器、究极爆发与经典机制实装",
+        "R5 跨地区多王牌 Lv.100 团战借用系统（仅限究极之洞）"
+      ]
+    },
     {
       "version": "2.0.249",
       "build": 249,
@@ -3995,18 +4031,6 @@
         "友好商店回归纯原版（仅售经验糖果与已发现进化道具）+ 树果/方块全闭环",
         "培育屋升级官方 Lv.1–8 等级制 + 专属支援槽（老档槽位零损失保留）",
         "游戏城弹珠台 25k/50k 异色多边兽里程碑 + 对战塔 12 位开拓头脑与每周 3 枚异色蛋"
-      ]
-    },
-    {
-      "version": "2.0.238",
-      "build": 238,
-      "date": "2026.12.31",
-      "title": "道馆挑战跨地区机制 100% 对齐官方原版：逐区通关联盟即互通 + 开荒独立钱包/背包通关合并！",
-      "notes": [
-        "对照官方 Poké\\",
-        "每通关该地区宝可梦联盟，立即与所有已通关地区打通互通（不再等到卡洛斯！）",
-        "新地区开荒期启用独立钱包（3,000 ₽）与独立背包，通关联盟后自动相加合并",
-        "开荒期图鉴聚焦本地区展示 + 离线通关联盟同步触发合流"
       ]
     }
   ],

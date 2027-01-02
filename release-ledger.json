@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-02T11:03:05.163Z",
-  "lastVersion": "2.0.249",
-  "lastBuild": 249,
+  "updatedAt": "2027-01-02T11:47:30.869Z",
+  "lastVersion": "2.0.250",
+  "lastBuild": 250,
   "lastCodeFiles": [
     "css/anime-cards.css",
     "css/boutique-gacha.css",
@@ -5590,6 +5590,34 @@
         "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip",
         "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-cg_alola_p2_v247-f2708edd.zip",
         "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.247/mo-asset-cg_alola_p2_v247-f2708edd.zip"
+      ]
+    },
+    {
+      "id": "alola_forms_v250",
+      "title": "阿罗拉全形态与专属纯晶素材包",
+      "addedInBuild": 250,
+      "paths": [
+        "@_ota_channel/pack-manifests/alola_forms_v250.json"
+      ],
+      "fileName": "mo-asset-alola_forms_v250-3a837c18.zip",
+      "tag": "v2.0.250",
+      "sizeBytes": 5880280,
+      "sha256": "3a837c182090d416b04777c0c34550bb6b4f41682ce9a7a49ad92b2cd65aed79",
+      "urls": [
+        "https://cdn.jsdmirror.com/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://jsd.onmicrosoft.cn/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://fastly.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://testingcf.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gcore.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://cdn.jsdelivr.net/gh/Elliot-oxxx/pokemon-mo-ota@v2.0.250/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://edgeone.gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gh-proxy.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://v6.gh-proxy.org/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://gh.idayer.com/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://github.ednovas.xyz/https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://elliot-oxxx.github.io/pokemon-mo-ota/packages/mo-asset-alola_forms_v250-3a837c18.zip",
+        "https://github.com/Elliot-oxxx/pokemon-mo-ota/releases/download/v2.0.250/mo-asset-alola_forms_v250-3a837c18.zip"
       ]
     }
   ]
